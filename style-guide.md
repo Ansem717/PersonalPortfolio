@@ -8,7 +8,7 @@ This is a self-contained spec: the full concept, navigation model, content archi
 
 ## 1. Concept
 
-The site is themed as walking through a **tree-fractal** with a low fractal dimension (D ≈ 1.3–1.5). It should feel sparse, branching, organic but restrained. The entire experience, meaning background, navigation, and information architecture, is a metaphor for this fractal: pages are nodes, sections between branches are the "trunk" content, and moving to a new topic is literally moving to a new branch.
+The site is themed as walking through a **tree-fractal** with a low fractal dimension (D ≈ 1.3–1.5). It should feel sparse, branching, organic but restrained. The entire navigation and information architecture is a metaphor for this fractal: pages are nodes, sections between branches are the "trunk" content, and moving to a new topic is literally moving to a new branch. This fractal is made real and visible as the site-hierarchy tree (Section 6.5), not as page background decoration; the page background itself is a flat, static color (Section 5.4).
 
 The site must be in **dark mode**, with an **inverted color scheme used infrequently** to catch the eye (active states, key CTAs, branch highlights). It should never be used as a dominant surface.
 
@@ -86,7 +86,7 @@ Style: **geometric/angular**, single stroke weight, sharp vertices rather than r
 The site is filled with animation throughout. Keep it easy on the eyes; use it mainly for transitions and to make the page feel alive. Nothing should be distracting or motion-sickness inducing.
 
 ### 5.1 Intro sequence
-- On page load, a vector logo of the user's name is generated and animated entirely in code (no static image asset). It's designed as an homage to the fractal theme; for example, the name's strokes could construct themselves via branching lines.
+- On page load, a vector logo of the user's name is generated and animated entirely in code (no static image asset). **The letterforms themselves are the fractal:** each letter's shape is the endpoint of a branching-line growth process, not a normal letterform with decorative branches drawn behind or around it. The generation of the fractal branches IS the drawing of the letters; there is no separate "letter" layer and "tree" layer.
 - Timing: the logo draws on over 1 second, then holds for 2 seconds with a soft idle animation (a gentle pulse or float on the fractal strokes, consistent with `--motion-float` in Section 5.2) before transitioning to the landing page over 1 second.
 - The transition from logo to landing page: the logo scales down and translates to the bottom-left corner, where it remains as a persistent mark, while the rest of the page fades in around it.
 
@@ -97,10 +97,9 @@ The site is filled with animation throughout. Keep it easy on the eyes; use it m
 - **Within a page:** as the viewer scrolls up/down, new content entering the frame does a slight eased fade and slide.
 - **Between pages/branches:** the camera zooms to the initial view of the new landing page, reinforcing the "moving through the fractal" metaphor.
 
-### 5.4 Background fractal
-- The background renders a procedurally generated fractal, animated continuously and infinitely over time.
-- Constrained to stay around a fractal dimension **D of 1.3–1.5**.
-- Motion here must be **very subtle**. It's an ambient backdrop, never a focal point.
+### 5.4 Background
+- The page background is a **single flat color** (one of the dark background tokens from Section 2), with no animation, no procedural generation, and no ambient motion of any kind.
+- This is a deliberate correction from an earlier draft of this guide: there is no decorative, ever-animating background fractal. The only fractal rendered on screen is the actual site-hierarchy tree described in Section 6.5, which is a real visualization of the content structure, not ambient decoration.
 
 ### 5.5 Timing tokens (all editable in one place, e.g. CSS custom properties or a `motion.json`)
 
@@ -109,8 +108,7 @@ The site is filled with animation throughout. Keep it easy on the eyes; use it m
 | `--motion-fast` | 200ms | `ease-out` | Hover feedback, arrow glow intensification |
 | `--motion-medium` | 450ms | `cubic-bezier(0.22, 1, 0.36, 1)` (ease-out-quint) | Content fade/slide on scroll, branch-fade jump |
 | `--motion-slow` | 900ms | `cubic-bezier(0.65, 0, 0.35, 1)` (ease-in-out) | Camera zoom into a branch, logo scale/translate |
-| `--motion-float` | 4000–8000ms (randomized per element) | `ease-in-out`, alternating | Idle floating elements/text |
-| `--motion-fractal` | continuous, no fixed duration | linear/perlin-driven | Background fractal regeneration |
+| `--motion-float` | 4000–8000ms (randomized per element) | `ease-in-out`, alternating | Idle floating elements/text, including brief images (Section 9.2) |
 
 Any animation longer than `--motion-slow`, or with unpredictable duration (for example, "Move" jump mode, below), should communicate progress via the hierarchy map so the viewer never feels stuck.
 
@@ -118,7 +116,6 @@ Any animation longer than `--motion-slow`, or with unpredictable duration (for e
 
 When `prefers-reduced-motion: reduce` is detected:
 
-- Background fractal: freeze to a single static generated frame (still respects D 1.3–1.5) instead of animating over time.
 - Floating idle animations: disabled entirely; elements render at rest position.
 - Scroll-triggered fade/slide: replaced with a simple opacity crossfade at `--motion-fast`, with no translate.
 - Branch zoom / camera moves: replaced with an instant cut plus a brief (150ms) opacity crossfade, arriving at the same destination with no motion path.
@@ -146,7 +143,7 @@ The website itself should feel like walking through a tree-fractal with a low D 
 - In addition to scrolling, the viewer can **click** any branch arrow to move in that direction directly.
 
 ### 6.3 Navigation signifiers and feedback
-- The entire fractal is rendered visibly in place of a traditional scrollbar.
+- The entire fractal is rendered visibly in place of a traditional scrollbar. This is the same real, content-driven tree described in Section 6.5, not a separate decorative element; the site has no ambient decorative background fractal (see Section 5.4).
 - Screen edges show arrows pointing toward available branches, each with a large acceptance area:
   - The acceptance area glows and animates softly at rest.
   - When the mouse enters the acceptance area, it glows and animates more strongly.
@@ -167,7 +164,7 @@ The website itself should feel like walking through a tree-fractal with a low D 
 - It tracks the viewer's current "position" within the fractal in real time.
 - Clicking it triggers a "swap": the current view shrinks to the left (remaining visible) while the camera zooms into the entire fractal tree on the right.
 - The full tree is visible in this view, with every landing page rendered as a clickable circle, letting the viewer jump to anywhere in the entire website in one click.
-- Hovering an endpoint reveals that page's name and slightly dims the rest of the tree; clicking jumps directly to it. The visual behavior of this jump is governed by the Move/Fade setting (Section 7.1).
+- Hovering an endpoint reveals that page's name in a small panel (glassmorphism-style, per the panel tweakable in Section 11) and slightly dims the rest of the tree; clicking jumps directly to it. The visual behavior of this jump is governed by the Move/Fade setting (Section 7.1). This panel is local to the hierarchy map; it has no bearing on how brief/content text is displayed elsewhere (see Section 9.2).
 
 ---
 
@@ -244,6 +241,14 @@ Every folder (at any depth) follows the same shape:
 - **Consecutive `[[Double Bracket]]` references without an intervening `brief.md` context blob:** when two or more nested-page references appear back to back with no brief content separating them, the generator treats this as a cluster of adjacent branch points rather than a single one. Each reference in the cluster procedurally generates its own branching arrow, and the cluster distributes those arrows around the curve of the branch's edge rather than stacking them at one location. For example, three consecutive `[[destination]]` references in a row generate three distinct branching arrows, arced across the upper half of the screen's edge, each leading to its own referenced page folder.
 - **`[[Double Brackets]]` referencing an image or video filename inside the current folder's `Assets/`:** places that media inline at that point in the content. All images/videos must render at a consistent size across all locations they're used.
 
+### 9.2.1 Brief/content blob layout
+When a `brief.md` is injected inline (per 9.2 above), it renders as follows:
+- **No panel:** the brief's text sits directly on the flat page background (Section 5.4), with no card, box, or glassmorphism panel behind it. This is distinct from the small hover panel on the hierarchy map (Section 6.5), which is unrelated.
+- **Corner-pinned images:** any image referenced in the brief is pinned to one of the four corners of the content blob at a consistent size (per the sizing rule in 9.2), rather than placed freeform. Body text wraps around the image the way CSS `float` wraps text around a floated element.
+- **Floating idle animation:** each corner-pinned image still gets the soft floating idle animation from Section 5.2/`--motion-float`, so the fixed corner position doesn't read as rigid or static; the float keeps the layout feeling organic despite being corner-constrained.
+- **Flexible length:** a brief is not fixed to any particular number of paragraphs or images. Two paragraphs and one image is a typical/example case, not a hard rule; authors can write more of either in `brief.md`.
+- **Branch divergence arrow:** the branch this brief generates (per 9.2) is represented by an arrow inside the content column itself, either to the left or right of the text (the generator's/author's choice), but always positioned left of the persistent hierarchy tree map (Section 6.5), never overlapping it. This arrow's acceptance area is large and generous, consistent with the acceptance-area sizing described in Section 6.2/6.3.
+
 ### 9.3 Content scale assumptions
 Design and layout density should assume, at initial launch:
 - **3–5 top-level branches** (e.g. About Me, Contact, Video Games, Board Games).
@@ -264,11 +269,12 @@ Design and layout density should assume, at initial launch:
 
 Anything a human eye should judge live, rather than being locked at spec time, should be exposed as an editable control with a "lock in" action:
 
-- Background/panel opacity and blur (glassmorphism-style content boxes over the fractal background).
+- Flat background color (Section 5.4): swatch picker across the dark background tokens in Section 2.
+- Hierarchy map hover panel (Section 6.5): opacity and blur of that glassmorphism panel specifically; this does not affect brief/content text, which has no panel (Section 9.2.1).
 - Exact hex values for all color tokens in Section 2 (sliders/swatches).
-- Fractal background: D-value (clamped 1.3–1.5), animation speed, line density/opacity.
+- Hierarchy tree rendering (Section 6.5): branch thickness, curve style, and glow intensity of the tree itself.
 - Motion timing tokens (Section 5.5), as numeric sliders, not just CSS edits.
-- Icon stroke width and glow intensity for nav-arrow acceptance zones.
+- Icon stroke width and glow intensity for nav-arrow acceptance zones, including the branch-divergence arrow's acceptance area (Section 9.2.1).
 - Type scale multiplier (global font-size scale for accessibility/preference).
 
 All content text (page briefs, names, nav labels) stays out of tweakables. That's edited directly via the `content.md` / `brief.md` files in Section 9, never through the visual tool.
