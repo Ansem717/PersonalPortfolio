@@ -1,14 +1,20 @@
-# Personal Portfolio — Supplemental Style Guide
+# Personal Portfolio: Complete Design & Style Guide
 
-This document supplements the functional/navigation spec already written. It fills in visual, typographic, motion, accessibility, and content-scale decisions so an implementer (or Claude Design) has no ambiguity left to guess at.
+This is a self-contained spec: the full concept, navigation model, content architecture, and visual/motion style for a personal portfolio website. Treat this as the single source of truth. No other context should be assumed.
 
-**Core directive for implementation:** every value in this guide (colors, timings, copy, icon set, content scale) must live in a single data/config layer (JSON, CSS custom properties, or a `theme.js`/`content.md` tree) — never hard-coded inline. The goal is that words can be edited by hand without touching animation or layout code, and style values can be tweaked without touching content. See "Tweakables" at the end.
+**Core implementation directive:** every color, timing value, icon, and piece of copy must live in an editable data/config layer (CSS custom properties, a `theme.js`/`motion.json`, and markdown content files). None of it should be hard-coded inline. Words must be editable by hand without touching animation or layout code. Visual values must be tweakable without touching content or navigation logic.
 
 ---
 
-## 1. Color Palette
+## 1. Concept
 
-All colors are defined as CSS custom properties so they can be swapped from one place. Values below are a proposed starting palette — treat every hex as a tweakable, not a final answer.
+The site is themed as walking through a **tree-fractal** with a low fractal dimension (D ≈ 1.3–1.5). It should feel sparse, branching, organic but restrained. The entire experience, meaning background, navigation, and information architecture, is a metaphor for this fractal: pages are nodes, sections between branches are the "trunk" content, and moving to a new topic is literally moving to a new branch.
+
+The site must be in **dark mode**, with an **inverted color scheme used infrequently** to catch the eye (active states, key CTAs, branch highlights). It should never be used as a dominant surface.
+
+---
+
+## 2. Color Palette
 
 ### Dark (primary) backgrounds
 | Token | Hex | Use |
@@ -33,21 +39,21 @@ All colors are defined as CSS custom properties so they can be swapped from one 
 ### Text (on inverted backgrounds)
 | Token | Hex | Use |
 |---|---|---|
-| `--text-on-inverted` | `#0A0A0C` | Text sitting on orange/steel fills |
+| `--text-on-inverted` | `#0A0A0C` | Black text sitting on orange/steel fills |
 
-Contrast check: `--text-gray` on `--bg-black` ≈ 12.6:1, `--text-on-inverted` on `--bg-orange` ≈ 7.8:1 — both pass WCAG AA/AAA for body text. Re-check if hex values are tweaked.
+Contrast check: `--text-gray` on `--bg-black` is approximately 12.6:1, and `--text-on-inverted` on `--bg-orange` is approximately 7.8:1. Both pass WCAG AA/AAA for body text. Re-check if hex values are tweaked.
 
-**Rule of infrequency:** inverted backgrounds should cover no more than ~5% of visible surface area at any scroll position — reserved for the active branch marker, one CTA, or a momentary state change (e.g., "you've reached a branch" flash).
+**Rule of infrequency:** inverted backgrounds should cover no more than ~5% of visible surface area at any scroll position. Reserve them for the active branch marker, one CTA, or a momentary state change (for example, a "you've reached a branch" flash). All hex values above are a proposed starting palette. They are expected to be tweaked live (see Section 11).
 
 ---
 
-## 2. Typography
+## 3. Typography
 
 Recommended pairing, chosen for a technical/generative feel without sacrificing readability:
 
-- **Display / headings:** [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) — geometric, slightly mechanical letterforms that echo branching/vector logic. Used for the animated name logo, page titles, and branch labels.
-- **Body:** [Inter](https://fonts.google.com/specimen/Inter) — neutral, highly legible at small sizes, won't compete with the display face or the animated background.
-- **Monospace (optional accent):** [JetBrains Mono](https://www.jetbrains.com/lp/mono/) — for metadata, timestamps, or code snippets inside project briefs, reinforcing the "generated system" feel.
+- **Display / headings:** Space Grotesk. Geometric, slightly mechanical letterforms that echo branching/vector logic. Used for the animated name logo, page titles, and branch labels.
+- **Body:** Inter. Neutral, highly legible at small sizes, and won't compete with the display face or the animated background.
+- **Monospace (optional accent):** JetBrains Mono. Used for metadata, timestamps, or code snippets inside project briefs, reinforcing the "generated system" feel.
 
 Type scale (rem, base 16px):
 
@@ -59,25 +65,44 @@ Type scale (rem, base 16px):
 | `--type-body` | 1rem | 400 | Paragraph copy |
 | `--type-meta` | 0.85rem | 400 (mono) | Timestamps, tags, nav labels |
 
-Line height: 1.5 for body, 1.1–1.2 for display/headings. Letter-spacing: slightly negative (-0.01em) on display sizes to keep the geometric font from feeling loose.
+Line height: 1.5 for body, 1.1 to 1.2 for display/headings. Letter-spacing: slightly negative (-0.01em) on display sizes.
 
 ---
 
-## 3. Iconography
+## 4. Iconography
 
-Style: **geometric/angular**, single stroke weight, sharp vertices rather than rounded caps — deliberately contrasting with the organic, curved fractal background so navigation elements always read as "UI" rather than "environment."
+Style: **geometric/angular**, single stroke weight, sharp vertices rather than rounded caps. This deliberately contrasts with the organic, curved fractal background so navigation elements always read as "UI" rather than "environment."
 
 - Stroke width: 1.5–2px at a 24px grid, scales proportionally.
 - Corners: hard or single-bevel, no rounded caps/joins.
 - Nav arrows (branch direction indicators): a triangular chevron built from straight line segments, not a curved arrow glyph.
-- Contact icons (LinkedIn, Discord, Email): use official brand glyphs but re-drawn at the same stroke weight/angularity as the rest of the icon set so they don't feel like a different design system.
-- Settings/hierarchy/jump icons: derive shapes from simplified branch-node motifs (a node + two angled lines) rather than generic gear/menu icons, to keep the fractal metaphor present even in chrome/UI.
+- Contact icons (LinkedIn, Discord, Email): official brand glyphs re-drawn at the same stroke weight/angularity as the rest of the icon set.
+- Settings/hierarchy/jump icons: derive shapes from simplified branch-node motifs (a node plus two angled lines) rather than generic gear/menu icons. This keeps the fractal metaphor present even in chrome/UI.
 
 ---
 
-## 4. Motion System
+## 5. Animation & Motion
 
-### 4.1 Timing tokens (all editable in one place, e.g. CSS custom properties or a `motion.json`)
+The site is filled with animation throughout. Keep it easy on the eyes; use it mainly for transitions and to make the page feel alive. Nothing should be distracting or motion-sickness inducing.
+
+### 5.1 Intro sequence
+- On page load, a vector logo of the user's name is generated and animated entirely in code (no static image asset). It's designed as an homage to the fractal theme; for example, the name's strokes could construct themselves via branching lines.
+- Timing: the logo draws on over 1 second, then holds for 2 seconds with a soft idle animation (a gentle pulse or float on the fractal strokes, consistent with `--motion-float` in Section 5.2) before transitioning to the landing page over 1 second.
+- The transition from logo to landing page: the logo scales down and translates to the bottom-left corner, where it remains as a persistent mark, while the rest of the page fades in around it.
+
+### 5.2 Ambient / idle motion
+- Many elements, both backgrounds and text, have soft floating animations so the page feels alive. Keep these subtle only; never distracting.
+
+### 5.3 Scroll & page-transition motion
+- **Within a page:** as the viewer scrolls up/down, new content entering the frame does a slight eased fade and slide.
+- **Between pages/branches:** the camera zooms to the initial view of the new landing page, reinforcing the "moving through the fractal" metaphor.
+
+### 5.4 Background fractal
+- The background renders a procedurally generated fractal, animated continuously and infinitely over time.
+- Constrained to stay around a fractal dimension **D of 1.3–1.5**.
+- Motion here must be **very subtle**. It's an ambient backdrop, never a focal point.
+
+### 5.5 Timing tokens (all editable in one place, e.g. CSS custom properties or a `motion.json`)
 
 | Token | Duration | Easing | Use |
 |---|---|---|---|
@@ -87,52 +112,163 @@ Style: **geometric/angular**, single stroke weight, sharp vertices rather than r
 | `--motion-float` | 4000–8000ms (randomized per element) | `ease-in-out`, alternating | Idle floating elements/text |
 | `--motion-fractal` | continuous, no fixed duration | linear/perlin-driven | Background fractal regeneration |
 
-Rule: any animation longer than `--motion-slow` or with unpredictable duration (e.g., "Move" jump mode) should communicate progress via the hierarchy map or a subtle progress indicator so the viewer never feels stuck.
+Any animation longer than `--motion-slow`, or with unpredictable duration (for example, "Move" jump mode, below), should communicate progress via the hierarchy map so the viewer never feels stuck.
 
-### 4.2 Reduced motion fallback
+### 5.6 Reduced motion fallback
 
 When `prefers-reduced-motion: reduce` is detected:
 
-- Background fractal: freeze to a single static generated frame (still respects the D 1.3–1.5 constraint) instead of animating over time.
-- Floating idle animations: disabled entirely (elements render at rest position).
-- Scroll-triggered fade/slide: replaced with a simple opacity crossfade at `--motion-fast`, no translate.
-- Branch zoom / camera moves: replaced with an instant cut plus a brief (150ms) opacity crossfade — same visual destination, no motion path.
+- Background fractal: freeze to a single static generated frame (still respects D 1.3–1.5) instead of animating over time.
+- Floating idle animations: disabled entirely; elements render at rest position.
+- Scroll-triggered fade/slide: replaced with a simple opacity crossfade at `--motion-fast`, with no translate.
+- Branch zoom / camera moves: replaced with an instant cut plus a brief (150ms) opacity crossfade, arriving at the same destination with no motion path.
 - Logo intro animation: plays once, simplified to a fade-in rather than a full generative draw-on animation.
-- This should be a single top-level flag in the config layer (`reducedMotion: true/false`) that all animation modules read, not a per-component reimplementation.
+- Implemented as a single top-level config flag (`reducedMotion: true/false`) that all animation modules read, rather than a per-component reimplementation.
 
 ---
 
-## 5. Mobile / Touch Adaptation
+## 6. Navigation & Fractal Structure
 
-Full simplified touch mode (per your direction), not a stripped-down fallback:
+The website itself should feel like walking through a tree-fractal with a low D value. The fractal is procedurally generated.
 
-- **Edge-hover zones → tap-to-reveal:** on touch devices, branch arrows are always visible at reduced opacity at screen edges (no hover state exists on touch). Tapping an arrow performs the branch transition immediately; no "acceptance area" hover logic needed.
-- **Scroll-to-branch → swipe/tap distinction:** vertical swipe/scroll within a branch behaves as normal content scroll. Reaching the end of a branch's content surfaces the same "all visible branch paths glow" cue, but instead of requiring a hover, the viewer taps the desired arrow.
-- **Accidental-trigger protection:** since there's no hover state, use a momentum threshold — a swipe must be a deliberate flick past the content's scroll boundary (not just reaching zero momentum) before the "you've reached the end" state activates, mirroring the "new scroll while hovering" protection from desktop.
-- **Hierarchy map:** remains visible but repositioned (e.g., collapsible drawer from the right edge, opened via tap, rather than a persistent side panel) to preserve screen real estate.
-- **Bottom bar:** unchanged in function; sizing/touch targets scale up to a minimum 44×44px tap area per icon.
+### 6.1 Root and free scroll
+- The landing page starts at the **bottom**, and the viewer must scroll **up** to progress. On mobile landscape, this same progression is presented rotated to a left-to-right motion; see Section 8.4.
+- A signifier on the root landing page informs the viewer they can scroll up.
+- The viewer can scroll freely within a branch's content until they reach a branch point. A single branch is **not** a single screen. A branch's content can be arbitrarily long, and the viewer has full scroll freedom in between branch points.
+- Branch points are not limited to the very end of a branch's content. A single trunk can generate multiple branch points along its length, wherever the content defines one. For example, a gallery of 20 projects can place a branch point at each project's brief as the viewer scrolls past it, per the content-driven branch labeling described in Section 6.4. The "end of a branch" is simply the last branch point on that trunk, not a special case.
+
+### 6.2 Branch transitions
+- When the viewer reaches a branch point, scrolling up moves the viewer to a specific child branch, determined by **mouse position at the screen edge**:
+  - The mouse must be hovering over that branch's **acceptance area**, a large, clearly visible hover zone, not a pixel-precise target.
+  - **Accidental-trigger protection:** if the viewer is already scrolling (reading content) while incidentally hovering near an edge, that must not trigger a branch swap. Only a **new** scroll action started while hovering over an acceptance area triggers the swap.
+- Moving to a branch zooms the camera into the new landing page, visually reinforcing the sense of moving into the branch.
+- Scrolling down at the bottom of a branch moves back up the hierarchy to the branch's parent/origin. A dedicated back-arrow points in the source angle the viewer originally came from.
+- In addition to scrolling, the viewer can **click** any branch arrow to move in that direction directly.
+
+### 6.3 Navigation signifiers and feedback
+- The entire fractal is rendered visibly in place of a traditional scrollbar.
+- Screen edges show arrows pointing toward available branches, each with a large acceptance area:
+  - The acceptance area glows and animates softly at rest.
+  - When the mouse enters the acceptance area, it glows and animates more strongly.
+- If the mouse is not near a screen edge, the scroll wheel will not trigger a branch zoom.
+- **Hover prompt:** the following two feedback signals only fire when the viewer, already at the end of a page, initiates a new scroll up or down with no edge hover active; scrolling past a branch point in the middle of a page is treated as ordinary scrolling and never triggers either one. Both signals last exactly 1 second before dismissing.
+  - All visible branch paths glow and animate more strongly for a moment, prompting the viewer to hover over one.
+  - A themed notification/tooltip follows the mouse cursor, instructing the viewer to hover over the branch they want to enter.
+- **Branch arrows are always visible on every device** (desktop and touch alike). They are never hidden entirely. Baseline (unhovered, not actively scrolling) is reduced opacity; hovering plus a new scroll brings an arrow to full glow per the rules above.
+
+### 6.4 Branch labeling within procedural content
+- While the fractal itself is procedurally generated, a branch's entrance can be labeled at a specific content location.
+- Example: in a gallery of many projects, as the viewer scrolls through the list, each project's brief description can define a point where a branch forms, to the left or right. The same mechanic applies outside a gallery context too, such as a landing page's `content.md` linking out to `[[About Me]]`, `[[Contact]]`, `[[Video Games]]`, and `[[Board Games]]` as ordinary next-page branches.
+- If the viewer isn't hovering over that page's branch point, scrolling simply continues down the gallery (or content) as normal.
+- **Clustered branch points:** per Section 9.2, when a run of nested-page references appears without an intervening context blob (i.e. `brief.md` is missing), the navigation generator does not stack their arrows at a single edge location. Instead it distributes them as separate branching arrows curved across the nearby screen edge, each with its own acceptance area, so every referenced page remains individually hoverable and clickable even when several branch points fall close together on the trunk.
+
+### 6.5 Hierarchy map (right side of screen)
+- A persistent top-down view of the site's fractal hierarchy lives on the right side of the screen.
+- It tracks the viewer's current "position" within the fractal in real time.
+- Clicking it triggers a "swap": the current view shrinks to the left (remaining visible) while the camera zooms into the entire fractal tree on the right.
+- The full tree is visible in this view, with every landing page rendered as a clickable circle, letting the viewer jump to anywhere in the entire website in one click.
+- Hovering an endpoint reveals that page's name and slightly dims the rest of the tree; clicking jumps directly to it. The visual behavior of this jump is governed by the Move/Fade setting (Section 7.1).
 
 ---
 
-## 6. Content Scale Assumptions
+## 7. Bottom Bar (persistent, "glued" to the viewport)
 
+A fixed bar at the bottom of the screen stays visible no matter where the viewer is in the fractal. It contains:
+
+### 7.1 Settings
+- Toggle music on/off.
+- Toggle SFX on/off.
+- Toggle branch-jump behavior between **Move** and **Fade** (default: Fade). This setting only applies to **jumps**: deliberately moving across multiple hierarchy levels at once (for example, via the hierarchy map or dropup). It does not apply to adjacent scroll-driven branch transitions.
+  - **Move:** the jump plays out as if the viewer scrolled there themselves. It scrolls down, zooms out as needed, scrolls back up, and zooms in as needed. Speed is a flat rate, not a fixed duration, so longer jumps take proportionally longer.
+  - **Fade (default):** the current section fades out, the target section is set instantly (the viewer never sees the underlying data change), then it fades in. This always takes a short, fixed duration regardless of jump distance.
+
+### 7.2 Root jump
+- A button that jumps directly back to the root of the current branch.
+
+### 7.3 Contact icons
+- LinkedIn, Discord, and Email, rendered in the angular icon style from Section 4.
+
+### 7.4 Hierarchy drop-up
+- A "drop-up" menu (opens upward, not downward) that lets the viewer jump to any branch or leaf in the site, mirroring the full hierarchy structure.
+
+---
+
+## 8. Mobile / Touch Adaptation
+
+Covers how every part of the experience above, both navigation and the bottom bar, adapts to touch devices.
+
+### 8.1 Navigation
+- **No hover on touch:** since a finger can't "hover," touch skips from baseline (reduced-opacity) straight to the tap action. Tapping a visible arrow performs the branch transition immediately. No acceptance-area dwell logic is needed, since there's no equivalent of accidental hover to guard against.
+- **Accidental-trigger protection (touch equivalent):** a deliberate flick past the content's scroll boundary (not just momentum reaching zero) is required before the "reached the end, choose a branch" state activates. This mirrors the desktop "new scroll while hovering" rule (Section 6.3).
+- **Hierarchy map:** repositioned as a collapsible drawer from the right edge, opened via tap, rather than a persistent side panel (Section 6.5), to preserve screen space.
+- **Touch targets:** all interactive icons scale to a minimum 44×44px tap area.
+
+### 8.2 Bottom bar
+- All bottom bar controls (Section 7) remain in place and fully functional on touch; nothing is hidden or moved off-screen.
+- The Move/Fade, music, and SFX toggles (Section 7.1) become simple tap targets, sized to the same 44×44px minimum as other touch targets.
+- The Hierarchy drop-up (Section 7.4) opens via tap the same way it opens via click on desktop; there is no separate touch-only interaction for it.
+- The bar respects device safe-area insets (notches, home indicators) so it never sits under OS chrome.
+
+### 8.3 OS gesture conflicts
+- Screen-edge branch arrows and their acceptance areas (Section 6.3) must stay clear of OS-reserved edge-swipe zones (e.g. iOS's edge-swipe-back gesture, Android's edge-swipe-back/forward gesture) so a viewer trying to tap a branch arrow doesn't accidentally trigger the OS/browser's own back navigation instead.
+
+### 8.4 Orientation
+- **Landscape re-orientation:** the underlying fractal model always grows along the same logical axis described in Section 6.1 (the viewer progresses from root toward branches in a single consistent direction through the hierarchy). In landscape, this progression is presented rotated 90 degrees: what reads as scrolling "up" in portrait is displayed as moving left to right in landscape. The tree's structure, branch order, and hierarchy are unchanged; only the visual mapping of that growth axis onto the screen rotates. Branch arrows, acceptance areas, and the hierarchy map (Section 6.5) rotate consistently with this mapping so navigation gestures still feel like "forward" and "back" rather than "up" and "down."
+- Branch clusters that curve across "the upper half of the screen's edge" on desktop (Section 9.2) reflow onto whichever edge corresponds to the "forward" direction in the current orientation (top edge in portrait, right edge in landscape), so arcs never compress into an unusably tight cluster.
+- **Bottom bar rotation:** the bottom bar (Section 7) rotates along with the rest of the navigation. In landscape, it becomes a left-edge bar rather than a bottom-edge bar, keeping it perpendicular to the "forward" progression direction the same way it sits perpendicular to it in portrait. All of its controls (Section 7.1 to 7.4) remain in the same relative order, just laid out vertically along the left edge instead of horizontally along the bottom.
+
+### 8.5 Viewport
+- **General rule:** never size full-page layout against a fixed `100vh`/`100vw`. Mobile browsers' toolbars (URL bar, tab bar) show and hide as the viewer scrolls, changing the actual visible viewport dimensions in real time; a fixed `100vh`/`100vw` is calculated against the largest possible viewport, so it can overflow or get cut off behind that chrome. Key all full-viewport sizing off the visual viewport (or a dynamic unit like `dvh`/`dvw`) instead. This applies to any full-viewport layout, including the root landing page's starting position (Section 6.1) and the bar's placement (Section 8.4).
+
+### 8.6 Performance
+- The continuous background fractal animation (Section 5.4) and ambient floating animations (Section 5.2) should scale down in complexity (lower line/particle density, reduced frame rate) on lower-power mobile devices to conserve battery and avoid dropped frames, while still holding to the D 1.3–1.5 constraint.
+
+---
+
+## 9. Content Architecture (data-driven, procedurally recursive)
+
+The project directory structure must support easy, data-driven content authoring, and must be infinitely recursive since the site is procedurally generated from it.
+
+### 9.1 Folder structure
+Every folder (at any depth) follows the same shape:
+- `content.md`: the page's main markdown content.
+- `brief.md`: a short summary shown when this folder is referenced as a nested page from a parent page. If `brief.md` does not exist, the branch still generates, but loads without a context blob near it.
+- `Assets/`: images/video referenced by this folder's content.
+- Any other subfolders are treated as nested page folders, recursively following this same structure. For example, a landing page's `content.md` might contain `[[About Me]]`, `[[Contact]]`, `[[Video Games]]`, and `[[Board Games]]`.
+
+### 9.2 Markdown-driven content
+- `content.md` is rendered as standard markdown.
+- **`[[Double Brackets]]` referencing a nested page folder name:**
+  1. Loads that folder's `brief.md` (text and images) inline at the point of reference, if `brief.md` exists (see Section 9.1).
+  2. Generates a branch in the fractal navigation near that injection point, leading into the referenced page folder.
+- **Consecutive `[[Double Bracket]]` references without an intervening `brief.md` context blob:** when two or more nested-page references appear back to back with no brief content separating them, the generator treats this as a cluster of adjacent branch points rather than a single one. Each reference in the cluster procedurally generates its own branching arrow, and the cluster distributes those arrows around the curve of the branch's edge rather than stacking them at one location. For example, three consecutive `[[destination]]` references in a row generate three distinct branching arrows, arced across the upper half of the screen's edge, each leading to its own referenced page folder.
+- **`[[Double Brackets]]` referencing an image or video filename inside the current folder's `Assets/`:** places that media inline at that point in the content. All images/videos must render at a consistent size across all locations they're used.
+
+### 9.3 Content scale assumptions
 Design and layout density should assume, at initial launch:
-
-- **3–5 top-level branches** (project categories / directories).
-- **10–15 total project leaves** across those branches.
-- Because the system is procedurally generated and data-driven, nothing in the layout should hard-code these numbers — the fractal generator and hierarchy map must scale gracefully well beyond this range. This figure is only meant to inform default spacing, default branch angle spread, and gallery density (e.g., how tightly project entries can be packed before scroll-fatigue sets in) for the initial build and content pass.
+- **3–5 top-level branches** (e.g. About Me, Contact, Video Games, Board Games).
+- **10–15 total leaf pages** across those branches.
+- Nothing in the layout should hard-code these numbers. The fractal generator, hierarchy map, and gallery layouts must scale gracefully well beyond this range. These figures only inform default spacing, default branch angle spread, and gallery density for the initial build/content pass.
 
 ---
 
-## 7. Tweakables (per your prior Claude Design workflow notes)
+## 10. Audio
 
-Anything a human eye should judge live in-browser (rather than being locked at spec time) should be exposed as an editable control with a "lock in" action, matching the workflow you found effective previously:
+- Music and sound effects are not provided as audio files. All music and SFX are generated procedurally through **Strudel.js**, likely via a custom script (e.g. `audio_strudel.js`) rather than by loading external media.
+- No specific composition/design decisions yet. The audio layer must still be data-driven for ease of development: a branch's config can reference which Strudel pattern or SFX cue to trigger, rather than that logic being hard-coded per component. This keeps composition changes to the Strudel script/config, not the navigation or content code.
+- Governed by the Music/SFX toggles in the bottom bar (Section 7.1).
+
+---
+
+## 11. Tweakables (live, in-browser style controls)
+
+Anything a human eye should judge live, rather than being locked at spec time, should be exposed as an editable control with a "lock in" action:
 
 - Background/panel opacity and blur (glassmorphism-style content boxes over the fractal background).
-- Exact hex values for all 7 color tokens above (sliders or swatches, not re-prompting Claude Design).
+- Exact hex values for all color tokens in Section 2 (sliders/swatches).
 - Fractal background: D-value (clamped 1.3–1.5), animation speed, line density/opacity.
-- Motion timing tokens (Section 4.1) — expose as numeric sliders, not just CSS edits.
-- Icon stroke width and glow intensity for nav arrow acceptance zones.
+- Motion timing tokens (Section 5.5), as numeric sliders, not just CSS edits.
+- Icon stroke width and glow intensity for nav-arrow acceptance zones.
 - Type scale multiplier (global font-size scale for accessibility/preference).
 
-All content text (project briefs, names, nav labels) stays out of tweakables entirely — that's edited directly via the `content.md` / `brief.md` data files described in the navigation spec, never through the visual tool.
+All content text (page briefs, names, nav labels) stays out of tweakables. That's edited directly via the `content.md` / `brief.md` files in Section 9, never through the visual tool.
