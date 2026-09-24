@@ -1,0 +1,24 @@
+{
+  "pages": 17,
+  "stops": 45,
+  "warnings": [],
+  "titleOverrides": {
+    "": "Andy Malik",
+    "About Me": "About Me",
+    "Board Games": "Board Games",
+    "Board Games/Demon Daybreak": "Demon Daybreak",
+    "Board Games/Dracing": "Dracing",
+    "Board Games/Helios": "Helios",
+    "Board Games/Ondoka": "Ondoka",
+    "Other Projects": "Other Projects",
+    "Other Projects/OKAY-i": "OKAY-i",
+    "Other Projects/Skill Exchange": "Skill Exchange",
+    "Other Projects/Wednesday Games": "Wednesday Games",
+    "Video Games": "Video Games",
+    "Video Games/PCGDungeon": "PCGDungeon",
+    "Video Games/Shellturr": "Shellturr",
+    "Video Games/Strike Arena Wasteland": "Strike Arena: Wasteland",
+    "Video Games/The Maddening Mercy": "The Maddening Mercy",
+    "Video Games/WHITESPACE": "WHITESPACE"
+  }
+}

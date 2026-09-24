@@ -1,6 +1,24 @@
 # Start here: Winding Atlas portfolio handoff
 
-Updated after the user's rejection of the full-content iteration. This document supersedes conflicting prototype notes and earlier motion/layout suggestions. The current task was **documentation only**; no further prototype changes were requested or made during this handoff.
+## Latest iteration: full-screen atlas (subsequent user feedback)
+
+Continue from **`website/prototypes/atlas-water.html`**, built with `build-atlas-water.mjs`. The user approved a new plan that supersedes the earlier scrolling and return-navigation details below: no outer vertical scroll or footer; compact persistent identity/header; map filling the remaining screen; transparent content containers with internal scrolling; parent-only navigation in both header and map; slower travel without zoom-out; slightly shorter geographic distances.
+
+The user's explicit transition clarification is authoritative: content is locked to its island in world space. Leave it visible while the camera travels away. On arrival, fade the departed content out at its original location (usually off-screen) and fade the destination content in at its own location. Do not use a screen-fixed content cross-fade during travel.
+
+This implementation follows that plan. Page and local-stop distances are reduced 10%; path travel is now 4.5–22 seconds depending on distance, at constant zoom. Content scroll positions persist per stop. The whole-atlas command still changes framing. The header includes a grouped page dropdown and a same-page Stop dropdown.
+
+The user also authorized replacing source boilerplate with longer lorem ipsum and ensuring `Assets/`, `content.md`, and `brief.md` in every page folder. That work is complete for all 17 pages / 45 stops, with zero content-build warnings. Images and résumé assets remain. Earlier statements that the content directory is unchanged describe the previous iteration only.
+
+See `website/prototypes/atlas-water-notes.md` and the `fullscreen-*` screenshots plus `report.json` in `website/prototypes/checks/water-atlas/` for current verification. The new layout and behavior were checked in a separate headless Opera GX instance. Earlier historical requirements below apply only where they do not conflict with this latest feedback.
+
+## September 24 scheduled continuation
+
+The local scheduled run produced **`website/prototypes/atlas-water.html`**, a sibling derived from the preferred continuous camera baseline. It includes all 17 pages / 45 stops, background-free content in water, inline images and résumé downloads, the geographic full overview, and a highlighted incoming route that can be clicked or followed using its nearby return button. The original baseline, rejected iteration, and content directory were preserved.
+
+Read `website/prototypes/atlas-water-notes.md` for implementation choices and content compatibility limits. The build command is `node website/prototypes/build-atlas-water.mjs`; browser verification is `node website/prototypes/atlas-water-check.cjs`. Evidence is in `website/prototypes/checks/water-atlas/`. This new prototype has been functionally checked and visually inspected, but has not yet received user design feedback. The feedback and requirements below remain authoritative.
+
+The original handoff below was written after the user's rejection of the full-content iteration. It supersedes conflicting prototype notes and earlier motion/layout suggestions. That earlier handoff was documentation only; the scheduled continuation above is subsequent implementation work.
 
 ## The next session's objective
 

@@ -1,0 +1,83 @@
+{
+  "browser": "C:/Users/me/AppData/Local/Programs/Opera GX/opera.exe",
+  "version": "151.0.7922.170",
+  "pages": 17,
+  "stops": 45,
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "outerX": false,
+      "outerY": false,
+      "header": 92,
+      "bottom": 900,
+      "contentBottom": 872,
+      "contentRight": 1396.78125
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "outerX": false,
+      "outerY": false,
+      "header": 92,
+      "bottom": 720,
+      "contentBottom": 692,
+      "contentRight": 1241.59375
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "outerX": false,
+      "outerY": false,
+      "header": 88,
+      "bottom": 768,
+      "contentBottom": 740,
+      "contentRight": 993.25
+    },
+    {
+      "width": 760,
+      "height": 700,
+      "outerX": false,
+      "outerY": false,
+      "header": 152.890625,
+      "bottom": 700,
+      "contentBottom": 672,
+      "contentRight": 737.1875
+    },
+    {
+      "width": 650,
+      "height": 800,
+      "outerX": false,
+      "outerY": false,
+      "header": 147.84375,
+      "bottom": 800,
+      "contentBottom": 783.90625,
+      "contentRight": 626
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "outerX": false,
+      "outerY": false,
+      "header": 147.84375,
+      "bottom": 844,
+      "contentBottom": 827.921875,
+      "contentRight": 366
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "outerX": false,
+      "outerY": false,
+      "header": 157.84375,
+      "bottom": 568,
+      "contentBottom": 551.921875,
+      "contentRight": 296
+    }
+  ],
+  "errors": [],
+  "parentNavigation": "header and map follow directory parent",
+  "content": "world anchored; opaque during travel; fades on arrival; internal scroll retained",
+  "motion": "constant zoom sampled through natural arrival; slower travel; skip and reduced motion passed",
+  "pdfDownload": "passed"
+}

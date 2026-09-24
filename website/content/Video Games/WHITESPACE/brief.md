@@ -1,3 +1,1 @@
-![cover](cover.svg)
-
-A first-person light-painting toy with no goal but discovery. Turn it into whatever you want.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet.

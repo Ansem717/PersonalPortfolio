@@ -1,3 +1,1 @@
-![cover](cover.svg)
-
-A quiet underwater explorer built around procedural bioluminescence. Light is the only UI.
+Aliquam erat volutpat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
