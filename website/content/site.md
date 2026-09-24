@@ -1,5 +1,5 @@
 name: Andy Malik
-tagline: Designer & generative-systems tinkerer
-linkedin: https://www.linkedin.com/in/andymalik
-discord: https://discord.com/users/000000000000000000
-email: hello@andymalik.com
+tagline: AI-First Game Producer, Programmer, Designer, Teacher
+linkedin: http://linkedin.com/in/andy-malik
+discord: https://discord.com/users/223174829736591360
+email: me@andymalik.com
