@@ -1,0 +1,182 @@
+<div id="atlas-camera" aria-label="Winding Atlas camera and terrain prototype">
+  <header class="ac-header">
+    <div><small>ANDY MALIK / THE WINDING ATLAS</small><h1>Video Games</h1></div>
+    <div class="ac-controls"><button type="button" data-action="back" class="cursor-interaction" disabled>← Back</button><button type="button" data-action="map" class="cursor-interaction">Whole atlas</button></div>
+  </header>
+  <nav class="ac-breadcrumb" aria-label="Ancestor navigation"></nav>
+  <div class="ac-viewport">
+    <canvas aria-label="Continuous terrain with connected paths; use the labeled destination buttons to explore."></canvas>
+    <div class="ac-markers" aria-label="Places in this area"></div>
+    <div class="ac-topline"><span class="ac-geography"></span><span class="ac-position">01 / 07</span></div>
+    <div class="ac-travel" hidden><span>Following the path…</span><button type="button" class="cursor-interaction" data-action="skip">Arrive now →</button></div>
+    <div class="ac-scale" aria-hidden="true"><span></span>Terrain study / not to scale</div>
+  </div>
+  <div class="ac-status" aria-live="polite"></div>
+  <div class="ac-destinations" aria-label="Available destinations"></div>
+  <footer class="ac-footer"><span>Click a named formation to travel. Small numbered formations are sample content stops.</span><label><input type="checkbox" data-action="motion" checked> Camera motion</label></footer>
+</div>
+<style>
+#atlas-camera {--ac-earth:#30251d;--ac-paper:#f2e5ce;--ac-muted:#c6b094;--ac-line:#70563b;--ac-path:#e6ba77;font:14px/1.5 Arial,Helvetica,sans-serif;color:var(--ac-paper);background:var(--ac-earth);width:100%;}
+#atlas-camera * {box-sizing:border-box;}
+#atlas-camera [hidden] {display:none !important;}
+#atlas-camera button {font:inherit;color:inherit;touch-action:manipulation;}
+#atlas-camera button:disabled {opacity:.4;}
+#atlas-camera .ac-header {display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 28px 12px;}
+#atlas-camera small {font:10px/1.5 Arial,sans-serif;letter-spacing:2.1px;color:var(--ac-muted);}
+#atlas-camera h1 {font:400 clamp(28px,4.6vw,46px)/1.1 Georgia,serif;letter-spacing:-1px;margin:9px 0 0;}
+#atlas-camera .ac-controls {display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;}
+#atlas-camera .ac-controls button,#atlas-camera .ac-travel button {background:#4d3928;border:1px solid #977349;padding:9px 12px;min-height:40px;}
+#atlas-camera .ac-controls button:hover,#atlas-camera .ac-travel button:hover {background:#705036;}
+#atlas-camera .ac-breadcrumb {display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 28px 16px;min-height:40px;color:var(--ac-muted);font-size:12px;}
+#atlas-camera .ac-breadcrumb button {padding:4px 0;border:0;border-bottom:1px solid #8d6d46;background:none;}
+#atlas-camera .ac-viewport {height:560px;position:relative;overflow:hidden;background:#392c21;isolation:isolate;}
+#atlas-camera canvas {display:block;width:100%;height:100%;}
+#atlas-camera .ac-markers {position:absolute;inset:0;pointer-events:none;}
+#atlas-camera .ac-marker {position:absolute;transform:translate(-50%,-50%);width:148px;min-height:46px;background:#392a1ee8;border:1px solid #b69360;padding:10px 9px;box-shadow:0 5px 14px #20150b45;pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:7px;font:15px/1.18 Georgia,serif;text-align:center;}
+#atlas-camera .ac-marker span {font:10px/1 Arial,sans-serif;color:#e8bc79;}
+#atlas-camera .ac-marker em {font:inherit;font-style:normal;}
+#atlas-camera .ac-marker:hover {background:#795738;border-color:#f0d2a3;}
+#atlas-camera .ac-marker[data-kind="focus"] {width:128px;background:#55402ad9;border-style:dashed;font-size:13px;}
+#atlas-camera .ac-topline {position:absolute;top:16px;left:22px;right:22px;display:flex;justify-content:space-between;gap:16px;font:11px/1.4 Arial,sans-serif;letter-spacing:2px;color:#e0c8a2;pointer-events:none;}
+#atlas-camera .ac-geography {max-width:70%;}
+#atlas-camera .ac-travel {position:absolute;left:50%;bottom:34px;transform:translateX(-50%);background:#2e211bf2;border:1px solid #98754b;padding:9px 10px 9px 17px;display:flex;align-items:center;gap:18px;width:max-content;max-width:94%;font-size:12px;}
+#atlas-camera .ac-travel span {max-width:40ch;}
+#atlas-camera .ac-travel button {white-space:nowrap;}
+#atlas-camera .ac-scale {position:absolute;bottom:14px;left:22px;font:10px/1 Arial,sans-serif;letter-spacing:1px;color:#baa387;pointer-events:none;}
+#atlas-camera .ac-scale span {display:inline-block;width:35px;border-bottom:1px solid #baa387;margin-right:10px;vertical-align:middle;}
+#atlas-camera .ac-status {padding:16px 24px 6px;color:#decaad;min-height:48px;font:15px/1.45 Georgia,serif;}
+#atlas-camera .ac-destinations {display:flex;flex-wrap:wrap;gap:7px;padding:8px 24px 20px;}
+#atlas-camera .ac-destinations button {background:#493625;border:1px solid #7d6040;padding:9px 12px;min-height:42px;text-align:left;font-size:12px;}
+#atlas-camera .ac-destinations button:hover {background:#745235;}
+#atlas-camera .ac-destinations button span {color:#e0b273;margin-right:6px;}
+#atlas-camera .ac-footer {display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 24px;border-top:1px solid #624b33;color:#c6b094;font-size:11px;}
+#atlas-camera .ac-footer>span {max-width:65ch;}
+#atlas-camera label {display:flex;gap:7px;align-items:center;white-space:nowrap;}
+#atlas-camera input {accent-color:#b08351;}
+@media(max-width:600px){
+ #atlas-camera .ac-header {padding:20px 17px 10px;align-items:flex-start;gap:10px;}
+ #atlas-camera .ac-controls {max-width:125px;}
+ #atlas-camera .ac-controls button {font-size:11px;padding:8px 10px;min-height:40px;}
+ #atlas-camera .ac-breadcrumb {padding:0 17px 12px;}
+ #atlas-camera .ac-viewport {height:510px;}
+ #atlas-camera .ac-marker,#atlas-camera .ac-marker[data-kind="focus"] {width:42px;min-height:42px;padding:5px;border-radius:50%;}
+ #atlas-camera .ac-marker em {display:none;}
+ #atlas-camera .ac-marker span {font-size:13px;}
+ #atlas-camera .ac-topline {left:16px;right:16px;font-size:10px;letter-spacing:1px;}
+ #atlas-camera .ac-position {white-space:nowrap;}
+ #atlas-camera .ac-status {padding:15px 17px 6px;}
+ #atlas-camera .ac-destinations {padding:8px 17px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+ #atlas-camera .ac-destinations button {min-height:46px;}
+ #atlas-camera .ac-footer {padding:14px 17px;flex-wrap:wrap;gap:12px;}
+ #atlas-camera .ac-travel {gap:8px;padding:8px;font-size:11px;}
+ #atlas-camera .ac-travel button {padding:8px;font-size:11px;}
+}
+@media(prefers-reduced-motion:reduce){#atlas-camera * {scroll-behavior:auto;}}
+</style>
+<script>
+(() => {
+ 'use strict';
+ const root=document.getElementById('atlas-camera');
+ const viewport=root.querySelector('.ac-viewport');
+ const canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d');
+ const markerLayer=root.querySelector('.ac-markers');
+ const nav=root.querySelector('.ac-destinations');
+ const status=root.querySelector('.ac-status');
+ const travelPanel=root.querySelector('.ac-travel');
+ const motionMedia=matchMedia('(prefers-reduced-motion: reduce)');
+ const options={duration:2400,motion:!motionMedia.matches,relief:1};
+ const regions={
+  video:{title:'Video Games',geo:'THE ARCHIPELAGO',note:'Five scattered islands. Each route leads to a different landscape.',x:0,y:0,parent:null,seed:11,shape:'islands',zoom:1,
+   sites:[['WHITESPACE',-320,-175,145,85,'white'],['Strike Arena: Wasteland',260,-200,130,85,'strike'],['The Maddening Mercy',365,90,130,80,'mercy'],['Shellturr',-65,235,140,70,'shell'],['PCGDungeon',-375,110,115,75,'dungeon']]},
+  white:{title:'WHITESPACE',geo:'THE CRESCENT BASIN',note:'A quiet hollow with a crescent of shelves. Design Notes opens a deeper branch.',x:-1700,y:-1250,parent:'video',seed:27,shape:'crescent',zoom:1,
+   sites:[['The idea',-310,-80,120,80,null],['Design Notes',-130,-245,165,75,'notes'],['Reflection',285,-120,130,100,null]]},
+  strike:{title:'Strike Arena: Wasteland',geo:'THE SPLIT CANYON',note:'Two long ridges divided by a winding cut. Cross between the ledges.',x:1700,y:-1150,parent:'video',seed:43,shape:'canyon',zoom:1,
+   sites:[['The premise',-290,-210,115,70,null],['Systems',285,-65,95,85,null],['A closer look',-230,155,100,90,null],['Reflection',290,215,120,75,null]]},
+  mercy:{title:'The Maddening Mercy',geo:'THE SPIRAL HIGHLANDS',note:'Terraces curl around an off-center basin, rising toward a solitary summit.',x:2000,y:1150,parent:'video',seed:59,shape:'spiral',zoom:1,
+   sites:[['The premise',-290,165,145,75,null],['Decisions',280,110,120,90,null],['Reflection',185,-215,110,85,null]]},
+  shell:{title:'Shellturr',geo:'THE STEPPING STONES',note:'A loose diagonal chain of little islands, with shallow paths between them.',x:-150,y:1600,parent:'video',seed:73,shape:'steps',zoom:1,
+   sites:[['The idea',-365,160,90,60,null],['The process',230,-125,120,70,null],['Reflection',395,-220,90,60,null]]},
+  dungeon:{title:'PCGDungeon',geo:'THE FRACTURED TABLELAND',note:'A broad broken shelf, angular outcrops, and a path through the fractures.',x:-2000,y:750,parent:'video',seed:89,shape:'fracture',zoom:1,
+   sites:[['The idea',-310,-170,150,75,null],['The structure',270,-195,150,80,null],['Experiments',330,165,110,90,null],['Reflection',-265,200,135,80,null]]},
+  notes:{title:'Design Notes',geo:'THE HIDDEN QUARRY',note:'A deeper sample page: concentric cuts descend toward an isolated ledge.',x:-1950,y:-2900,parent:'white',seed:103,shape:'quarry',zoom:1,
+   sites:[['An iteration',-285,125,125,75,null],['A detail',240,200,110,80,null]]}
+ };
+ const regionIds=Object.keys(regions);
+ let current='video',focus=null,overview=false,visited=new Set(['video']);
+ let W=900,H=560,DPR=1,camera={x:0,y:0,z:1},trip=null,frameId=0;
+ let hoverKey=null,lastRoute=null;
+ const terrain=[],routes=[],localRoutes=new Map();
+ const rnd=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
+ const mix=(a,b,t)=>a+(b-a)*t;
+ const smooth=t=>t*t*(3-2*t);
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function polygon(x,y,rx,ry,seed,angular=false){const r=rnd(seed),n=angular?7:14,pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2;const f=.82+r()*.24;pts.push({x:x+Math.cos(a)*rx*f,y:y+Math.sin(a)*ry*f});}return pts;}
+ function land(region,x,y,rx,ry,height,seed,tone=0,angular=false){terrain.push({region,x,y,rx,ry,height,seed,tone,points:polygon(x,y,rx,ry,seed,angular)});}
+ function spline(points){const output=[];for(let i=0;i<points.length-1;i++){const p0=points[Math.max(0,i-1)],p1=points[i],p2=points[i+1],p3=points[Math.min(points.length-1,i+2)];for(let j=0;j<36;j++){const t=j/36,t2=t*t,t3=t2*t;output.push({x:.5*((2*p1.x)+(-p0.x+p2.x)*t+(2*p0.x-5*p1.x+4*p2.x-p3.x)*t2+(-p0.x+3*p1.x-3*p2.x+p3.x)*t3),y:.5*((2*p1.y)+(-p0.y+p2.y)*t+(2*p0.y-5*p1.y+4*p2.y-p3.y)*t2+(-p0.y+3*p1.y-3*p2.y+p3.y)*t3)});}}output.push({...points[points.length-1]});return output;}
+ function measured(points){let length=0;const cumulative=[0];for(let i=1;i<points.length;i++){length+=Math.hypot(points[i].x-points[i-1].x,points[i].y-points[i-1].y);cumulative.push(length);}return {points,cumulative,length};}
+ function sample(route,t){const d=Math.max(0,Math.min(1,t))*route.length;let lo=1,hi=route.cumulative.length-1;while(lo<hi){const m=(lo+hi)>>1;if(route.cumulative[m]<d)lo=m+1;else hi=m;}const a=route.points[lo-1],b=route.points[lo],part=(d-route.cumulative[lo-1])/(route.cumulative[lo]-route.cumulative[lo-1]||1);return {x:mix(a.x,b.x,part),y:mix(a.y,b.y,part)};}
+ function buildRegion(id){const r=regions[id],x=r.x,y=r.y,seed=r.seed;
+  if(r.shape==='islands'){land(id,x,y,185,112,30,seed,1);land(id,x+130,y+125,62,32,14,seed+5);}
+  if(r.shape==='crescent'){for(let i=0;i<7;i++){const a=Math.PI*.82+i*.33;land(id,x+Math.cos(a)*260,y+Math.sin(a)*160,140-i*5,62+i*3,28+i*6,seed+i,i%3===0?1:0);}land(id,x,y,92,60,12,seed+15,1);}
+  if(r.shape==='canyon'){for(const side of [-1,1])for(let i=0;i<4;i++)land(id,x+side*(180+i%2*40),y-230+i*145,105,110,60+15*(i%2),seed+i+side+5,side<0?2:0,true);land(id,x,y,60,48,12,seed+19,1);}
+  if(r.shape==='spiral'){for(let i=0;i<10;i++){const a=-2.1+i*.52,rad=105+i*20;land(id,x+Math.cos(a)*rad,y+Math.sin(a)*rad*.72,95+i*3,55+i*2,18+i*6,seed+i,i>7?1:0);}land(id,x,y,65,50,18,seed+20,1);}
+  if(r.shape==='steps'){for(let i=0;i<9;i++)land(id,x-350+i*90,y+160-i*43+Math.sin(i)*35,48+(i%3)*12,30+(i%2)*15,15+i*5,seed+i,i%3===1?1:0);}
+  if(r.shape==='fracture'){for(let i=0;i<6;i++){const a=i*Math.PI/3;land(id,x+Math.cos(a)*200,y+Math.sin(a)*120,160,115,35+(i%3)*15,seed+i,i%2?2:0,true);}land(id,x,y,100,55,25,seed+20,1,true);}
+  if(r.shape==='quarry'){for(let i=0;i<9;i++){const a=i/9*Math.PI*2;land(id,x+Math.cos(a)*260,y+Math.sin(a)*155,110,62,70-(i%3)*14,seed+i,i%3===0?2:0,true);}land(id,x,y,110,65,8,seed+15,1);}
+  r.sites.forEach((s,i)=>{land(id,x+s[1],y+s[2],s[3],s[4],28+i*7,seed+40+i,s[5]?2:1,r.shape==='fracture');const points=spline([{x,y},{x:x+s[1]*.4-s[2]*.15,y:y+s[2]*.35+s[1]*.08},{x:x+s[1],y:y+s[2]}]);localRoutes.set(id+':'+i,measured(points));});
+  const random=rnd(seed+300);for(let i=0;i<12;i++){const a=random()*Math.PI*2,rad=390+random()*150;land(id,x+Math.cos(a)*rad,y+Math.sin(a)*rad*.72,20+random()*40,12+random()*23,5+random()*14,seed+100+i,0);}
+ }
+ regionIds.forEach(buildRegion);
+ regionIds.forEach(id=>{const r=regions[id];if(!r.parent)return;const parent=regions[r.parent];const gate=parent.sites.find(s=>s[5]===id);const dx=r.x-parent.x,dy=r.y-parent.y;const path=spline([{x:parent.x,y:parent.y},{x:parent.x+gate[1],y:parent.y+gate[2]},{x:parent.x+dx*.52-dy*.12,y:parent.y+dy*.52+dx*.12},{x:r.x-dx*.13,y:r.y-dy*.13},{x:r.x,y:r.y}]);const route={...measured(path),from:r.parent,to:id};routes.push(route);for(let i=0;i<7;i++){const p=sample(route,.25+i*.075);land('transit',p.x+(i%2?90:-90),p.y+(i%2?-55:60),60+i%3*20,32+i%2*10,10+i%3*12,r.seed+200+i,0);}});
+ terrain.sort((a,b)=>a.y-b.y);
+ function normalZoom(){return Math.min((W-35)/1040,(H-110)/730);}
+ function areaCamera(id){const r=regions[id];return {x:r.x,y:r.y,z:normalZoom()};}
+ function focusCamera(i){const r=regions[current],s=r.sites[i];return {x:r.x+s[1],y:r.y+s[2],z:normalZoom()*1.6};}
+ function mapCamera(){return {x:-100,y:-580,z:Math.min((W-100)/5300,(H-90)/5700)};}
+ function project(x,y){return {x:(x-camera.x)*camera.z+W/2,y:(y-camera.y)*camera.z+H*.52};}
+ function pathPolygon(points,shift=0,scale=1,cx=0,cy=0){ctx.beginPath();points.forEach((p,i)=>{const q=project(cx+(p.x-cx)*scale,cy+(p.y-cy)*scale+shift);if(i===0)ctx.moveTo(q.x,q.y);else ctx.lineTo(q.x,q.y);});ctx.closePath();}
+ function drawTerrain(t){const p=project(t.x,t.y),margin=Math.max(t.rx,t.ry)*camera.z+100;if(p.x<-margin||p.x>W+margin||p.y<-margin||p.y>H+margin)return;const palettes=[['#4b3726','#67492e','#8b6844'],['#705236','#98754c','#ba9461'],['#633f2b','#805035','#a66e48']];const col=palettes[t.tone];const depth=t.height*options.relief;pathPolygon(t.points,depth+8,1.04,t.x,t.y);ctx.fillStyle='#241b1560';ctx.fill();for(let i=3;i>=0;i--){pathPolygon(t.points,depth*i/3,1+i*.025,t.x,t.y);ctx.fillStyle=i===0?col[2]:i===1?col[1]:col[0];ctx.fill();ctx.strokeStyle='#d4ad6a22';ctx.lineWidth=.7;ctx.stroke();}if(camera.z>.22){pathPolygon(t.points,0,.8,t.x,t.y);ctx.strokeStyle='#e6c08830';ctx.lineWidth=.8;ctx.stroke();pathPolygon(t.points,0,.59,t.x,t.y);ctx.strokeStyle='#e6c08820';ctx.stroke();}}
+ function drawRoute(route,color,width=1.2){ctx.beginPath();route.points.forEach((p,i)=>{const s=project(p.x,p.y);if(i===0)ctx.moveTo(s.x,s.y);else ctx.lineTo(s.x,s.y);});ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineJoin='round';ctx.lineCap='round';ctx.stroke();}
+ function draw(){ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);ctx.fillStyle='#392c21';ctx.fillRect(0,0,W,H);
+  const spacing=180*camera.z;if(spacing>13){ctx.fillStyle='#ae8b5138';for(let x=((W/2-camera.x*camera.z)%spacing+spacing)%spacing;x<W;x+=spacing)for(let y=((H*.52-camera.y*camera.z)%spacing+spacing)%spacing;y<H;y+=spacing)ctx.fillRect(x,y,1,1);}
+  terrain.forEach(drawTerrain);
+  routes.forEach(r=>drawRoute(r,trip&&trip.edges?.includes(r)?'#edbf76':'#ad89544d',trip&&trip.edges?.includes(r)?2:1.1));
+  if(!overview||trip)regions[current].sites.forEach((s,i)=>drawRoute(localRoutes.get(current+':'+i),hoverKey===String(i)?'#f1ce91':'#d2ae795c',hoverKey===String(i)?2:1));
+  if(trip)drawRoute(trip.route,'#efc886',2);
+  const r=regions[current];if(!trip){const q=focus===null?project(r.x,r.y):project(r.x+r.sites[focus][1],r.y+r.sites[focus][2]);ctx.beginPath();ctx.arc(q.x,q.y,5,0,Math.PI*2);ctx.fillStyle='#f9ddaa';ctx.fill();ctx.beginPath();ctx.arc(q.x,q.y,10,0,Math.PI*2);ctx.strokeStyle='#e4bb76';ctx.lineWidth=1;ctx.stroke();}
+  else{const q=project(trip.position.x,trip.position.y);ctx.beginPath();ctx.arc(q.x,q.y,5,0,Math.PI*2);ctx.fillStyle='#ffdfaa';ctx.fill();ctx.beginPath();ctx.arc(q.x,q.y,11,0,Math.PI*2);ctx.strokeStyle='#deb980a0';ctx.lineWidth=1;ctx.stroke();}
+  positionMarkers();
+ }
+ function positionMarkers(){markerLayer.querySelectorAll('button').forEach(b=>{const p=project(Number(b.dataset.x),Number(b.dataset.y));b.style.left=p.x+'px';b.style.top=p.y+'px';const margin=W<600?24:80;b.hidden=!!trip||p.x<margin||p.x>W-margin||p.y<60||p.y>H-45;});}
+ function ancestry(id){const ids=[];while(id){ids.unshift(id);id=regions[id].parent;}return ids;}
+ function save(){window.openai?.setWidgetState?.({modelContent:{concept:'Winding Atlas — continuous camera',area:regions[current].title,geography:regions[current].geo,stop:focus===null?null:regions[current].sites[focus][0]},privateContent:{current,focus,overview,motion:options.motion,visited:[...visited]}})?.catch(()=>{});}
+ function entries(){if(overview)return regionIds.map((id,i)=>({label:regions[id].title,key:id,kind:'region',n:i+1,x:regions[id].x,y:regions[id].y}));const r=regions[current];return r.sites.map((s,i)=>({label:s[0],key:String(i),kind:s[5]?'region':'focus',n:i+1,x:r.x+s[1],y:r.y+s[2]}));}
+ function updateUI(){const r=regions[current];root.querySelector('h1').textContent=overview?'The whole atlas':r.title;root.querySelector('.ac-geography').textContent=overview?'SEVEN DIFFERENT LANDSCAPES':r.geo;root.querySelector('.ac-position').textContent=overview?'OVERVIEW':String(regionIds.indexOf(current)+1).padStart(2,'0')+' / 07';root.querySelector('[data-action="back"]').disabled=!trip&&!overview&&focus===null&&!r.parent;root.querySelector('[data-action="map"]').textContent=overview?'Return to area':'Whole atlas';root.querySelector('[data-action="motion"]').checked=options.motion;
+  root.querySelector('.ac-breadcrumb').innerHTML=ancestry(current).map((id,i,a)=>i===a.length-1?`<span aria-current="page">${esc(regions[id].title)}</span>`:`<button type="button" class="cursor-interaction" data-region="${id}">${esc(regions[id].title)}</button><span>/</span>`).join('')+(focus!==null?`<span>/</span><span>${esc(r.sites[focus][0])}</span>`:'');
+  const list=entries();markerLayer.innerHTML=list.map(e=>`<button type="button" class="ac-marker cursor-interaction" data-key="${e.key}" data-kind="${e.kind}" data-x="${e.x}" data-y="${e.y}" aria-label="${e.kind==='focus'?'Look closer at':'Travel to'} ${esc(e.label)}"><span>${String(e.n).padStart(2,'0')}</span><em>${esc(e.label)}${e.kind==='region'?' ↗':''}</em></button>`).join('');
+  nav.innerHTML=list.map(e=>`<button type="button" class="cursor-interaction" data-key="${e.key}"><span>${String(e.n).padStart(2,'0')}</span>${esc(e.label)}${e.kind==='region'?' ↗':''}</button>`).join('');
+  status.textContent=overview?'Choose a landscape to follow its route.':focus===null?r.note:r.sites[focus][0]+' — a sample content stop. Back returns to the full area.';
+  travelPanel.hidden=!trip;if(trip)travelPanel.querySelector('span').textContent='Following the path to '+trip.label+'…';
+  nav.querySelectorAll('button').forEach(b=>b.disabled=!!trip);
+ }
+ function regionPath(from,to){const a=ancestry(from),b=ancestry(to);let common=0;while(common<a.length&&common<b.length&&a[common]===b[common])common++;const hops=a.slice(common-1).reverse().concat(b.slice(common));const points=[],edges=[];for(let i=0;i<hops.length-1;i++){const edge=routes.find(r=>(r.from===hops[i]&&r.to===hops[i+1])||(r.to===hops[i]&&r.from===hops[i+1]));edges.push(edge);const p=edge.from===hops[i]?edge.points:[...edge.points].reverse();points.push(...(points.length?p.slice(1):p));}return {points,edges};}
+ function begin(points,end,label,done,edges=[]){if(trip)finish();const route=measured(points);if(!options.motion||motionMedia.matches||route.length<1){camera={...end};done();updateUI();draw();save();return;}trip={route,end,start:{...camera},startTime:performance.now(),duration:options.duration*(route.length<650?.62:1),position:{...points[0]},label,done,edges};updateUI();cancelAnimationFrame(frameId);frameId=requestAnimationFrame(tick);}
+ function tick(now){if(!trip)return;const t=Math.min(1,(now-trip.startTime)/trip.duration),u=smooth(t),p=sample(trip.route,u);trip.position=p;camera.x=p.x;camera.y=p.y;camera.z=mix(trip.start.z,trip.end.z,u)*(1-.18*Math.sin(Math.PI*t));draw();if(t<1)frameId=requestAnimationFrame(tick);else finish();}
+ function finish(){if(!trip)return;const ended=trip;trip=null;cancelAnimationFrame(frameId);camera={...ended.end};lastRoute=ended.route;ended.done();updateUI();draw();save();}
+ function travelTo(id){if(!regions[id])return;if(trip)finish();if(id===current){returnArea();return;}const link=regionPath(current,id);let points=link.points;if(focus!==null)points=[...localRoutes.get(current+':'+focus).points].reverse().concat(points.slice(1));if(overview)points=spline([{x:camera.x,y:camera.y},{x:regions[current].x,y:regions[current].y}]).concat(points.slice(1));overview=false;begin(points,areaCamera(id),regions[id].title,()=>{current=id;focus=null;visited.add(id);},link.edges);}
+ function lookAt(i){if(trip)finish();const r=regions[current];if(r.sites[i][5]){travelTo(r.sites[i][5]);return;}let points=localRoutes.get(current+':'+i).points;if(focus!==null)points=[...localRoutes.get(current+':'+focus).points].reverse().concat(points.slice(1));begin(points,focusCamera(i),r.sites[i][0],()=>{focus=i;});}
+ function returnArea(){if(trip)finish();if(overview){overview=false;const points=spline([{x:camera.x,y:camera.y},{x:regions[current].x,y:regions[current].y}]);begin(points,areaCamera(current),regions[current].title,()=>{focus=null;});return;}if(focus!==null){const points=[...localRoutes.get(current+':'+focus).points].reverse();begin(points,areaCamera(current),regions[current].title,()=>{focus=null;});return;}if(regions[current].parent)travelTo(regions[current].parent);}
+ function showMap(){if(trip)finish();if(overview){returnArea();return;}overview=true;focus=null;const end=mapCamera(),points=spline([{x:camera.x,y:camera.y},{x:mix(camera.x,end.x,.5),y:mix(camera.y,end.y,.5)},{x:end.x,y:end.y}]);begin(points,end,'the whole atlas',()=>{});}
+ root.addEventListener('click',event=>{const b=event.target.closest('button');if(!b||!root.contains(b))return;if(b.dataset.region){travelTo(b.dataset.region);return;}if(b.dataset.key!==undefined){if(overview)travelTo(b.dataset.key);else lookAt(Number(b.dataset.key));return;}if(b.dataset.action==='skip')finish();if(b.dataset.action==='back')returnArea();if(b.dataset.action==='map')showMap();});
+ root.addEventListener('change',event=>{if(event.target.dataset.action==='motion'){options.motion=event.target.checked;if(!options.motion)finish();save();}});
+ root.addEventListener('pointerover',event=>{const b=event.target.closest('[data-key]');hoverKey=b?.dataset.key??null;if(!trip)draw();});
+ root.addEventListener('pointerleave',()=>{hoverKey=null;if(!trip)draw();});
+ root.addEventListener('keydown',event=>{if(event.key==='Escape'){if(trip)finish();else returnArea();}});
+ function restore(saved){const p=saved?.privateContent;if(!p||!regions[p.current])return;current=p.current;focus=Number.isInteger(p.focus)&&regions[current].sites[p.focus]&&!regions[current].sites[p.focus][5]?p.focus:null;overview=p.overview===true;if(typeof p.motion==='boolean')options.motion=p.motion&&!motionMedia.matches;visited=new Set(Array.isArray(p.visited)?p.visited.filter(id=>regions[id]):[current]);}
+ function resize(){W=viewport.clientWidth||900;H=viewport.clientHeight||560;DPR=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(W*DPR);canvas.height=Math.round(H*DPR);if(trip){finish();}camera=overview?mapCamera():focus===null?areaCamera(current):focusCamera(focus);draw();}
+ restore(window.openai?.widgetState);updateUI();new ResizeObserver(resize).observe(viewport);resize();
+ window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState){if(trip){cancelAnimationFrame(frameId);trip=null;}restore(e.detail.globals.widgetState);updateUI();resize();}});
+ motionMedia.addEventListener('change',()=>{if(motionMedia.matches){options.motion=false;finish();updateUI();}});
+ if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:()=>{if(!options.motion)finish();updateUI();draw();}});tweak.addSlider(options,'duration',{label:'Travel time',min:1200,max:4200,step:200,unit:'ms'});tweak.addSlider(options,'relief',{label:'Terrain relief',min:.3,max:1.8,step:.1});}
+})();
+</script>

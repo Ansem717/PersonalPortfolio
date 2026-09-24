@@ -1,0 +1,227 @@
+{
+  "pages": 17,
+  "contentStops": 45,
+  "uniqueAssets": 15,
+  "images": 10,
+  "pdfs": 5,
+  "bytes": 435843,
+  "titleOverrides": [
+    {
+      "page": "Board Games/Demon Daybreak",
+      "source": "Meridian",
+      "preview": "Demon Daybreak"
+    },
+    {
+      "page": "Board Games/Dracing",
+      "source": "Rootbound",
+      "preview": "Dracing"
+    },
+    {
+      "page": "Board Games/Helios",
+      "source": "Cairn",
+      "preview": "Helios"
+    },
+    {
+      "page": "Board Games/Ondoka",
+      "source": "Tessera",
+      "preview": "Ondoka"
+    },
+    {
+      "page": "Other Projects",
+      "source": "Fathom",
+      "preview": "Other Projects"
+    },
+    {
+      "page": "Other Projects/OKAY-i",
+      "source": "Fathom",
+      "preview": "OKAY-i"
+    },
+    {
+      "page": "Other Projects/Skill Exchange",
+      "source": "Fathom",
+      "preview": "Skill Exchange"
+    },
+    {
+      "page": "Other Projects/Wednesday Games",
+      "source": "Fathom",
+      "preview": "Wednesday Games"
+    },
+    {
+      "page": "Video Games/PCGDungeon",
+      "source": "Fathom",
+      "preview": "PCGDungeon"
+    },
+    {
+      "page": "Video Games/Shellturr",
+      "source": "Pixel Forge",
+      "preview": "Shellturr"
+    },
+    {
+      "page": "Video Games/Strike Arena Wasteland",
+      "source": "Starling",
+      "preview": "Strike Arena: Wasteland"
+    },
+    {
+      "page": "Video Games/The Maddening Mercy",
+      "source": "Neon Drift",
+      "preview": "The Maddening Mercy"
+    },
+    {
+      "page": "Video Games/WHITESPACE",
+      "source": "Lumen",
+      "preview": "WHITESPACE"
+    }
+  ],
+  "warnings": [
+    {
+      "page": "home",
+      "type": "obsolete-design-instructions-hidden-in-preview"
+    },
+    {
+      "page": "home",
+      "type": "unresolved-placeholder-link",
+      "target": "Contact"
+    },
+    {
+      "page": "About Me",
+      "type": "legacy-image-syntax",
+      "target": "portrait.svg"
+    },
+    {
+      "page": "Board Games",
+      "type": "obsolete-design-instructions-hidden-in-preview"
+    },
+    {
+      "page": "Board Games",
+      "type": "legacy-child-alias",
+      "target": "Tessera",
+      "resolved": "Board Games/Ondoka"
+    },
+    {
+      "page": "Board Games",
+      "type": "legacy-child-alias",
+      "target": "Rootbound",
+      "resolved": "Board Games/Dracing"
+    },
+    {
+      "page": "Board Games",
+      "type": "legacy-child-alias",
+      "target": "Cairn",
+      "resolved": "Board Games/Helios"
+    },
+    {
+      "page": "Board Games",
+      "type": "legacy-child-alias",
+      "target": "Meridian",
+      "resolved": "Board Games/Demon Daybreak"
+    },
+    {
+      "page": "Board Games/Demon Daybreak",
+      "type": "legacy-image-syntax",
+      "target": "board.svg"
+    },
+    {
+      "page": "Board Games/Dracing",
+      "type": "legacy-image-syntax",
+      "target": "board.svg"
+    },
+    {
+      "page": "Board Games/Helios",
+      "type": "legacy-image-syntax",
+      "target": "board.svg"
+    },
+    {
+      "page": "Board Games/Ondoka",
+      "type": "legacy-image-syntax",
+      "target": "board.svg"
+    },
+    {
+      "page": "Other Projects",
+      "type": "missing-image",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Other Projects",
+      "type": "unresolved-placeholder-link",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Other Projects/OKAY-i",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Other Projects/Skill Exchange",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Other Projects/Wednesday Games",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Video Games",
+      "type": "missing-brief"
+    },
+    {
+      "page": "Video Games",
+      "type": "obsolete-design-instructions-hidden-in-preview"
+    },
+    {
+      "page": "Video Games",
+      "type": "legacy-child-alias",
+      "target": "Neon Drift",
+      "resolved": "Video Games/The Maddening Mercy"
+    },
+    {
+      "page": "Video Games",
+      "type": "legacy-child-alias",
+      "target": "Fathom",
+      "resolved": "Video Games/PCGDungeon"
+    },
+    {
+      "page": "Video Games",
+      "type": "legacy-child-alias",
+      "target": "Pixel Forge",
+      "resolved": "Video Games/Shellturr"
+    },
+    {
+      "page": "Video Games",
+      "type": "legacy-child-alias",
+      "target": "Starling",
+      "resolved": "Video Games/Strike Arena Wasteland"
+    },
+    {
+      "page": "Video Games",
+      "type": "legacy-child-alias",
+      "target": "Lumen",
+      "resolved": "Video Games/WHITESPACE"
+    },
+    {
+      "page": "Video Games/PCGDungeon",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Video Games/Shellturr",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Video Games/Strike Arena Wasteland",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Video Games/The Maddening Mercy",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    },
+    {
+      "page": "Video Games/WHITESPACE",
+      "type": "legacy-image-syntax",
+      "target": "cover.svg"
+    }
+  ]
+}

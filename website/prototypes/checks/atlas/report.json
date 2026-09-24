@@ -1,0 +1,170 @@
+{
+  "cameraMovement": "passed: distinct start, mid-path, and arrival frames",
+  "nestedNavigation": "passed",
+  "localStopsAndReturn": "passed",
+  "overviewRouting": "passed",
+  "skipAndReducedMotion": "passed",
+  "errors": [],
+  "layouts": [
+    {
+      "title": "WHITESPACE",
+      "width": 1024,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "WHITESPACE",
+      "width": 600,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "WHITESPACE",
+      "width": 390,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "WHITESPACE",
+      "width": 320,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "Strike Arena: Wasteland",
+      "width": 1024,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "Strike Arena: Wasteland",
+      "width": 600,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "Strike Arena: Wasteland",
+      "width": 390,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "Strike Arena: Wasteland",
+      "width": 320,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "The Maddening Mercy",
+      "width": 1024,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "The Maddening Mercy",
+      "width": 600,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "The Maddening Mercy",
+      "width": 390,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "The Maddening Mercy",
+      "width": 320,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "Shellturr",
+      "width": 1024,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "Shellturr",
+      "width": 600,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "Shellturr",
+      "width": 390,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "Shellturr",
+      "width": 320,
+      "overflow": false,
+      "visible": 3,
+      "total": 3,
+      "overlaps": []
+    },
+    {
+      "title": "PCGDungeon",
+      "width": 1024,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "PCGDungeon",
+      "width": 600,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "PCGDungeon",
+      "width": 390,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    },
+    {
+      "title": "PCGDungeon",
+      "width": 320,
+      "overflow": false,
+      "visible": 4,
+      "total": 4,
+      "overlaps": []
+    }
+  ]
+}

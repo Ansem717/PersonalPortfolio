@@ -1,0 +1,2157 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Portfolio Worlds</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Portfolio Worlds" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Portfolio Worlds&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 14px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 10px);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead th {
+  padding-block: 8px;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 16%, transparent);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 6px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+#widget &gt; :not(.card, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover,
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, var(--font-size-normal));
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+
+  .form-range::-webkit-slider-runnable-track {
+    height: 44px;
+  }
+
+  .form-range::-moz-range-track {
+    height: 44px;
+  }
+
+  .form-range::-webkit-slider-thumb {
+    margin-top: 12px;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;portfolio-worlds&quot; aria-label=&quot;Portfolio navigation design comparison&quot;&gt;
+  &lt;div class=&quot;pw-selector&quot; aria-label=&quot;Design concepts&quot;&gt;
+    &lt;button type=&quot;button&quot; data-mode=&quot;fold&quot; aria-pressed=&quot;true&quot; class=&quot;cursor-interaction&quot;&gt;&lt;small&gt;01 / UNFOLD&lt;/small&gt;&lt;span&gt;The Folded World&lt;/span&gt;&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-mode=&quot;cabinet&quot; aria-pressed=&quot;false&quot; class=&quot;cursor-interaction&quot;&gt;&lt;small&gt;02 / ENTER&lt;/small&gt;&lt;span&gt;Cabinet of Worlds&lt;/span&gt;&lt;/button&gt;
+    &lt;button type=&quot;button&quot; data-mode=&quot;atlas&quot; aria-pressed=&quot;false&quot; class=&quot;cursor-interaction&quot;&gt;&lt;small&gt;03 / TRAVEL&lt;/small&gt;&lt;span&gt;The Winding Atlas&lt;/span&gt;&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pw-shell&quot; data-world=&quot;fold&quot;&gt;
+    &lt;header class=&quot;pw-header&quot;&gt;
+      &lt;button type=&quot;button&quot; class=&quot;pw-brand cursor-interaction&quot; data-page=&quot;home&quot; aria-label=&quot;Andy Malik — Home&quot;&gt;am&lt;span&gt;ANDY MALIK&lt;/span&gt;&lt;/button&gt;
+      &lt;div class=&quot;pw-header-actions&quot;&gt;
+        &lt;button type=&quot;button&quot; data-page=&quot;about&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;About Me&lt;/button&gt;
+        &lt;button type=&quot;button&quot; data-action=&quot;resume&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;Résumé&lt;/button&gt;
+        &lt;button type=&quot;button&quot; data-action=&quot;index&quot; aria-expanded=&quot;false&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;Contents +&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+    &lt;nav class=&quot;pw-crumbs&quot; aria-label=&quot;Page ancestors&quot;&gt;&lt;/nav&gt;
+    &lt;section class=&quot;pw-index&quot; aria-label=&quot;Direct page navigation&quot; hidden&gt;&lt;/section&gt;
+    &lt;section class=&quot;pw-resume&quot; aria-label=&quot;Résumé shortcut preview&quot; hidden&gt;
+      &lt;div&gt;&lt;small&gt;DIRECT ACCESS / RECRUITER SHORTCUT&lt;/small&gt;&lt;h2&gt;Your résumé, one click away.&lt;/h2&gt;&lt;p&gt;This is the résumé shortcut destination in the prototype. The finished site will link to your existing role-specific PDFs.&lt;/p&gt;&lt;/div&gt;
+      &lt;div class=&quot;pw-resume-links&quot;&gt;&lt;span&gt;Producer&lt;/span&gt;&lt;span&gt;Gameplay systems&lt;/span&gt;&lt;span&gt;Game design&lt;/span&gt;&lt;span&gt;Full stack&lt;/span&gt;&lt;span&gt;Educator&lt;/span&gt;&lt;/div&gt;
+      &lt;button type=&quot;button&quot; data-action=&quot;resume&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;Close résumé preview ×&lt;/button&gt;
+    &lt;/section&gt;
+    &lt;main class=&quot;pw-stage&quot; aria-label=&quot;Spatial page explorer&quot;&gt;&lt;/main&gt;
+    &lt;footer class=&quot;pw-footer&quot;&gt;&lt;span class=&quot;pw-location&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;&lt;div&gt;&lt;button type=&quot;button&quot; data-action=&quot;parent&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;← Parent&lt;/button&gt;&lt;button type=&quot;button&quot; data-page=&quot;home&quot; class=&quot;pw-quiet cursor-interaction&quot;&gt;Overview&lt;/button&gt;&lt;/div&gt;&lt;/footer&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pw-caption&quot;&gt;&lt;span class=&quot;pw-mechanic&quot;&gt;&lt;/span&gt;&lt;span&gt;Navigation study · illustrative copy&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+#portfolio-worlds { --pw-ink:#f3e8d5; --pw-muted:#cfbca1; --pw-bg:#2c211b; --pw-plane:#77543a; --pw-clay:#ae6549; --pw-brass:#c4a16c; color:var(--pw-ink); font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.5; width:100%; }
+#portfolio-worlds * {box-sizing:border-box;}
+#portfolio-worlds button {font:inherit;color:inherit;}
+#portfolio-worlds button:disabled {opacity:.45;}
+#portfolio-worlds [hidden] {display:none !important;}
+#portfolio-worlds button {touch-action:manipulation;}
+#portfolio-worlds .pw-selector {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-bottom:12px;}
+#portfolio-worlds .pw-selector button {background:#3b2c23;border:0;border-bottom:3px solid transparent;text-align:left;padding:15px 18px;min-height:80px;}
+#portfolio-worlds .pw-selector button[aria-pressed=&quot;true&quot;] {background:#65452f;border-bottom-color:var(--pw-brass);}
+#portfolio-worlds small {display:block;font:11px/1.5 Arial,Helvetica,sans-serif;letter-spacing:1.8px;font-weight:400;}
+#portfolio-worlds .pw-selector span {display:block;font:20px/1.25 Georgia,serif;margin-top:7px;}
+#portfolio-worlds .pw-shell {background:var(--pw-bg);position:relative;isolation:isolate;}
+#portfolio-worlds .pw-header {display:flex;align-items:center;justify-content:space-between;padding:15px 24px;gap:12px;border-bottom:1px solid #775a423d;}
+#portfolio-worlds .pw-brand {display:flex;align-items:center;gap:13px;background:transparent;border:0;font:italic 32px/1 Georgia,serif;padding:4px 0;}
+#portfolio-worlds .pw-brand span {font:10px/1.4 Arial,sans-serif;letter-spacing:2px;}
+#portfolio-worlds .pw-header-actions {display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;}
+#portfolio-worlds .pw-quiet {background:transparent;border:1px solid #b99a7050;padding:8px 12px;min-height:38px;}
+#portfolio-worlds .pw-quiet:hover {background:#ffffff0c;}
+#portfolio-worlds .pw-crumbs {display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:14px 24px;min-height:50px;color:var(--pw-muted);font-size:12px;}
+#portfolio-worlds .pw-crumbs button {border:0;border-bottom:1px solid #b99a7050;background:transparent;padding:3px 0;}
+#portfolio-worlds .pw-crumbs span:last-child {color:var(--pw-ink);}
+#portfolio-worlds .pw-stage {position:relative;min-height:580px;perspective:1600px;overflow:hidden;}
+#portfolio-worlds .pw-scene {position:relative;min-height:580px;transform-origin:50% 50%;}
+#portfolio-worlds h1 {font:400 clamp(36px,5.3vw,66px)/1.04 Georgia,&#x27;Times New Roman&#x27;,serif;letter-spacing:-2px;margin:15px 0 20px;overflow-wrap:anywhere;}
+#portfolio-worlds h2 {font:400 30px/1.2 Georgia,serif;margin:12px 0;}
+#portfolio-worlds p {color:var(--pw-muted);max-width:42ch;margin:0;}
+#portfolio-worlds .pw-intro {position:relative;z-index:2;}
+#portfolio-worlds .pw-intro small {color:var(--pw-brass);}
+#portfolio-worlds .pw-open {position:relative;border:0;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px;padding:26px;transition:filter 180ms,translate 220ms;min-width:0;}
+#portfolio-worlds .pw-open:hover {filter:brightness(1.12);translate:0 -4px;}
+#portfolio-worlds .pw-open strong {font:400 25px/1.12 Georgia,serif;max-width:18ch;overflow-wrap:anywhere;}
+#portfolio-worlds .pw-open .pw-brief {font:12px/1.5 Arial,sans-serif;max-width:29ch;opacity:.88;}
+#portfolio-worlds .pw-open .pw-enter {font:11px/1.5 Arial,sans-serif;letter-spacing:1px;margin-top:6px;}
+#portfolio-worlds .pw-number {position:absolute;top:18px;left:24px;font:11px/1 Arial,sans-serif;letter-spacing:2px;opacity:.7;}
+#portfolio-worlds .pw-visited {position:absolute;top:18px;right:22px;font:10px/1 Arial,sans-serif;letter-spacing:1px;}
+#portfolio-worlds .pw-footer {padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #775a4260;color:var(--pw-muted);font-size:12px;}
+#portfolio-worlds .pw-footer&gt;div {display:flex;gap:6px;}
+#portfolio-worlds .pw-caption {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px;font:12px/1.5 Arial,sans-serif;color:light-dark(#6b5342,#d7c3a9);}
+#portfolio-worlds .pw-index {padding:20px 24px;background:#493527;border-block:1px solid #93724e;}
+#portfolio-worlds .pw-index-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;margin-top:15px;}
+#portfolio-worlds .pw-index button {text-align:left;background:transparent;border:0;border-bottom:1px solid #99775050;padding:10px 4px;min-height:42px;font-size:13px;}
+#portfolio-worlds .pw-index button:hover {background:#ffffff0c;}
+#portfolio-worlds .pw-index small {color:var(--pw-muted);margin-bottom:12px;}
+#portfolio-worlds .pw-index button span {display:block;color:var(--pw-muted);font-size:10px;}
+#portfolio-worlds .pw-resume {padding:28px;display:grid;grid-template-columns:1.6fr 1fr;gap:24px;background:#63432e;}
+#portfolio-worlds .pw-resume-links {display:flex;flex-direction:column;gap:10px;color:var(--pw-ink);}
+#portfolio-worlds .pw-resume-links span {padding-bottom:8px;border-bottom:1px solid #c4a16c50;}
+/* Fold: a broad page plane and its asymmetric hinged extensions. */
+#portfolio-worlds .pw-fold {padding:42px 34px 30px;display:grid;grid-template-columns:34% 1fr;gap:20px;background:linear-gradient(112deg,#473121 0 33%,#33241b 33% 68%,#2c211b 68%);}
+#portfolio-worlds .pw-fold .pw-intro {padding:20px 10px 0 0;}
+#portfolio-worlds .pw-fold .pw-intro:after {content:&#x27;&#x27;;display:block;width:64px;height:64px;border:1px solid #c4a16c66;transform:rotate(45deg);margin:60px 0 0 18px;box-shadow:18px -18px 0 -1px #473121,18px -18px 0 0 #c4a16c33;}
+#portfolio-worlds .pw-folds {display:grid;grid-template-columns:1.62fr 1fr;grid-template-rows:minmax(205px,1.6fr) minmax(145px,1fr) auto;align-items:stretch;gap:1px;transform:rotate(-3deg);padding:10px 6px 22px;}
+#portfolio-worlds .pw-folds .pw-open {box-shadow:7px 13px 20px #170c0866;background:#98734f;}
+#portfolio-worlds .pw-folds .pw-open:after {content:&#x27;&#x27;;position:absolute;right:0;top:0;width:32px;height:32px;background:linear-gradient(45deg,#271b1800 48%,#e2c59e70 50%);pointer-events:none;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(1) {background:#dfc6a1;color:#3c2b20;transform:rotate(3deg);z-index:2;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(2) {background:var(--pw-clay);margin-top:30px;transform:rotate(7deg);}
+#portfolio-worlds .pw-folds .pw-open:nth-child(3) {background:#79573c;margin-left:30px;transform:rotate(-2deg);}
+#portfolio-worlds .pw-folds .pw-open:nth-child(4) {background:#b18a5d;color:#31251b;transform:rotate(5deg);margin-bottom:20px;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) {grid-column:1/-1;margin-left:44%;min-height:95px;background:#65452f;padding:20px;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) .pw-number {display:none;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) .pw-brief {display:none;}
+/* Cabinet: shared structural shelves, inset cavities and varied depths. */
+#portfolio-worlds .pw-cabinet {display:grid;grid-template-columns:27% 1fr;gap:26px;padding:24px 30px 32px 40px;background:linear-gradient(90deg,#9b7042 0 9px,#3a281d 9px 17px,#2c211b 17px);}
+#portfolio-worlds .pw-cabinet .pw-intro {padding:38px 0;}
+#portfolio-worlds .pw-cabinet .pw-intro h1 {font-size:clamp(36px,4.6vw,55px);}
+#portfolio-worlds .pw-cabinet .pw-intro:after {content:&#x27;&#x27;;display:block;width:55%;height:70px;margin-top:50px;border:8px solid #735034;box-shadow:inset 0 8px 14px #160c0b;}
+#portfolio-worlds .pw-cells {display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1.3fr 1fr 1fr;gap:11px;background:#88603f;padding:11px;box-shadow:12px 14px 0 #1d1511,0 0 0 1px #b58b54;}
+#portfolio-worlds .pw-cells .pw-open {background:linear-gradient(140deg,#291c15,#5a3b28);box-shadow:inset 9px 10px 15px #160d0990;justify-content:flex-end;padding:24px 22px;}
+#portfolio-worlds .pw-cells .pw-open:first-child {grid-row:span 2;background:radial-gradient(ellipse at 50% 28%,#88684a,#36251b 70%);padding-top:150px;}
+#portfolio-worlds .pw-cells .pw-open:first-child:before {content:&#x27;&#x27;;position:absolute;top:50px;left:35%;width:70px;height:86px;background:linear-gradient(120deg,#dbb986 0 48%,#886343 49%);transform:rotate(-12deg) skewY(10deg);box-shadow:15px 20px 25px #120b0960;}
+#portfolio-worlds .pw-cells .pw-open:nth-child(2) {background:linear-gradient(130deg,#553023,var(--pw-clay));}
+#portfolio-worlds .pw-cells .pw-open:nth-child(4) {background:linear-gradient(140deg,#412e1e,#765331);}
+#portfolio-worlds .pw-cells .pw-open strong {font-size:23px;}
+#portfolio-worlds .pw-cells .pw-open .pw-brief {font-size:12px;}
+#portfolio-worlds .pw-cells .pw-open:nth-child(n+3) .pw-brief {display:none;}
+/* Atlas: directional terraces connected by paths, labels stay flat. */
+#portfolio-worlds .pw-atlas {background:radial-gradient(ellipse at 72% 45%,#654a31 0,#3a2a1e 45%,#2c211b 78%);padding:30px;}
+#portfolio-worlds .pw-atlas .pw-intro {position:absolute;left:40px;top:42px;width:31%;}
+#portfolio-worlds .pw-atlas .pw-intro h1 {font-size:clamp(36px,4.8vw,60px);}
+#portfolio-worlds .pw-atlas .pw-intro p {font-size:13px;}
+#portfolio-worlds .pw-routes {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+#portfolio-worlds .pw-routes path {fill:none;stroke:#bd9860;stroke-width:1.3;opacity:.65;}
+#portfolio-worlds .pw-routes .pw-contour {stroke:#b99a70;opacity:.13;}
+#portfolio-worlds .pw-islands {position:relative;height:520px;}
+#portfolio-worlds .pw-islands .pw-open {position:absolute;width:25%;min-height:145px;padding:28px 20px 20px;background:#8b6845;box-shadow:0 9px 0 #5e412b,0 17px 0 #483222,10px 27px 24px #160d0a70;border-radius:38% 13% 26% 8% / 13% 12% 17% 14%;}
+#portfolio-worlds .pw-islands .pw-open:first-child {left:5%;top:55%;width:32%;background:#c8a574;color:#352619;min-height:174px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(2) {left:44%;top:34%;width:31%;background:var(--pw-clay);min-height:155px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(3) {right:1%;top:1%;width:29%;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(4) {right:0;bottom:0;width:23%;background:#685039;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(5) {left:39%;bottom:0;width:28%;background:#795e3c;min-height:115px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(n+3) .pw-brief {display:none;}
+#portfolio-worlds .pw-islands .pw-open strong {font-size:23px;}
+#portfolio-worlds .pw-islands .pw-number {top:14px;}
+#portfolio-worlds .pw-islands .pw-visited {display:none;}
+/* Leaf pages: navigable sections rather than a long scrolling article. */
+#portfolio-worlds .pw-reading {display:grid;grid-template-columns:29% 1fr;gap:32px;padding:34px;min-height:550px;background:linear-gradient(120deg,#4c3525,#2c211b 65%);}
+#portfolio-worlds .pw-reading .pw-intro h1 {font-size:clamp(32px,4.5vw,52px);}
+#portfolio-worlds .pw-chapters {display:flex;flex-direction:column;gap:0;margin-top:30px;}
+#portfolio-worlds .pw-chapters button {text-align:left;background:transparent;border:0;border-bottom:1px solid #ac8c6140;padding:12px 0;color:var(--pw-muted);}
+#portfolio-worlds .pw-chapters button[aria-pressed=&quot;true&quot;] {color:var(--pw-ink);border-bottom-color:var(--pw-brass);}
+#portfolio-worlds .pw-sheet {align-self:center;position:relative;padding:40px;background:#c4a27a;color:#34261d;min-height:350px;box-shadow:14px 16px 0 #61442e;}
+#portfolio-worlds .pw-sheet p {color:#4b3728;font:17px/1.65 Georgia,serif;}
+#portfolio-worlds .pw-sheet h2 {font-size:36px;}
+#portfolio-worlds .pw-sheet .pw-shape {height:94px;margin:18px 0 25px;position:relative;background:linear-gradient(135deg,#af7d51 0 38%,#ead4b2 38% 61.8%,#735037 61.8%);}
+#portfolio-worlds .pw-sheet .pw-next {background:#433020;color:#f3e8d5;border:0;padding:12px 18px;margin-top:24px;}
+#portfolio-worlds [data-world=&quot;fold&quot;] .pw-sheet {transform:rotate(-2deg);transform-origin:left center;clip-path:polygon(0 0,94% 0,100% 7%,100% 100%,0 100%);}
+#portfolio-worlds [data-world=&quot;cabinet&quot;] .pw-sheet {background:#6b4930;color:var(--pw-ink);border:12px solid #9a7149;box-shadow:inset 9px 10px 14px #251710,13px 15px 0 #1d1511;}
+#portfolio-worlds [data-world=&quot;cabinet&quot;] .pw-sheet p {color:#e6cfad;}
+#portfolio-worlds [data-world=&quot;atlas&quot;] .pw-sheet {background:#ad8258;border-radius:35% 8% 15% 6% / 8% 8% 9% 6%;box-shadow:0 13px 0 #765334,0 25px 0 #563b28,12px 38px 20px #190f0a80;transform:translateY(-15px);}
+#portfolio-worlds .pw-section-counter {margin-bottom:16px;}
+@media (max-width:700px) {
+ #portfolio-worlds .pw-header {padding:14px;align-items:flex-start;}
+ #portfolio-worlds .pw-brand span {display:none;}
+ #portfolio-worlds .pw-selector button {padding:12px 9px;}
+ #portfolio-worlds .pw-selector span {font-size:16px;}
+ #portfolio-worlds .pw-selector small {font-size:10px;letter-spacing:.8px;}
+ #portfolio-worlds .pw-crumbs {padding:12px 16px;}
+ #portfolio-worlds .pw-fold,#portfolio-worlds .pw-cabinet {grid-template-columns:1fr;padding:22px;gap:24px;}
+ #portfolio-worlds .pw-intro {padding:0 !important;}
+ #portfolio-worlds h1 {font-size:42px !important;margin:10px 0;letter-spacing:-1px;}
+ #portfolio-worlds .pw-intro:after {display:none !important;}
+ #portfolio-worlds .pw-folds {grid-template-rows:minmax(200px,1.3fr) minmax(160px,1fr) auto;transform:rotate(-1deg);padding:0 8px 14px;}
+ #portfolio-worlds .pw-open {padding:22px 16px;}
+ #portfolio-worlds .pw-open strong {font-size:23px;}
+ #portfolio-worlds .pw-number {left:16px;}
+ #portfolio-worlds .pw-visited {display:none;}
+ #portfolio-worlds .pw-cells {min-height:480px;}
+ #portfolio-worlds .pw-atlas {padding:22px 14px;}
+ #portfolio-worlds .pw-atlas .pw-intro {position:relative;left:auto;top:auto;width:auto;padding:0 8px !important;}
+ #portfolio-worlds .pw-islands {height:650px;margin-top:25px;}
+ #portfolio-worlds .pw-islands .pw-open {min-height:130px !important;width:44% !important;padding:30px 15px 18px;}
+ #portfolio-worlds .pw-islands .pw-open:first-child {left:0;top:0;width:51% !important;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(2) {left:auto;right:0;top:24%;width:48% !important;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(3) {left:0;right:auto;top:46%;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(4) {right:0;bottom:6%;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(5) {left:0;bottom:0;}
+ #portfolio-worlds .pw-reading {grid-template-columns:1fr;padding:24px;gap:26px;}
+ #portfolio-worlds .pw-chapters {flex-direction:row;gap:15px;flex-wrap:wrap;margin-top:14px;}
+ #portfolio-worlds .pw-sheet {padding:28px;min-height:330px;}
+ #portfolio-worlds .pw-sheet h2 {font-size:30px;}
+ #portfolio-worlds .pw-index-list {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #portfolio-worlds .pw-resume {grid-template-columns:1fr;}
+ #portfolio-worlds .pw-footer {padding:14px;align-items:flex-start;}
+ #portfolio-worlds .pw-footer&gt;div {flex-direction:column;}
+}
+@media (max-width:390px) {
+ #portfolio-worlds .pw-selector span {font-size:14px;}
+ #portfolio-worlds .pw-header-actions {gap:3px;}
+ #portfolio-worlds .pw-header-actions button {padding:9px 7px;font-size:12px;}
+ #portfolio-worlds .pw-folds {grid-template-columns:1fr 1fr;}
+ #portfolio-worlds .pw-folds .pw-open:nth-child(3) {margin-left:0;}
+ #portfolio-worlds .pw-folds .pw-open:nth-child(5) {margin-left:10%;}
+ #portfolio-worlds .pw-open strong,#portfolio-worlds .pw-cells .pw-open strong,#portfolio-worlds .pw-islands .pw-open strong {font-size:20px;}
+ #portfolio-worlds .pw-cells .pw-open {padding:32px 12px 18px;}
+ #portfolio-worlds .pw-cells .pw-open:first-child:before {width:42px;height:70px;left:27%;}
+ #portfolio-worlds .pw-index-list {grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce) {#portfolio-worlds * {transition:none !important;}}
+@media (pointer:coarse) {#portfolio-worlds .pw-quiet,#portfolio-worlds .pw-crumbs button {min-height:44px;}}
+&lt;/style&gt;
+&lt;script&gt;
+(() =&gt; {
+ const root=document.getElementById(&#x27;portfolio-worlds&#x27;);
+ const stage=root.querySelector(&#x27;.pw-stage&#x27;);
+ const shell=root.querySelector(&#x27;.pw-shell&#x27;);
+ const pages={
+ home:{title:&#x27;Andy Malik&#x27;,brief:&#x27;A collection of pages. Choose a direction and step inside.&#x27;,children:[&#x27;about&#x27;,&#x27;video&#x27;,&#x27;board&#x27;,&#x27;other&#x27;]},
+ about:{title:&#x27;About Me&#x27;,brief:&#x27;Background, interests, and a direct route to the résumé.&#x27;,parent:&#x27;home&#x27;,children:[]},
+ video:{title:&#x27;Video Games&#x27;,brief:&#x27;Five pages to explore. Each one can open into a world of its own.&#x27;,parent:&#x27;home&#x27;,children:[&#x27;white&#x27;,&#x27;strike&#x27;,&#x27;mercy&#x27;,&#x27;shell&#x27;,&#x27;dungeon&#x27;]},
+ board:{title:&#x27;Board Games&#x27;,brief:&#x27;Four places to explore through a different kind of play.&#x27;,parent:&#x27;home&#x27;,children:[&#x27;ondoka&#x27;,&#x27;helios&#x27;,&#x27;dracing&#x27;,&#x27;demon&#x27;]},
+ other:{title:&#x27;Other Projects&#x27;,brief:&#x27;A place for the ideas that take their own direction.&#x27;,parent:&#x27;home&#x27;,children:[&#x27;wednesday&#x27;,&#x27;okay&#x27;,&#x27;skill&#x27;]},
+ white:{title:&#x27;WHITESPACE&#x27;,brief:&#x27;Open a page within a page. Follow the sample Design Notes branch.&#x27;,parent:&#x27;video&#x27;,children:[&#x27;notes&#x27;]},
+ strike:{title:&#x27;Strike Arena: Wasteland&#x27;,brief:&#x27;A display title with punctuation, independent of its folder name.&#x27;,parent:&#x27;video&#x27;,children:[]},
+ mercy:{title:&#x27;The Maddening Mercy&#x27;,brief:&#x27;Enter this page and move between its sample sections.&#x27;,parent:&#x27;video&#x27;,children:[]},
+ shell:{title:&#x27;Shellturr&#x27;,brief:&#x27;A separate page with the same simple navigation.&#x27;,parent:&#x27;video&#x27;,children:[]},
+ dungeon:{title:&#x27;PCGDungeon&#x27;,brief:&#x27;One more destination in this collection.&#x27;,parent:&#x27;video&#x27;,children:[]},
+ ondoka:{title:&#x27;Ondoka&#x27;,parent:&#x27;board&#x27;,children:[]},helios:{title:&#x27;Helios&#x27;,parent:&#x27;board&#x27;,children:[]},dracing:{title:&#x27;Dracing&#x27;,parent:&#x27;board&#x27;,children:[]},demon:{title:&#x27;Demon Daybreak&#x27;,parent:&#x27;board&#x27;,children:[]},
+ wednesday:{title:&#x27;Wednesday Games&#x27;,parent:&#x27;other&#x27;,children:[]},okay:{title:&#x27;OKAY-i&#x27;,parent:&#x27;other&#x27;,children:[]},skill:{title:&#x27;Skill Exchange&#x27;,parent:&#x27;other&#x27;,children:[]},
+ notes:{title:&#x27;Design Notes&#x27;,brief:&#x27;Demo child page · one level deeper into the collection.&#x27;,parent:&#x27;white&#x27;,children:[&#x27;iteration&#x27;],demo:true},
+ iteration:{title:&#x27;An Iteration&#x27;,brief:&#x27;Demo child page · the same navigation works at any depth.&#x27;,parent:&#x27;notes&#x27;,children:[],demo:true}
+ };
+ const modes={fold:{name:&#x27;The Folded World&#x27;,verb:&#x27;Unfold&#x27;,cue:&#x27;Open inward. Fold outward.&#x27;,depth:&#x27;fold&#x27;},cabinet:{name:&#x27;Cabinet of Worlds&#x27;,verb:&#x27;Enter&#x27;,cue:&#x27;Enter a compartment. Find a world inside.&#x27;,depth:&#x27;room&#x27;},atlas:{name:&#x27;The Winding Atlas&#x27;,verb:&#x27;Travel&#x27;,cue:&#x27;Choose a path. Follow it deeper.&#x27;,depth:&#x27;terrace&#x27;}};
+ const settings={motion:true,duration:520,accent:&#x27;#ae6549&#x27;};
+ let state={mode:&#x27;fold&#x27;,page:&#x27;video&#x27;,section:0,visited:[&#x27;video&#x27;]};
+ function restored(value){const p=value?.privateContent;if(p&amp;&amp;pages[p.page]&amp;&amp;modes[p.mode]){state={mode:p.mode,page:p.page,section:Math.max(0,Math.min(2,Number(p.section)||0)),visited:Array.isArray(p.visited)?p.visited.filter(x=&gt;pages[x]):[]};}}
+ restored(window.openai?.widgetState);
+ function save(){window.openai?.setWidgetState?.({modelContent:{concept:modes[state.mode].name,page:pages[state.page].title,section:[&#x27;Overview&#x27;,&#x27;Approach&#x27;,&#x27;Reflection&#x27;][state.section]},privateContent:state})?.catch(()=&gt;{});}
+ const esc=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;,&quot;&#x27;&quot;:&#x27;&amp;#39;&#x27;}[c]));
+ function ancestors(id){const list=[];while(id){list.unshift(id);id=pages[id].parent;}return list;}
+ function btn(id,i){const p=pages[id];return `&lt;button type=&quot;button&quot; class=&quot;pw-open cursor-interaction&quot; data-page=&quot;${id}&quot; aria-label=&quot;${modes[state.mode].verb} ${esc(p.title)}&quot;&gt;&lt;span class=&quot;pw-number&quot;&gt;${String(i+1).padStart(2,&#x27;0&#x27;)}&lt;/span&gt;${state.visited.includes(id)?&#x27;&lt;span class=&quot;pw-visited&quot;&gt;VISITED&lt;/span&gt;&#x27;:&#x27;&#x27;}&lt;strong&gt;${esc(p.title)}&lt;/strong&gt;&lt;span class=&quot;pw-brief&quot;&gt;${esc(p.brief||&#x27;Explore this page and its sample sections.&#x27;)}&lt;/span&gt;&lt;span class=&quot;pw-enter&quot;&gt;${modes[state.mode].verb} page ↗&lt;/span&gt;&lt;/button&gt;`;}
+ function intro(p){return `&lt;div class=&quot;pw-intro&quot;&gt;&lt;small&gt;${p.demo?&#x27;SAMPLE BRANCH&#x27;:state.page===&#x27;home&#x27;?&#x27;A PERSONAL COLLECTION&#x27;:&#x27;A PAGE / A PLACE&#x27;}&lt;/small&gt;&lt;h1&gt;${esc(p.title)}&lt;/h1&gt;&lt;p&gt;${esc(p.brief||&#x27;A page in the collection. Explore the sample sections below.&#x27;)}&lt;/p&gt;&lt;/div&gt;`;}
+ function routes(){return &#x27;&lt;svg class=&quot;pw-routes&quot; aria-hidden=&quot;true&quot; preserveAspectRatio=&quot;none&quot; viewBox=&quot;0 0 1000 580&quot;&gt;&lt;path d=&quot;M190 430 C370 430 390 285 585 285 S730 92 850 100 M585 285 C650 390 590 480 555 520 M585 285 C730 360 795 450 905 500&quot;/&gt;&lt;path class=&quot;pw-contour&quot; d=&quot;M0 450 C130 260 230 620 430 390 S580 60 800 60 S1040 230 1100 0 M-50 480 C120 290 220 650 450 415 S600 90 820 90 S1060 260 1100 20 M-70 510 C100 320 210 680 470 440 S620 120 840 120 S1080 290 1120 40&quot;/&gt;&lt;/svg&gt;&#x27;;}
+ function leaf(p){const titles=[&#x27;The opening&#x27;,&#x27;The approach&#x27;,&#x27;A closer look&#x27;];const text=state.page===&#x27;about&#x27;?[&#x27;A clear introduction belongs here. A recruiter can reach this page from every place in the portfolio.&#x27;,&#x27;This section can hold your background and interests. All copy in this study is illustrative.&#x27;,&#x27;The résumé shortcut above stays available without completing a tour.&#x27;]:[&#x27;This is a sample reading surface for &#x27;+p.title+&#x27;. Your Markdown introduction and imagery would appear here.&#x27;,&#x27;Move between sections without losing your place. In the finished site, these landmarks would come from your Markdown headings.&#x27;,&#x27;A final detail, reflection, or supporting image can live here. Return to the containing page whenever you like.&#x27;];return `&lt;div class=&quot;pw-scene pw-reading&quot;&gt;${intro(p).replace(&#x27;&lt;/div&gt;&#x27;,`&lt;div class=&quot;pw-chapters&quot; aria-label=&quot;Page sections&quot;&gt;${[&#x27;Overview&#x27;,&#x27;Approach&#x27;,&#x27;Reflection&#x27;].map((x,i)=&gt;`&lt;button type=&quot;button&quot; class=&quot;cursor-interaction&quot; data-section=&quot;${i}&quot; aria-pressed=&quot;${state.section===i}&quot;&gt;${String(i+1).padStart(2,&#x27;0&#x27;)} / ${x}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;`)}&lt;article class=&quot;pw-sheet&quot;&gt;&lt;small class=&quot;pw-section-counter&quot;&gt;SECTION ${state.section+1} / 3 · SAMPLE CONTENT&lt;/small&gt;&lt;div class=&quot;pw-shape&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;h2&gt;${titles[state.section]}&lt;/h2&gt;&lt;p&gt;${esc(text[state.section])}&lt;/p&gt;${state.section&lt;2?`&lt;button type=&quot;button&quot; class=&quot;pw-next cursor-interaction&quot; data-section=&quot;${state.section+1}&quot;&gt;${state.mode===&#x27;atlas&#x27;?&#x27;Continue along the path&#x27;:state.mode===&#x27;fold&#x27;?&#x27;Open the next fold&#x27;:&#x27;View the next detail&#x27;} →&lt;/button&gt;`:`&lt;button type=&quot;button&quot; class=&quot;pw-next cursor-interaction&quot; data-page=&quot;${p.parent||&#x27;home&#x27;}&quot;&gt;Return to ${esc(pages[p.parent||&#x27;home&#x27;].title)} ↗&lt;/button&gt;`}&lt;/article&gt;&lt;/div&gt;`;}
+ function render(){const p=pages[state.page];shell.dataset.world=state.mode;root.style.setProperty(&#x27;--pw-clay&#x27;,settings.accent);root.querySelectorAll(&#x27;[data-mode]&#x27;).forEach(b=&gt;b.setAttribute(&#x27;aria-pressed&#x27;,String(b.dataset.mode===state.mode)));const chain=ancestors(state.page);root.querySelector(&#x27;.pw-crumbs&#x27;).innerHTML=chain.map((id,i)=&gt;i===chain.length-1?`&lt;span aria-current=&quot;page&quot;&gt;${esc(pages[id].title)}&lt;/span&gt;`:`&lt;button type=&quot;button&quot; class=&quot;cursor-interaction&quot; data-page=&quot;${id}&quot;&gt;${id===&#x27;home&#x27;?&#x27;Home&#x27;:esc(pages[id].title)}&lt;/button&gt;&lt;span aria-hidden=&quot;true&quot;&gt;/&lt;/span&gt;`).join(&#x27;&#x27;);
+ if(!p.children.length)stage.innerHTML=leaf(p);else{const kind=state.mode===&#x27;fold&#x27;?&#x27;folds&#x27;:state.mode===&#x27;cabinet&#x27;?&#x27;cells&#x27;:&#x27;islands&#x27;;stage.innerHTML=`&lt;div class=&quot;pw-scene pw-${state.mode===&#x27;fold&#x27;?&#x27;fold&#x27;:state.mode===&#x27;cabinet&#x27;?&#x27;cabinet&#x27;:&#x27;atlas&#x27;}&quot;&gt;${state.mode===&#x27;atlas&#x27;?routes():&#x27;&#x27;}${intro(p)}&lt;div class=&quot;pw-${kind}&quot;&gt;${p.children.map(btn).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;`;}
+ root.querySelector(&#x27;.pw-location&#x27;).textContent=`${modes[state.mode].name} · Depth ${chain.length-1}${p.demo?&#x27; · Demo branch&#x27;:&#x27;&#x27;}`;root.querySelector(&#x27;.pw-mechanic&#x27;).textContent=modes[state.mode].cue;root.querySelector(&#x27;[data-action=&quot;parent&quot;]&#x27;).disabled=!p.parent;
+ }
+ function animate(origin,back,section){if(!settings.motion||matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches)return;const scene=stage.firstElementChild;if(!scene?.animate)return;const box=stage.getBoundingClientRect();const ox=origin?Math.max(5,Math.min(95,100*(origin.x+origin.width/2-box.x)/box.width)):50;const oy=origin?Math.max(5,Math.min(95,100*(origin.y+origin.height/2-box.y)/box.height)):50;scene.style.transformOrigin=`${ox}% ${oy}%`;const key=state.mode===&#x27;fold&#x27;?[{transform:`perspective(1500px) rotateY(${back?-25:42}deg) scale(${back?1.12:.76})`,opacity:.45},{transform:&#x27;perspective(1500px) rotateY(0deg) scale(1)&#x27;,opacity:1}]:state.mode===&#x27;cabinet&#x27;?[{transform:`scale(${back?1.35:.72}) translateZ(0)`,filter:&#x27;brightness(.65)&#x27;},{transform:&#x27;scale(1) translateZ(0)&#x27;,filter:&#x27;brightness(1)&#x27;}]:[{transform:`translate(${back?&#x27;-12%&#x27;:&#x27;18%&#x27;},${back?&#x27;15%&#x27;:&#x27;-14%&#x27;}) scale(${back?1.15:.85})`,opacity:.6},{transform:&#x27;translate(0,0) scale(1)&#x27;,opacity:1}];scene.animate(key,{duration:section?settings.duration*.75:settings.duration,easing:&#x27;cubic-bezier(.2,.75,.2,1)&#x27;});}
+ function go(id,origin){if(!pages[id])return;const back=ancestors(state.page).includes(id);state.page=id;state.section=0;if(!state.visited.includes(id))state.visited.push(id);root.querySelector(&#x27;.pw-index&#x27;).hidden=true;root.querySelector(&#x27;.pw-resume&#x27;).hidden=true;root.querySelector(&#x27;[data-action=&quot;index&quot;]&#x27;).setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);render();animate(origin,back,false);save();}
+ const index=root.querySelector(&#x27;.pw-index&#x27;);index.innerHTML=`&lt;small&gt;CONTENTS / GO DIRECTLY TO ANY PAGE&lt;/small&gt;&lt;div class=&quot;pw-index-list&quot;&gt;${Object.entries(pages).map(([id,p])=&gt;`&lt;button type=&quot;button&quot; class=&quot;cursor-interaction&quot; data-page=&quot;${id}&quot;&gt;&lt;span&gt;${p.parent?esc(pages[p.parent].title):&#x27;ROOT&#x27;}${p.demo?&#x27; · DEMO&#x27;:&#x27;&#x27;}&lt;/span&gt;${esc(p.title)}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;
+ root.addEventListener(&#x27;click&#x27;,e=&gt;{const b=e.target.closest(&#x27;button&#x27;);if(!b||!root.contains(b))return;if(b.dataset.mode){state.mode=b.dataset.mode;render();save();return;}if(b.dataset.page){const origin=b.getBoundingClientRect();const wasInStage=stage.contains(b)||index.contains(b);go(b.dataset.page,origin);if(wasInStage)root.querySelector(&#x27;[data-action=&quot;parent&quot;]&#x27;).focus({preventScroll:true});return;}if(b.dataset.section!==undefined){state.section=Number(b.dataset.section);render();animate(null,false,true);save();root.querySelector(`[data-section=&quot;${state.section}&quot;]`)?.focus({preventScroll:true});return;}if(b.dataset.action===&#x27;parent&#x27;){const parent=pages[state.page].parent;if(parent)go(parent);return;}if(b.dataset.action===&#x27;index&#x27;){index.hidden=!index.hidden;root.querySelector(&#x27;.pw-resume&#x27;).hidden=true;b.setAttribute(&#x27;aria-expanded&#x27;,String(!index.hidden));return;}if(b.dataset.action===&#x27;resume&#x27;){const panel=root.querySelector(&#x27;.pw-resume&#x27;);const closing=!panel.hidden;panel.hidden=closing;index.hidden=true;root.querySelector(&#x27;[data-action=&quot;index&quot;]&#x27;).setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);if(closing)root.querySelector(&#x27;[data-action=&quot;resume&quot;]&#x27;).focus({preventScroll:true});}});
+ root.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Escape&#x27;){index.hidden=true;root.querySelector(&#x27;.pw-resume&#x27;).hidden=true;root.querySelector(&#x27;[data-action=&quot;index&quot;]&#x27;).setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);root.querySelector(&#x27;[data-action=&quot;index&quot;]&#x27;).focus({preventScroll:true});}});
+ window.addEventListener(&#x27;openai:set_globals&#x27;,event=&gt;{const incoming=event.detail?.globals?.widgetState;if(incoming){restored(incoming);render();}});
+ render();
+ if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:render});tweak.addToggle(settings,&#x27;motion&#x27;,{label:&#x27;Spatial transitions&#x27;});tweak.addSlider(settings,&#x27;duration&#x27;,{label:&#x27;Transition duration&#x27;,min:200,max:900,step:50,unit:&#x27;ms&#x27;});tweak.addColorPicker(settings,&#x27;accent&#x27;,{label:&#x27;Terracotta accent&#x27;,reference:&#x27;--pw-clay&#x27;});}
+})();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  let viewportHeight = globalThis.innerHeight;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height === "number" &&
+        Number.isFinite(height) &&
+        height >= 0 &&
+        height <= 10_000
+      ) {
+        frame.style.height = Math.ceil(height) + "px";
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!Number.isFinite(height) || height <= viewportHeight) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  frame.srcdoc = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

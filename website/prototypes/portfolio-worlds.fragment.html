@@ -1,0 +1,235 @@
+<div id="portfolio-worlds" aria-label="Portfolio navigation design comparison">
+  <div class="pw-selector" aria-label="Design concepts">
+    <button type="button" data-mode="fold" aria-pressed="true" class="cursor-interaction"><small>01 / UNFOLD</small><span>The Folded World</span></button>
+    <button type="button" data-mode="cabinet" aria-pressed="false" class="cursor-interaction"><small>02 / ENTER</small><span>Cabinet of Worlds</span></button>
+    <button type="button" data-mode="atlas" aria-pressed="false" class="cursor-interaction"><small>03 / TRAVEL</small><span>The Winding Atlas</span></button>
+  </div>
+  <div class="pw-shell" data-world="fold">
+    <header class="pw-header">
+      <button type="button" class="pw-brand cursor-interaction" data-page="home" aria-label="Andy Malik — Home">am<span>ANDY MALIK</span></button>
+      <div class="pw-header-actions">
+        <button type="button" data-page="about" class="pw-quiet cursor-interaction">About Me</button>
+        <button type="button" data-action="resume" class="pw-quiet cursor-interaction">Résumé</button>
+        <button type="button" data-action="index" aria-expanded="false" class="pw-quiet cursor-interaction">Contents +</button>
+      </div>
+    </header>
+    <nav class="pw-crumbs" aria-label="Page ancestors"></nav>
+    <section class="pw-index" aria-label="Direct page navigation" hidden></section>
+    <section class="pw-resume" aria-label="Résumé shortcut preview" hidden>
+      <div><small>DIRECT ACCESS / RECRUITER SHORTCUT</small><h2>Your résumé, one click away.</h2><p>This is the résumé shortcut destination in the prototype. The finished site will link to your existing role-specific PDFs.</p></div>
+      <div class="pw-resume-links"><span>Producer</span><span>Gameplay systems</span><span>Game design</span><span>Full stack</span><span>Educator</span></div>
+      <button type="button" data-action="resume" class="pw-quiet cursor-interaction">Close résumé preview ×</button>
+    </section>
+    <main class="pw-stage" aria-label="Spatial page explorer"></main>
+    <footer class="pw-footer"><span class="pw-location" aria-live="polite"></span><div><button type="button" data-action="parent" class="pw-quiet cursor-interaction">← Parent</button><button type="button" data-page="home" class="pw-quiet cursor-interaction">Overview</button></div></footer>
+  </div>
+  <div class="pw-caption"><span class="pw-mechanic"></span><span>Navigation study · illustrative copy</span></div>
+</div>
+<style>
+#portfolio-worlds { --pw-ink:#f3e8d5; --pw-muted:#cfbca1; --pw-bg:#2c211b; --pw-plane:#77543a; --pw-clay:#ae6549; --pw-brass:#c4a16c; color:var(--pw-ink); font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:1.5; width:100%; }
+#portfolio-worlds * {box-sizing:border-box;}
+#portfolio-worlds button {font:inherit;color:inherit;}
+#portfolio-worlds button:disabled {opacity:.45;}
+#portfolio-worlds [hidden] {display:none !important;}
+#portfolio-worlds button {touch-action:manipulation;}
+#portfolio-worlds .pw-selector {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-bottom:12px;}
+#portfolio-worlds .pw-selector button {background:#3b2c23;border:0;border-bottom:3px solid transparent;text-align:left;padding:15px 18px;min-height:80px;}
+#portfolio-worlds .pw-selector button[aria-pressed="true"] {background:#65452f;border-bottom-color:var(--pw-brass);}
+#portfolio-worlds small {display:block;font:11px/1.5 Arial,Helvetica,sans-serif;letter-spacing:1.8px;font-weight:400;}
+#portfolio-worlds .pw-selector span {display:block;font:20px/1.25 Georgia,serif;margin-top:7px;}
+#portfolio-worlds .pw-shell {background:var(--pw-bg);position:relative;isolation:isolate;}
+#portfolio-worlds .pw-header {display:flex;align-items:center;justify-content:space-between;padding:15px 24px;gap:12px;border-bottom:1px solid #775a423d;}
+#portfolio-worlds .pw-brand {display:flex;align-items:center;gap:13px;background:transparent;border:0;font:italic 32px/1 Georgia,serif;padding:4px 0;}
+#portfolio-worlds .pw-brand span {font:10px/1.4 Arial,sans-serif;letter-spacing:2px;}
+#portfolio-worlds .pw-header-actions {display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;}
+#portfolio-worlds .pw-quiet {background:transparent;border:1px solid #b99a7050;padding:8px 12px;min-height:38px;}
+#portfolio-worlds .pw-quiet:hover {background:#ffffff0c;}
+#portfolio-worlds .pw-crumbs {display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:14px 24px;min-height:50px;color:var(--pw-muted);font-size:12px;}
+#portfolio-worlds .pw-crumbs button {border:0;border-bottom:1px solid #b99a7050;background:transparent;padding:3px 0;}
+#portfolio-worlds .pw-crumbs span:last-child {color:var(--pw-ink);}
+#portfolio-worlds .pw-stage {position:relative;min-height:580px;perspective:1600px;overflow:hidden;}
+#portfolio-worlds .pw-scene {position:relative;min-height:580px;transform-origin:50% 50%;}
+#portfolio-worlds h1 {font:400 clamp(36px,5.3vw,66px)/1.04 Georgia,'Times New Roman',serif;letter-spacing:-2px;margin:15px 0 20px;overflow-wrap:anywhere;}
+#portfolio-worlds h2 {font:400 30px/1.2 Georgia,serif;margin:12px 0;}
+#portfolio-worlds p {color:var(--pw-muted);max-width:42ch;margin:0;}
+#portfolio-worlds .pw-intro {position:relative;z-index:2;}
+#portfolio-worlds .pw-intro small {color:var(--pw-brass);}
+#portfolio-worlds .pw-open {position:relative;border:0;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px;padding:26px;transition:filter 180ms,translate 220ms;min-width:0;}
+#portfolio-worlds .pw-open:hover {filter:brightness(1.12);translate:0 -4px;}
+#portfolio-worlds .pw-open strong {font:400 25px/1.12 Georgia,serif;max-width:18ch;overflow-wrap:anywhere;}
+#portfolio-worlds .pw-open .pw-brief {font:12px/1.5 Arial,sans-serif;max-width:29ch;opacity:.88;}
+#portfolio-worlds .pw-open .pw-enter {font:11px/1.5 Arial,sans-serif;letter-spacing:1px;margin-top:6px;}
+#portfolio-worlds .pw-number {position:absolute;top:18px;left:24px;font:11px/1 Arial,sans-serif;letter-spacing:2px;opacity:.7;}
+#portfolio-worlds .pw-visited {position:absolute;top:18px;right:22px;font:10px/1 Arial,sans-serif;letter-spacing:1px;}
+#portfolio-worlds .pw-footer {padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #775a4260;color:var(--pw-muted);font-size:12px;}
+#portfolio-worlds .pw-footer>div {display:flex;gap:6px;}
+#portfolio-worlds .pw-caption {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px;font:12px/1.5 Arial,sans-serif;color:light-dark(#6b5342,#d7c3a9);}
+#portfolio-worlds .pw-index {padding:20px 24px;background:#493527;border-block:1px solid #93724e;}
+#portfolio-worlds .pw-index-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;margin-top:15px;}
+#portfolio-worlds .pw-index button {text-align:left;background:transparent;border:0;border-bottom:1px solid #99775050;padding:10px 4px;min-height:42px;font-size:13px;}
+#portfolio-worlds .pw-index button:hover {background:#ffffff0c;}
+#portfolio-worlds .pw-index small {color:var(--pw-muted);margin-bottom:12px;}
+#portfolio-worlds .pw-index button span {display:block;color:var(--pw-muted);font-size:10px;}
+#portfolio-worlds .pw-resume {padding:28px;display:grid;grid-template-columns:1.6fr 1fr;gap:24px;background:#63432e;}
+#portfolio-worlds .pw-resume-links {display:flex;flex-direction:column;gap:10px;color:var(--pw-ink);}
+#portfolio-worlds .pw-resume-links span {padding-bottom:8px;border-bottom:1px solid #c4a16c50;}
+/* Fold: a broad page plane and its asymmetric hinged extensions. */
+#portfolio-worlds .pw-fold {padding:42px 34px 30px;display:grid;grid-template-columns:34% 1fr;gap:20px;background:linear-gradient(112deg,#473121 0 33%,#33241b 33% 68%,#2c211b 68%);}
+#portfolio-worlds .pw-fold .pw-intro {padding:20px 10px 0 0;}
+#portfolio-worlds .pw-fold .pw-intro:after {content:'';display:block;width:64px;height:64px;border:1px solid #c4a16c66;transform:rotate(45deg);margin:60px 0 0 18px;box-shadow:18px -18px 0 -1px #473121,18px -18px 0 0 #c4a16c33;}
+#portfolio-worlds .pw-folds {display:grid;grid-template-columns:1.62fr 1fr;grid-template-rows:minmax(205px,1.6fr) minmax(145px,1fr) auto;align-items:stretch;gap:1px;transform:rotate(-3deg);padding:10px 6px 22px;}
+#portfolio-worlds .pw-folds .pw-open {box-shadow:7px 13px 20px #170c0866;background:#98734f;}
+#portfolio-worlds .pw-folds .pw-open:after {content:'';position:absolute;right:0;top:0;width:32px;height:32px;background:linear-gradient(45deg,#271b1800 48%,#e2c59e70 50%);pointer-events:none;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(1) {background:#dfc6a1;color:#3c2b20;transform:rotate(3deg);z-index:2;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(2) {background:var(--pw-clay);margin-top:30px;transform:rotate(7deg);}
+#portfolio-worlds .pw-folds .pw-open:nth-child(3) {background:#79573c;margin-left:30px;transform:rotate(-2deg);}
+#portfolio-worlds .pw-folds .pw-open:nth-child(4) {background:#b18a5d;color:#31251b;transform:rotate(5deg);margin-bottom:20px;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) {grid-column:1/-1;margin-left:44%;min-height:95px;background:#65452f;padding:20px;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) .pw-number {display:none;}
+#portfolio-worlds .pw-folds .pw-open:nth-child(5) .pw-brief {display:none;}
+/* Cabinet: shared structural shelves, inset cavities and varied depths. */
+#portfolio-worlds .pw-cabinet {display:grid;grid-template-columns:27% 1fr;gap:26px;padding:24px 30px 32px 40px;background:linear-gradient(90deg,#9b7042 0 9px,#3a281d 9px 17px,#2c211b 17px);}
+#portfolio-worlds .pw-cabinet .pw-intro {padding:38px 0;}
+#portfolio-worlds .pw-cabinet .pw-intro h1 {font-size:clamp(36px,4.6vw,55px);}
+#portfolio-worlds .pw-cabinet .pw-intro:after {content:'';display:block;width:55%;height:70px;margin-top:50px;border:8px solid #735034;box-shadow:inset 0 8px 14px #160c0b;}
+#portfolio-worlds .pw-cells {display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1.3fr 1fr 1fr;gap:11px;background:#88603f;padding:11px;box-shadow:12px 14px 0 #1d1511,0 0 0 1px #b58b54;}
+#portfolio-worlds .pw-cells .pw-open {background:linear-gradient(140deg,#291c15,#5a3b28);box-shadow:inset 9px 10px 15px #160d0990;justify-content:flex-end;padding:24px 22px;}
+#portfolio-worlds .pw-cells .pw-open:first-child {grid-row:span 2;background:radial-gradient(ellipse at 50% 28%,#88684a,#36251b 70%);padding-top:150px;}
+#portfolio-worlds .pw-cells .pw-open:first-child:before {content:'';position:absolute;top:50px;left:35%;width:70px;height:86px;background:linear-gradient(120deg,#dbb986 0 48%,#886343 49%);transform:rotate(-12deg) skewY(10deg);box-shadow:15px 20px 25px #120b0960;}
+#portfolio-worlds .pw-cells .pw-open:nth-child(2) {background:linear-gradient(130deg,#553023,var(--pw-clay));}
+#portfolio-worlds .pw-cells .pw-open:nth-child(4) {background:linear-gradient(140deg,#412e1e,#765331);}
+#portfolio-worlds .pw-cells .pw-open strong {font-size:23px;}
+#portfolio-worlds .pw-cells .pw-open .pw-brief {font-size:12px;}
+#portfolio-worlds .pw-cells .pw-open:nth-child(n+3) .pw-brief {display:none;}
+/* Atlas: directional terraces connected by paths, labels stay flat. */
+#portfolio-worlds .pw-atlas {background:radial-gradient(ellipse at 72% 45%,#654a31 0,#3a2a1e 45%,#2c211b 78%);padding:30px;}
+#portfolio-worlds .pw-atlas .pw-intro {position:absolute;left:40px;top:42px;width:31%;}
+#portfolio-worlds .pw-atlas .pw-intro h1 {font-size:clamp(36px,4.8vw,60px);}
+#portfolio-worlds .pw-atlas .pw-intro p {font-size:13px;}
+#portfolio-worlds .pw-routes {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+#portfolio-worlds .pw-routes path {fill:none;stroke:#bd9860;stroke-width:1.3;opacity:.65;}
+#portfolio-worlds .pw-routes .pw-contour {stroke:#b99a70;opacity:.13;}
+#portfolio-worlds .pw-islands {position:relative;height:520px;}
+#portfolio-worlds .pw-islands .pw-open {position:absolute;width:25%;min-height:145px;padding:28px 20px 20px;background:#8b6845;box-shadow:0 9px 0 #5e412b,0 17px 0 #483222,10px 27px 24px #160d0a70;border-radius:38% 13% 26% 8% / 13% 12% 17% 14%;}
+#portfolio-worlds .pw-islands .pw-open:first-child {left:5%;top:55%;width:32%;background:#c8a574;color:#352619;min-height:174px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(2) {left:44%;top:34%;width:31%;background:var(--pw-clay);min-height:155px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(3) {right:1%;top:1%;width:29%;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(4) {right:0;bottom:0;width:23%;background:#685039;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(5) {left:39%;bottom:0;width:28%;background:#795e3c;min-height:115px;}
+#portfolio-worlds .pw-islands .pw-open:nth-child(n+3) .pw-brief {display:none;}
+#portfolio-worlds .pw-islands .pw-open strong {font-size:23px;}
+#portfolio-worlds .pw-islands .pw-number {top:14px;}
+#portfolio-worlds .pw-islands .pw-visited {display:none;}
+/* Leaf pages: navigable sections rather than a long scrolling article. */
+#portfolio-worlds .pw-reading {display:grid;grid-template-columns:29% 1fr;gap:32px;padding:34px;min-height:550px;background:linear-gradient(120deg,#4c3525,#2c211b 65%);}
+#portfolio-worlds .pw-reading .pw-intro h1 {font-size:clamp(32px,4.5vw,52px);}
+#portfolio-worlds .pw-chapters {display:flex;flex-direction:column;gap:0;margin-top:30px;}
+#portfolio-worlds .pw-chapters button {text-align:left;background:transparent;border:0;border-bottom:1px solid #ac8c6140;padding:12px 0;color:var(--pw-muted);}
+#portfolio-worlds .pw-chapters button[aria-pressed="true"] {color:var(--pw-ink);border-bottom-color:var(--pw-brass);}
+#portfolio-worlds .pw-sheet {align-self:center;position:relative;padding:40px;background:#c4a27a;color:#34261d;min-height:350px;box-shadow:14px 16px 0 #61442e;}
+#portfolio-worlds .pw-sheet p {color:#4b3728;font:17px/1.65 Georgia,serif;}
+#portfolio-worlds .pw-sheet h2 {font-size:36px;}
+#portfolio-worlds .pw-sheet .pw-shape {height:94px;margin:18px 0 25px;position:relative;background:linear-gradient(135deg,#af7d51 0 38%,#ead4b2 38% 61.8%,#735037 61.8%);}
+#portfolio-worlds .pw-sheet .pw-next {background:#433020;color:#f3e8d5;border:0;padding:12px 18px;margin-top:24px;}
+#portfolio-worlds [data-world="fold"] .pw-sheet {transform:rotate(-2deg);transform-origin:left center;clip-path:polygon(0 0,94% 0,100% 7%,100% 100%,0 100%);}
+#portfolio-worlds [data-world="cabinet"] .pw-sheet {background:#6b4930;color:var(--pw-ink);border:12px solid #9a7149;box-shadow:inset 9px 10px 14px #251710,13px 15px 0 #1d1511;}
+#portfolio-worlds [data-world="cabinet"] .pw-sheet p {color:#e6cfad;}
+#portfolio-worlds [data-world="atlas"] .pw-sheet {background:#ad8258;border-radius:35% 8% 15% 6% / 8% 8% 9% 6%;box-shadow:0 13px 0 #765334,0 25px 0 #563b28,12px 38px 20px #190f0a80;transform:translateY(-15px);}
+#portfolio-worlds .pw-section-counter {margin-bottom:16px;}
+@media (max-width:700px) {
+ #portfolio-worlds .pw-header {padding:14px;align-items:flex-start;}
+ #portfolio-worlds .pw-brand span {display:none;}
+ #portfolio-worlds .pw-selector button {padding:12px 9px;}
+ #portfolio-worlds .pw-selector span {font-size:16px;}
+ #portfolio-worlds .pw-selector small {font-size:10px;letter-spacing:.8px;}
+ #portfolio-worlds .pw-crumbs {padding:12px 16px;}
+ #portfolio-worlds .pw-fold,#portfolio-worlds .pw-cabinet {grid-template-columns:1fr;padding:22px;gap:24px;}
+ #portfolio-worlds .pw-intro {padding:0 !important;}
+ #portfolio-worlds h1 {font-size:42px !important;margin:10px 0;letter-spacing:-1px;}
+ #portfolio-worlds .pw-intro:after {display:none !important;}
+ #portfolio-worlds .pw-folds {grid-template-rows:minmax(200px,1.3fr) minmax(160px,1fr) auto;transform:rotate(-1deg);padding:0 8px 14px;}
+ #portfolio-worlds .pw-open {padding:22px 16px;}
+ #portfolio-worlds .pw-open strong {font-size:23px;}
+ #portfolio-worlds .pw-number {left:16px;}
+ #portfolio-worlds .pw-visited {display:none;}
+ #portfolio-worlds .pw-cells {min-height:480px;}
+ #portfolio-worlds .pw-atlas {padding:22px 14px;}
+ #portfolio-worlds .pw-atlas .pw-intro {position:relative;left:auto;top:auto;width:auto;padding:0 8px !important;}
+ #portfolio-worlds .pw-islands {height:650px;margin-top:25px;}
+ #portfolio-worlds .pw-islands .pw-open {min-height:130px !important;width:44% !important;padding:30px 15px 18px;}
+ #portfolio-worlds .pw-islands .pw-open:first-child {left:0;top:0;width:51% !important;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(2) {left:auto;right:0;top:24%;width:48% !important;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(3) {left:0;right:auto;top:46%;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(4) {right:0;bottom:6%;}
+ #portfolio-worlds .pw-islands .pw-open:nth-child(5) {left:0;bottom:0;}
+ #portfolio-worlds .pw-reading {grid-template-columns:1fr;padding:24px;gap:26px;}
+ #portfolio-worlds .pw-chapters {flex-direction:row;gap:15px;flex-wrap:wrap;margin-top:14px;}
+ #portfolio-worlds .pw-sheet {padding:28px;min-height:330px;}
+ #portfolio-worlds .pw-sheet h2 {font-size:30px;}
+ #portfolio-worlds .pw-index-list {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #portfolio-worlds .pw-resume {grid-template-columns:1fr;}
+ #portfolio-worlds .pw-footer {padding:14px;align-items:flex-start;}
+ #portfolio-worlds .pw-footer>div {flex-direction:column;}
+}
+@media (max-width:390px) {
+ #portfolio-worlds .pw-selector span {font-size:14px;}
+ #portfolio-worlds .pw-header-actions {gap:3px;}
+ #portfolio-worlds .pw-header-actions button {padding:9px 7px;font-size:12px;}
+ #portfolio-worlds .pw-folds {grid-template-columns:1fr 1fr;}
+ #portfolio-worlds .pw-folds .pw-open:nth-child(3) {margin-left:0;}
+ #portfolio-worlds .pw-folds .pw-open:nth-child(5) {margin-left:10%;}
+ #portfolio-worlds .pw-open strong,#portfolio-worlds .pw-cells .pw-open strong,#portfolio-worlds .pw-islands .pw-open strong {font-size:20px;}
+ #portfolio-worlds .pw-cells .pw-open {padding:32px 12px 18px;}
+ #portfolio-worlds .pw-cells .pw-open:first-child:before {width:42px;height:70px;left:27%;}
+ #portfolio-worlds .pw-index-list {grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce) {#portfolio-worlds * {transition:none !important;}}
+@media (pointer:coarse) {#portfolio-worlds .pw-quiet,#portfolio-worlds .pw-crumbs button {min-height:44px;}}
+</style>
+<script>
+(() => {
+ const root=document.getElementById('portfolio-worlds');
+ const stage=root.querySelector('.pw-stage');
+ const shell=root.querySelector('.pw-shell');
+ const pages={
+ home:{title:'Andy Malik',brief:'A collection of pages. Choose a direction and step inside.',children:['about','video','board','other']},
+ about:{title:'About Me',brief:'Background, interests, and a direct route to the résumé.',parent:'home',children:[]},
+ video:{title:'Video Games',brief:'Five pages to explore. Each one can open into a world of its own.',parent:'home',children:['white','strike','mercy','shell','dungeon']},
+ board:{title:'Board Games',brief:'Four places to explore through a different kind of play.',parent:'home',children:['ondoka','helios','dracing','demon']},
+ other:{title:'Other Projects',brief:'A place for the ideas that take their own direction.',parent:'home',children:['wednesday','okay','skill']},
+ white:{title:'WHITESPACE',brief:'Open a page within a page. Follow the sample Design Notes branch.',parent:'video',children:['notes']},
+ strike:{title:'Strike Arena: Wasteland',brief:'A display title with punctuation, independent of its folder name.',parent:'video',children:[]},
+ mercy:{title:'The Maddening Mercy',brief:'Enter this page and move between its sample sections.',parent:'video',children:[]},
+ shell:{title:'Shellturr',brief:'A separate page with the same simple navigation.',parent:'video',children:[]},
+ dungeon:{title:'PCGDungeon',brief:'One more destination in this collection.',parent:'video',children:[]},
+ ondoka:{title:'Ondoka',parent:'board',children:[]},helios:{title:'Helios',parent:'board',children:[]},dracing:{title:'Dracing',parent:'board',children:[]},demon:{title:'Demon Daybreak',parent:'board',children:[]},
+ wednesday:{title:'Wednesday Games',parent:'other',children:[]},okay:{title:'OKAY-i',parent:'other',children:[]},skill:{title:'Skill Exchange',parent:'other',children:[]},
+ notes:{title:'Design Notes',brief:'Demo child page · one level deeper into the collection.',parent:'white',children:['iteration'],demo:true},
+ iteration:{title:'An Iteration',brief:'Demo child page · the same navigation works at any depth.',parent:'notes',children:[],demo:true}
+ };
+ const modes={fold:{name:'The Folded World',verb:'Unfold',cue:'Open inward. Fold outward.',depth:'fold'},cabinet:{name:'Cabinet of Worlds',verb:'Enter',cue:'Enter a compartment. Find a world inside.',depth:'room'},atlas:{name:'The Winding Atlas',verb:'Travel',cue:'Choose a path. Follow it deeper.',depth:'terrace'}};
+ const settings={motion:true,duration:520,accent:'#ae6549'};
+ let state={mode:'fold',page:'video',section:0,visited:['video']};
+ function restored(value){const p=value?.privateContent;if(p&&pages[p.page]&&modes[p.mode]){state={mode:p.mode,page:p.page,section:Math.max(0,Math.min(2,Number(p.section)||0)),visited:Array.isArray(p.visited)?p.visited.filter(x=>pages[x]):[]};}}
+ restored(window.openai?.widgetState);
+ function save(){window.openai?.setWidgetState?.({modelContent:{concept:modes[state.mode].name,page:pages[state.page].title,section:['Overview','Approach','Reflection'][state.section]},privateContent:state})?.catch(()=>{});}
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function ancestors(id){const list=[];while(id){list.unshift(id);id=pages[id].parent;}return list;}
+ function btn(id,i){const p=pages[id];return `<button type="button" class="pw-open cursor-interaction" data-page="${id}" aria-label="${modes[state.mode].verb} ${esc(p.title)}"><span class="pw-number">${String(i+1).padStart(2,'0')}</span>${state.visited.includes(id)?'<span class="pw-visited">VISITED</span>':''}<strong>${esc(p.title)}</strong><span class="pw-brief">${esc(p.brief||'Explore this page and its sample sections.')}</span><span class="pw-enter">${modes[state.mode].verb} page ↗</span></button>`;}
+ function intro(p){return `<div class="pw-intro"><small>${p.demo?'SAMPLE BRANCH':state.page==='home'?'A PERSONAL COLLECTION':'A PAGE / A PLACE'}</small><h1>${esc(p.title)}</h1><p>${esc(p.brief||'A page in the collection. Explore the sample sections below.')}</p></div>`;}
+ function routes(){return '<svg class="pw-routes" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1000 580"><path d="M190 430 C370 430 390 285 585 285 S730 92 850 100 M585 285 C650 390 590 480 555 520 M585 285 C730 360 795 450 905 500"/><path class="pw-contour" d="M0 450 C130 260 230 620 430 390 S580 60 800 60 S1040 230 1100 0 M-50 480 C120 290 220 650 450 415 S600 90 820 90 S1060 260 1100 20 M-70 510 C100 320 210 680 470 440 S620 120 840 120 S1080 290 1120 40"/></svg>';}
+ function leaf(p){const titles=['The opening','The approach','A closer look'];const text=state.page==='about'?['A clear introduction belongs here. A recruiter can reach this page from every place in the portfolio.','This section can hold your background and interests. All copy in this study is illustrative.','The résumé shortcut above stays available without completing a tour.']:['This is a sample reading surface for '+p.title+'. Your Markdown introduction and imagery would appear here.','Move between sections without losing your place. In the finished site, these landmarks would come from your Markdown headings.','A final detail, reflection, or supporting image can live here. Return to the containing page whenever you like.'];return `<div class="pw-scene pw-reading">${intro(p).replace('</div>',`<div class="pw-chapters" aria-label="Page sections">${['Overview','Approach','Reflection'].map((x,i)=>`<button type="button" class="cursor-interaction" data-section="${i}" aria-pressed="${state.section===i}">${String(i+1).padStart(2,'0')} / ${x}</button>`).join('')}</div></div>`)}<article class="pw-sheet"><small class="pw-section-counter">SECTION ${state.section+1} / 3 · SAMPLE CONTENT</small><div class="pw-shape" aria-hidden="true"></div><h2>${titles[state.section]}</h2><p>${esc(text[state.section])}</p>${state.section<2?`<button type="button" class="pw-next cursor-interaction" data-section="${state.section+1}">${state.mode==='atlas'?'Continue along the path':state.mode==='fold'?'Open the next fold':'View the next detail'} →</button>`:`<button type="button" class="pw-next cursor-interaction" data-page="${p.parent||'home'}">Return to ${esc(pages[p.parent||'home'].title)} ↗</button>`}</article></div>`;}
+ function render(){const p=pages[state.page];shell.dataset.world=state.mode;root.style.setProperty('--pw-clay',settings.accent);root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode)));const chain=ancestors(state.page);root.querySelector('.pw-crumbs').innerHTML=chain.map((id,i)=>i===chain.length-1?`<span aria-current="page">${esc(pages[id].title)}</span>`:`<button type="button" class="cursor-interaction" data-page="${id}">${id==='home'?'Home':esc(pages[id].title)}</button><span aria-hidden="true">/</span>`).join('');
+ if(!p.children.length)stage.innerHTML=leaf(p);else{const kind=state.mode==='fold'?'folds':state.mode==='cabinet'?'cells':'islands';stage.innerHTML=`<div class="pw-scene pw-${state.mode==='fold'?'fold':state.mode==='cabinet'?'cabinet':'atlas'}">${state.mode==='atlas'?routes():''}${intro(p)}<div class="pw-${kind}">${p.children.map(btn).join('')}</div></div>`;}
+ root.querySelector('.pw-location').textContent=`${modes[state.mode].name} · Depth ${chain.length-1}${p.demo?' · Demo branch':''}`;root.querySelector('.pw-mechanic').textContent=modes[state.mode].cue;root.querySelector('[data-action="parent"]').disabled=!p.parent;
+ }
+ function animate(origin,back,section){if(!settings.motion||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const scene=stage.firstElementChild;if(!scene?.animate)return;const box=stage.getBoundingClientRect();const ox=origin?Math.max(5,Math.min(95,100*(origin.x+origin.width/2-box.x)/box.width)):50;const oy=origin?Math.max(5,Math.min(95,100*(origin.y+origin.height/2-box.y)/box.height)):50;scene.style.transformOrigin=`${ox}% ${oy}%`;const key=state.mode==='fold'?[{transform:`perspective(1500px) rotateY(${back?-25:42}deg) scale(${back?1.12:.76})`,opacity:.45},{transform:'perspective(1500px) rotateY(0deg) scale(1)',opacity:1}]:state.mode==='cabinet'?[{transform:`scale(${back?1.35:.72}) translateZ(0)`,filter:'brightness(.65)'},{transform:'scale(1) translateZ(0)',filter:'brightness(1)'}]:[{transform:`translate(${back?'-12%':'18%'},${back?'15%':'-14%'}) scale(${back?1.15:.85})`,opacity:.6},{transform:'translate(0,0) scale(1)',opacity:1}];scene.animate(key,{duration:section?settings.duration*.75:settings.duration,easing:'cubic-bezier(.2,.75,.2,1)'});}
+ function go(id,origin){if(!pages[id])return;const back=ancestors(state.page).includes(id);state.page=id;state.section=0;if(!state.visited.includes(id))state.visited.push(id);root.querySelector('.pw-index').hidden=true;root.querySelector('.pw-resume').hidden=true;root.querySelector('[data-action="index"]').setAttribute('aria-expanded','false');render();animate(origin,back,false);save();}
+ const index=root.querySelector('.pw-index');index.innerHTML=`<small>CONTENTS / GO DIRECTLY TO ANY PAGE</small><div class="pw-index-list">${Object.entries(pages).map(([id,p])=>`<button type="button" class="cursor-interaction" data-page="${id}"><span>${p.parent?esc(pages[p.parent].title):'ROOT'}${p.demo?' · DEMO':''}</span>${esc(p.title)}</button>`).join('')}</div>`;
+ root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!root.contains(b))return;if(b.dataset.mode){state.mode=b.dataset.mode;render();save();return;}if(b.dataset.page){const origin=b.getBoundingClientRect();const wasInStage=stage.contains(b)||index.contains(b);go(b.dataset.page,origin);if(wasInStage)root.querySelector('[data-action="parent"]').focus({preventScroll:true});return;}if(b.dataset.section!==undefined){state.section=Number(b.dataset.section);render();animate(null,false,true);save();root.querySelector(`[data-section="${state.section}"]`)?.focus({preventScroll:true});return;}if(b.dataset.action==='parent'){const parent=pages[state.page].parent;if(parent)go(parent);return;}if(b.dataset.action==='index'){index.hidden=!index.hidden;root.querySelector('.pw-resume').hidden=true;b.setAttribute('aria-expanded',String(!index.hidden));return;}if(b.dataset.action==='resume'){const panel=root.querySelector('.pw-resume');const closing=!panel.hidden;panel.hidden=closing;index.hidden=true;root.querySelector('[data-action="index"]').setAttribute('aria-expanded','false');if(closing)root.querySelector('[data-action="resume"]').focus({preventScroll:true});}});
+ root.addEventListener('keydown',e=>{if(e.key==='Escape'){index.hidden=true;root.querySelector('.pw-resume').hidden=true;root.querySelector('[data-action="index"]').setAttribute('aria-expanded','false');root.querySelector('[data-action="index"]').focus({preventScroll:true});}});
+ window.addEventListener('openai:set_globals',event=>{const incoming=event.detail?.globals?.widgetState;if(incoming){restored(incoming);render();}});
+ render();
+ if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:render});tweak.addToggle(settings,'motion',{label:'Spatial transitions'});tweak.addSlider(settings,'duration',{label:'Transition duration',min:200,max:900,step:50,unit:'ms'});tweak.addColorPicker(settings,'accent',{label:'Terracotta accent',reference:'--pw-clay'});}
+})();
+</script>
