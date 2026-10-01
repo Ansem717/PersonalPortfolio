@@ -1,0 +1,7 @@
+const {chromium}=require('C:/Users/me/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/122.0.2365.80/msedge.exe',headless:true});try{
+const p=await b.newPage({reducedMotion:'reduce'});await p.goto('http://127.0.0.1:4175/atlas-procedural.html?checks');const stops=await p.evaluate(()=>Object.keys(atlasCheck.layout.stops));
+for(const width of [1280,1440,1920]){await p.setViewportSize({width,height:900});for(const stop of stops){await p.evaluate(s=>atlasCheck.go(s),stop);const result=await p.evaluate(()=>({height:document.querySelector('header').getBoundingClientRect().height,overflow:document.documentElement.scrollWidth>innerWidth,labels:[...document.querySelectorAll('.actions>button,#jump-toggle,#settings-toggle')].map(n=>{const copy=n.querySelector('.header-copy:not(.header-outgoing)')||n;return {text:copy.textContent,clipped:copy.scrollWidth>copy.clientWidth+1,ellipsis:getComputedStyle(copy).textOverflow==='ellipsis',outside:n.getBoundingClientRect().right>innerWidth};})}));assert.ok(result.height<=62);assert.equal(result.overflow,false);assert.ok(result.labels.every(n=>!n.clipped&&!n.ellipsis&&!n.outside),JSON.stringify({width,stop,...result}));}}
+console.log('PASS: full button labels without clipping or ellipses at all 66 stops across 1280, 1440 and 1920px; header remains one row.');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1)});

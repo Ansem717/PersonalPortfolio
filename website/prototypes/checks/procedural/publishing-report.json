@@ -1,0 +1,12 @@
+{
+  "pages": 22,
+  "stops": 66,
+  "directLinks": true,
+  "history": true,
+  "refresh": true,
+  "invalidDestinations": true,
+  "keyboard": true,
+  "reducedMotion": true,
+  "downloads": true,
+  "errors": []
+}

@@ -1,6 +1,6 @@
 # Portfolio concept studies
 
-**Start with [the session handoff](../docs/SESSION-HANDOFF.md). The user rejected the latest `atlas-content` visual/navigation design. Resume from `atlas-camera.fragment.html`, preserve its continuous archipelago and Full Atlas view, and add background-free content in nearby water. The iteration history below is descriptive, not approval of the latest build.**
+**Current implementation: [atlas-procedural.html](atlas-procedural.html).** Read [Markdown authoring](../docs/markdown-authoring.md) for the content contract and [procedural notes](atlas-procedural-notes.md) for the preview. The current build has 22 template pages, including five résumé digests beneath About Me, page/heading URLs, and browser history. Earlier prototypes and the iteration history below are historical references, not instructions to revert the current implementation.
 
 These studies preserve all three alternatives. They do not implement the Markdown publishing system and do not select a final design.
 

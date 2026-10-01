@@ -1,0 +1,69 @@
+{
+  "start": {
+    "seed": 1487,
+    "boats": 3,
+    "walkers": 20,
+    "triangles": 124802,
+    "images": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "liveTime": true,
+    "previewHour": 12,
+    "elapsed": 1.5000000000000002,
+    "paused": false,
+    "settlements": 5,
+    "smokePuffs": 60,
+    "currentPage": "home",
+    "currentSection": 0,
+    "traveling": false,
+    "camera": [
+      -7.8,
+      5.6
+    ],
+    "averageFrameMs": 332.13571428571424
+  },
+  "during": {
+    "seed": 1487,
+    "boats": 3,
+    "walkers": 20,
+    "triangles": 124802,
+    "images": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "liveTime": true,
+    "previewHour": 12,
+    "elapsed": 2.2000000000000006,
+    "paused": false,
+    "settlements": 5,
+    "smokePuffs": 60,
+    "currentPage": "home",
+    "currentSection": 0,
+    "traveling": true,
+    "camera": [
+      -7.602151249223337,
+      5.4914218561299695
+    ],
+    "averageFrameMs": 329.35238095238094
+  },
+  "final": {
+    "seed": 1487,
+    "boats": 3,
+    "walkers": 20,
+    "triangles": 124802,
+    "images": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "liveTime": true,
+    "previewHour": 12,
+    "elapsed": 9.099999999999984,
+    "paused": false,
+    "settlements": 5,
+    "smokePuffs": 60,
+    "currentPage": "About Me",
+    "currentSection": 1,
+    "traveling": false,
+    "camera": [
+      0,
+      1.7
+    ],
+    "averageFrameMs": 373.68888888888887
+  },
+  "errors": []
+}

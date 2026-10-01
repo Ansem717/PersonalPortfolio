@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {loadAtlasContent,atlasHref} from './atlas-content-loader.mjs';
+const root=fs.mkdtempSync(path.join(os.tmpdir(),'atlas-markdown-'));
+function write(name,text){const f=path.join(root,name);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,text);}
+write('content.md','# Arbitrary title\n\n[[Child]]\n\n[Cross reference](Child/content.md#repeat-2)\n\n[Lower heading](Child/#detail)\n\n[Reference][target]\n\n[target]: Child/#repeat\n\n```md\n## Literal heading\n[[Not a child]]\n```\n\n## Root section\n\nExample.');
+write('brief.md','A root brief.');
+write('Child/content.md','# Display title: different from folder\n\nIntro.\n\n## Repeat\n\nOne.\n\n### Detail\n\nDetail.\n\n## Repeat\n\nTwo.\n\n## Repeat 2\n\nThree.');
+write('Child/brief.md','Short **brief**.');
+write('Unreferenced/content.md','# Also discovered\n\nOpening.');
+let result=await loadAtlasContent(root),home=result.data.pages.find(p=>p.id==='home'),child=result.data.pages.find(p=>p.id==='Child');
+assert.deepEqual(result.warnings,[]);assert.equal(home.sections.length,2);assert.deepEqual(home.sections[0].refs,['Child']);assert.equal(home.children.length,2);assert.match(home.sections[0].html,/data-child="Child"/);assert.doesNotMatch(home.sections[0].html,/data-child="Unreferenced"/);
+assert.match(home.sections[0].html,/Literal heading/);assert.match(home.sections[0].html,/\[\[Not a child\]\]/);assert.match(home.sections[0].html,/#\/Child\?section=repeat-2/);assert.match(home.sections[0].html,/#\/Child\?section=detail/);assert.match(home.sections[0].html,/#\/Child\?section=repeat"/);
+assert.equal(child.title,'Display title: different from folder');assert.equal(child.anchors.detail,1);assert.deepEqual(child.sections.map(s=>s.anchor),['','repeat','repeat-2','repeat-2-2']);
+assert.equal(atlasHref('Some folder/Page','a heading'),'#/Some%20folder/Page?section=a%20heading');
+write('Child/brief.md','[Bad brief link](../Missing/)');
+write('content.md','# New prose\n\n[Missing](Absent/)\n\n![Missing image](Assets/absent.png)\n\n[Bad heading](Child/#absent)\n\n[[Wrong]]\n\n[Unsafe](javascript:alert)\n\n## Arbitrary new heading\n\nText.');
+result=await loadAtlasContent(root);for(const type of ['missing-page-or-asset','missing-image','missing-heading','missing-child','unsupported-link'])assert.ok(result.warnings.some(w=>w.type===type),type);
+assert.ok(result.warnings.every(w=>w.file&&w.line>0));assert.equal(result.warnings.find(w=>w.type==='missing-image').line,5);assert.ok(result.warnings.some(w=>w.file==='Child/brief.md'));
+assert.equal(result.data.pages.find(p=>p.id==='home').sections[1].anchor,'arbitrary-new-heading');
+const actual=await loadAtlasContent(path.resolve('website/content'));assert.deepEqual(actual.warnings,[]);assert.equal(actual.data.pages.length,22);
+console.log('PASS: generic Markdown, cross-page and lower-heading links, duplicate anchors, code literals, authored children, diagnostics, and all template pages.');

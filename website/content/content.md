@@ -1,17 +1,49 @@
-# Andy Malik
+# Home
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Vestibulum id ligula porta felis euismod semper. Donec ullamcorper nulla non metus auctor fringilla. Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis.
+Template introduction: replace this paragraph with a concise description of this page. **Key idea:** explain what the reader will find here. This is illustrative content, not a statement of experience.
 
 [[About Me]]
 
-[[Video Games]]
-
 [[Board Games]]
 
-Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Nullam quis risus eget urna mollis ornare vel eu leo. Aenean lacinia bibendum nulla sed consectetur. Cras mattis consectetur purus sit amet fermentum. Etiam porta sem malesuada magna mollis euismod. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.
+[[Other Projects]]
 
-Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Donec sed odio dui. Nulla vitae elit libero, a pharetra augue. Suspendisse potenti.
+[[Video Games]]
 
-Aliquam erat volutpat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Quisque non purus at lorem tincidunt interdum. Nam congue sapien vitae sem consequat, eget facilisis magna posuere. Proin nec arcu non neque tincidunt malesuada.
+[Jump to the example section](#example) · [About Me](</About Me/content.md>)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Vestibulum id ligula porta felis euismod semper. Donec ullamcorper nulla non metus auctor fringilla. Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis.
+## Example
+
+Replace this section with a specific example. Describe the context, your contribution, and supporting evidence. The heading creates a stop on this page.
+
+### Supporting detail
+
+This smaller heading stays within the same stop. Replace the following list with relevant details:
+
+- Context or objective.
+- Your actions and decisions.
+- Outcome and evidence.
+
+> Template quotation or short supporting observation.
+
+| Topic | Detail |
+| --- | --- |
+| Responsibility | Replace with your role. |
+| Evidence | Replace with a supported result. |
+
+## Next steps
+
+Replace this section with related reading or an appropriate next action.
+
+[Return to the example](#example) · [Supporting detail](#supporting-detail)
+
+[Contact](mailto:me@andymalik.com)
+
+The following is a literal syntax example; fenced code does not create navigation or stops:
+
+```md
+## A heading creates a stop
+[[Child Folder]]
+[Related section](../Other/content.md#example)
+![Description](Assets/image.png)
+```

@@ -1,0 +1,22 @@
+{
+  "initial": {
+    "seed": 1487,
+    "triangles": 124545,
+    "images": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "liveTime": true,
+    "previewHour": 12,
+    "elapsed": 0,
+    "paused": true,
+    "settlements": 5,
+    "smokePuffs": 36
+  },
+  "requests": [
+    "http://127.0.0.1:4179/",
+    "http://127.0.0.1:4179/living-atlas-proof.js"
+  ],
+  "errors": [],
+  "dayNight": true,
+  "pause": true,
+  "reducedMotion": true
+}

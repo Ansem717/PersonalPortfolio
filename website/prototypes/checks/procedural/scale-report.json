@@ -1,0 +1,11 @@
+{
+  "pages": 35,
+  "stops": 60,
+  "buildMs": 397,
+  "readyMs": 100,
+  "idleFrameIntervalMs": 16.2,
+  "longReading": true,
+  "scrollRestoration": true,
+  "deepNavigation": true,
+  "errors": []
+}

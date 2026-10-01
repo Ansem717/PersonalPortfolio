@@ -1,0 +1,21 @@
+{
+  "stress": [
+    {
+      "pages": 25,
+      "stops": 73
+    },
+    {
+      "pages": 11,
+      "stops": 31
+    },
+    {
+      "pages": 2,
+      "stops": 41
+    }
+  ],
+  "determinism": true,
+  "protectedReadingBanks": true,
+  "folderDiscovery": "add, rename, and removal; nesting through non-page containers",
+  "missingBrief": "opening excerpt fallback",
+  "fixtureDirectory": "C:\\Users\\me\\AppData\\Local\\Temp\\atlas-fixture-NnYMi4"
+}

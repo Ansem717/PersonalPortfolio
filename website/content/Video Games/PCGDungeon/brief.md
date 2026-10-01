@@ -1,1 +1,1 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet.
+Template summary for **PCGDungeon**. Replace this with one or two sentences describing what a reader will find on this page.

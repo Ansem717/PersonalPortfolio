@@ -1,5 +1,63 @@
 # Start here: Winding Atlas portfolio handoff
 
+## Latest responsiveness feedback fixes
+
+Mobile atlas branches now pan/zoom through camera travel, branch labels omit Explore, and Menu slides/fades in. Back uses a left arrow; keep one parent up-arrow in the compact header and omit the duplicate menu Parent button. Desktop local island groups fit vertically. The entire desktop header must remain a SINGLE row, about 61px tall, including identity, title, breadcrumbs and every toolbar control. A permanent second toolbar row was explicitly rejected. Preserve the outgoing title's original rendered width until its fade completes. Title and breadcrumb text baselines are aligned within one pixel. Desktop toolbar controls must use their full label widths in that same row. Never truncate button labels or allocate equal-width cells. Use compact gaps, padding and responsive typography to fit. Only page-title fades, breadcrumb fades/translation, page-chooser text, and Back/Parent text follow travel duration. Hover, dropdown panels, Skip and menu animations must run on their own short clocks; never capture all `document.getAnimations()` into the travel timeline. Animate text inside its styled control rather than cloning buttons into the body. The shortcut is named Resumes; the decorative map title is removed. See `mobile-responsive-implementation.md` and `atlas-feedback-check.cjs` for verification.
+
+## Latest scope and mobile implementation — September 25
+
+Work only on **Mobile Responsiveness** until the user explicitly gives the **“OKAY”** to move on. Content Pass and Publishing follow later, after further discussion. There is no remaining rich art pass.
+
+The user chose a generous island map above text on every mobile page. Normal document scrolling moves the map out of view; the reader can scroll to the top or use Back to map. Initial text fades toward black to indicate more reading, and the fade clears during scrolling. Desktop retains simultaneous map and content. This supersedes earlier prohibitions on document scrolling for mobile.
+
+Implemented in the current `atlas-procedural` sources and locally served on port 4175. A compact mobile header offers Parent and Menu, local labels have 44px minimum targets and measured collision placement, and mobile Full Atlas reveals branches before their individual destinations. Camera travel, Skip, reduced motion, history and heading stops remain. See `mobile-responsive-implementation.md` for checks and remaining physical-device review. This is an implementation for user review, not approval to move to content or publishing.
+
+## Latest decision: a fresh world on each visit/reload
+
+The user prefers playful variation between visitors. `layoutAtlas(pages, worldSeed)` now accepts a world seed; the browser uses `crypto.getRandomValues` on each document load. Page placement, terrain and static decorations vary. The same in-memory world persists during navigation and history traversal; reload generates a new one. Direct page/heading URLs retain their meaning regardless of geography. Build-time layout remains a reproducible build validation artifact; the displayed world is generated on load. Earlier recommendations to keep one fixed world for all visitors are superseded.
+
+
+## Latest decision: original Canvas portfolio with static decoration
+
+The user scrapped the high-detail art, WebGL, sunlight, settlements simulation and animated-world/traversal experiments. Resume only from `atlas-procedural.html` at port 4175. The experimental siblings are historical and are not the product baseline.
+
+The original Canvas portfolio now uses dark blue water, static shoreline foam outlines, tiny seeded cottages and sailboats. Decorations are generated once from independent seeds; terrain placement and original navigation remain intact. Boats avoid reading banks, terrain bounds and routes. Decorations are culled at overview scale. No shaders, time-of-day lighting, simulation, image assets, or new animation loop are involved. Only the original camera travel animates.
+
+Original navigation checks passed, and `atlas-static-idle-check.cjs` verifies no further canvas drawing occurs after the scene settles. Static decoration adds small drawing cost during existing redraws; it is not literally zero-cost. Previously documented mobile shortcomings remain separate outstanding work.
+
+
+## September 25: Markdown publishing and digest templates
+
+This section supersedes conflicting historical instructions below. Continue from `website/prototypes/atlas-procedural.html`; do not revert to camera/content/water prototypes.
+
+- 22 pages / 66 stops: five résumé digest pages under About Me (Producer, Game Developer, Full Stack Developer, Game Designer, Educator).
+- ALL content.md and brief.md files now contain replaceable authoring templates. They are not factual portfolio copy. A later content pass will select evidence and write real descriptions. Do not research or infer achievements from templates.
+- The runtime is generic: no digest type, named-project behavior, or prose-based layout rules. Each digest is an ordinary page with an authored résumé link.
+- `website/docs/markdown-authoring.md` is the current content contract: first H1 display title; H2 stops; lower headings within stops; immediate-child double brackets; relative/root-relative Markdown page/heading links; explicit assets and downloads.
+- Fragment URLs support page/heading deep links, refresh, Back/Forward, and Full Atlas return state. Direct/history arrivals are immediate; ordinary navigation retains camera travel.
+- Geography regenerates deterministically from content. Saved positions, search, role filters, homepage role menus, and public deployment remain out of scope.
+- Old title aliases, image double brackets, hidden prose substitutions, and automatic PDF bars are removed from the current loader. Build warnings include source files and line numbers.
+- Verification: Markdown fixtures, layout stress checks, live rebuild, original interaction checks, publishing browser checks, and a 35-page/deep-tree/long-reading fixture. Reports and screenshots are in `website/prototypes/checks/procedural/`.
+
+The historical sections below document prior decisions and rejected designs. Their page counts, content statements, suggested starting points, and next-work lists may be obsolete.
+
+
+## Current work: first procedural-generation pass
+
+Latest refinement: desktop reading content is 50% wide, and subsection islands have more horizontal separation. Skip is fixed in the upper-right camera-controls corner, not attached to the moving player. A one-time dismissible notice on the first animated journey explains Settings, speed, Camera Motion, Skip, and header redirection. Manual viewport dragging and arrow-key panning are removed; the user explicitly rejected them. These instructions supersede earlier moving-skip/panning notes below.
+
+Subsection return refinement: the page-arrival island is labeled with its actual page name. While inside a heading subsection, the return target is the containing page (including the header Parent action), and the containing page's own parent label/route is hidden. Parent-return markers use a clay-red background and their route uses a brighter, thicker clay-red line, distinct from brass onward navigation.
+
+Latest visual correction: the user rejected the column-like island spread and straight/angular paths. Restore the organic archipelago, not a tree diagram. The generator now uses seeded angular placement, collision-tested group footprints, varied terraced terrain, and broad clearance-tested winding curves. Wider resting framing fits the groups beside the content. The header dropdown is bounded to a modest width rather than filling the toolbar. These were the only requested changes in this correction; retain all other interactions.
+
+The latest prototype is **`website/prototypes/atlas-procedural.html`**; retain `atlas-water.html` as the earlier visual reference. Read `atlas-procedural-notes.md` for the module architecture, live folder-watching preview, verification, and remaining layout limitations. Content was not changed during this pass.
+
+Latest travel decision: **no Cancel button**. A small conspicuous `>>|` control sits beside the moving player marker. Header navigation can interrupt travel from its current position. Settings contains Camera Motion and a speed slider. The prior suggestion to cancel/reverse a journey is rejected.
+
+The new model discovers folders recursively, assigns procedural page/heading geography without authored coordinates, reserves reading banks, and routes around them. Only heading stops produce nearby subsection islands; child pages have labeled paths to their actual page island. Content takes 55% of desktop space, on the horizontal side opposite arrival. World Atlas is a distinct camera state with Previous Area highlighting and Return to [name], and fades content out upon entry. The Stops dropdown is removed.
+
+Structural and browser checks are in `checks/procedural/`. This first pass is deterministic but can reposition neighboring branches after additions, and its organic composition remains subject to user review. Do not confuse proven folder discovery/routing with final procedural composition approval.
+
 ## Latest iteration: full-screen atlas (subsequent user feedback)
 
 Continue from **`website/prototypes/atlas-water.html`**, built with `build-atlas-water.mjs`. The user approved a new plan that supersedes the earlier scrolling and return-navigation details below: no outer vertical scroll or footer; compact persistent identity/header; map filling the remaining screen; transparent content containers with internal scrolling; parent-only navigation in both header and map; slower travel without zoom-out; slightly shorter geographic distances.

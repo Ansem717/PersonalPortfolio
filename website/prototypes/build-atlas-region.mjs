@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {loadAtlasContent} from './atlas-content-loader.mjs';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const {data,warnings}=await loadAtlasContent(path.resolve(here,'../content'));
+const root='About Me',ids=[root,...data.pages.find(p=>p.id===root).children];
+const model={...data,pages:data.pages.filter(p=>ids.includes(p.id)),root};
+let html=fs.readFileSync(path.join(here,'atlas-region.template.html'),'utf8');
+html=html.replace('@@CSS@@',fs.readFileSync(path.join(here,'atlas-region.css'),'utf8')).replace('@@DATA@@',JSON.stringify(model).replaceAll('<','\\u003c')).replace('@@JS@@',fs.readFileSync(path.join(here,'atlas-region.js'),'utf8'));
+fs.writeFileSync(path.join(here,'atlas-region.html'),html);console.log(JSON.stringify({pages:model.pages.length,warnings}));

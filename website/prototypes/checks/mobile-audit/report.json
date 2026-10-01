@@ -1,0 +1,2382 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 213.796875,
+      "right": 320,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 320,
+      "h": 354.203125,
+      "right": 320,
+      "bottom": 568
+    },
+    "article": {
+      "x": 20,
+      "y": 376.625,
+      "w": 280,
+      "h": 171.265625,
+      "right": 300,
+      "bottom": 547.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Next steps",
+      "→ Full Stack Developer Digest",
+      "→ Game Developer Digest",
+      "→ Producer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 97.5390625,
+        "y": 333.90625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 162.2734375,
+        "bottom": 363.90625
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 108.9375,
+        "y": 241.65625,
+        "w": 111.84375,
+        "h": 30,
+        "right": 220.78125,
+        "bottom": 271.65625
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 93.609375,
+        "y": 306.5625,
+        "w": 125,
+        "h": 40.5,
+        "right": 218.609375,
+        "bottom": 347.0625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Game Designer Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 213.796875,
+      "right": 320,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 320,
+      "h": 354.203125,
+      "right": 320,
+      "bottom": 568
+    },
+    "article": {
+      "x": 20,
+      "y": 376.625,
+      "w": 280,
+      "h": 171.265625,
+      "right": 300,
+      "bottom": 547.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 296,
+      "h": 30.796875,
+      "right": 308,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Next steps"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 93.9921875,
+        "y": 332.015625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 158.7265625,
+        "bottom": 362.015625
+      },
+      {
+        "text": "↑ About Me",
+        "x": 106.1640625,
+        "y": 308.796875,
+        "w": 77.921875,
+        "h": 30,
+        "right": 184.0859375,
+        "bottom": 338.796875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "↑ About Me"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 213.796875,
+      "right": 320,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 320,
+      "h": 354.203125,
+      "right": 320,
+      "bottom": 568
+    },
+    "article": {
+      "x": 20,
+      "y": 376.625,
+      "w": 280,
+      "h": 171.265625,
+      "right": 300,
+      "bottom": 547.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Next steps",
+      "→ Shellturr",
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 98.1328125,
+        "y": 333.78125,
+        "w": 64.734375,
+        "h": 30,
+        "right": 162.8671875,
+        "bottom": 363.78125
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 105.0703125,
+        "y": 311.671875,
+        "w": 99.828125,
+        "h": 30,
+        "right": 204.8984375,
+        "bottom": 341.671875
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 101.8125,
+        "y": 236.328125,
+        "w": 125,
+        "h": 40.5,
+        "right": 226.8125,
+        "bottom": 276.828125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ PCGDungeon"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 360,
+      "h": 213.796875,
+      "right": 360,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 360,
+      "h": 426.203125,
+      "right": 360,
+      "bottom": 640
+    },
+    "article": {
+      "x": 20,
+      "y": 409.75,
+      "w": 320,
+      "h": 210.140625,
+      "right": 340,
+      "bottom": 619.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Full Stack Developer Digest",
+      "→ Game Developer Digest",
+      "→ Producer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 111.4140625,
+        "y": 361.375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 176.1484375,
+        "bottom": 391.375
+      },
+      {
+        "text": "Next steps",
+        "x": 184.6953125,
+        "y": 226.90625,
+        "w": 72.671875,
+        "h": 30,
+        "right": 257.3671875,
+        "bottom": 256.90625
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 129.9375,
+        "y": 250.359375,
+        "w": 111.84375,
+        "h": 30,
+        "right": 241.78125,
+        "bottom": 280.359375
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 112.828125,
+        "y": 329.546875,
+        "w": 125,
+        "h": 40.5,
+        "right": 237.828125,
+        "bottom": 370.046875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Game Designer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Educator Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 360,
+      "h": 213.796875,
+      "right": 360,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 360,
+      "h": 426.203125,
+      "right": 360,
+      "bottom": 640
+    },
+    "article": {
+      "x": 20,
+      "y": 409.75,
+      "w": 320,
+      "h": 210.140625,
+      "right": 340,
+      "bottom": 619.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Next steps"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 107.1484375,
+        "y": 359.109375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 171.8828125,
+        "bottom": 389.109375
+      },
+      {
+        "text": "↑ About Me",
+        "x": 123.1328125,
+        "y": 331.171875,
+        "w": 77.921875,
+        "h": 30,
+        "right": 201.0546875,
+        "bottom": 361.171875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "↑ About Me"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 360,
+      "h": 213.796875,
+      "right": 360,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 360,
+      "h": 426.203125,
+      "right": 360,
+      "bottom": 640
+    },
+    "article": {
+      "x": 20,
+      "y": 409.75,
+      "w": 320,
+      "h": 210.140625,
+      "right": 340,
+      "bottom": 619.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Shellturr",
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 112.1328125,
+        "y": 361.234375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 176.8671875,
+        "bottom": 391.234375
+      },
+      {
+        "text": "Next steps",
+        "x": 184.1328125,
+        "y": 231.015625,
+        "w": 72.671875,
+        "h": 30,
+        "right": 256.8046875,
+        "bottom": 261.015625
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 124.0390625,
+        "y": 334.625,
+        "w": 99.828125,
+        "h": 30,
+        "right": 223.8671875,
+        "bottom": 364.625
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 122.6875,
+        "y": 245.03125,
+        "w": 125,
+        "h": 40.5,
+        "right": 247.6875,
+        "bottom": 285.53125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ PCGDungeon"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 213.796875,
+      "right": 375,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 375,
+      "h": 453.203125,
+      "right": 375,
+      "bottom": 667
+    },
+    "article": {
+      "x": 20,
+      "y": 422.171875,
+      "w": 335,
+      "h": 224.71875,
+      "right": 355,
+      "bottom": 646.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Full Stack Developer Digest",
+      "→ Game Developer Digest",
+      "→ Producer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 116.6171875,
+        "y": 371.6875,
+        "w": 64.734375,
+        "h": 30,
+        "right": 181.3515625,
+        "bottom": 401.6875
+      },
+      {
+        "text": "Next steps",
+        "x": 194.7890625,
+        "y": 228.6875,
+        "w": 72.671875,
+        "h": 30,
+        "right": 267.4609375,
+        "bottom": 258.6875
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 137.8125,
+        "y": 253.640625,
+        "w": 111.84375,
+        "h": 30,
+        "right": 249.65625,
+        "bottom": 283.640625
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 120.03125,
+        "y": 338.171875,
+        "w": 125,
+        "h": 40.5,
+        "right": 245.03125,
+        "bottom": 378.671875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Game Designer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Educator Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 213.796875,
+      "right": 375,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 375,
+      "h": 453.203125,
+      "right": 375,
+      "bottom": 667
+    },
+    "article": {
+      "x": 20,
+      "y": 422.171875,
+      "w": 335,
+      "h": 224.71875,
+      "right": 355,
+      "bottom": 646.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Next steps"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 112.0859375,
+        "y": 369.265625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 176.8203125,
+        "bottom": 399.265625
+      },
+      {
+        "text": "↑ About Me",
+        "x": 129.5078125,
+        "y": 339.5625,
+        "w": 77.921875,
+        "h": 30,
+        "right": 207.4296875,
+        "bottom": 369.5625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "↑ About Me"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 213.796875,
+      "right": 375,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 375,
+      "h": 453.203125,
+      "right": 375,
+      "bottom": 667
+    },
+    "article": {
+      "x": 20,
+      "y": 422.171875,
+      "w": 335,
+      "h": 224.71875,
+      "right": 355,
+      "bottom": 646.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Shellturr",
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 117.3828125,
+        "y": 371.53125,
+        "w": 64.734375,
+        "h": 30,
+        "right": 182.1171875,
+        "bottom": 401.53125
+      },
+      {
+        "text": "Next steps",
+        "x": 194.1953125,
+        "y": 233.0625,
+        "w": 72.671875,
+        "h": 30,
+        "right": 266.8671875,
+        "bottom": 263.0625
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 131.1640625,
+        "y": 343.234375,
+        "w": 99.828125,
+        "h": 30,
+        "right": 230.9921875,
+        "bottom": 373.234375
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 130.53125,
+        "y": 248.296875,
+        "w": 125,
+        "h": 40.5,
+        "right": 255.53125,
+        "bottom": 288.796875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ PCGDungeon"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 213.796875,
+      "right": 390,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 390,
+      "h": 630.203125,
+      "right": 390,
+      "bottom": 844
+    },
+    "article": {
+      "x": 20,
+      "y": 503.59375,
+      "w": 350,
+      "h": 320.296875,
+      "right": 370,
+      "bottom": 823.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Full Stack Developer Digest",
+      "→ Game Developer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 109.0703125,
+        "y": 439.234375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 173.8046875,
+        "bottom": 469.234375
+      },
+      {
+        "text": "Next steps",
+        "x": 219.3515625,
+        "y": 240.375,
+        "w": 72.671875,
+        "h": 30,
+        "right": 292.0234375,
+        "bottom": 270.375
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 147.75,
+        "y": 275.0625,
+        "w": 111.84375,
+        "h": 30,
+        "right": 259.59375,
+        "bottom": 305.0625
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 125.59375,
+        "y": 394.6875,
+        "w": 125,
+        "h": 40.5,
+        "right": 250.59375,
+        "bottom": 435.1875
+      },
+      {
+        "text": "→ Producer Digest",
+        "x": 140.0390625,
+        "y": 460.203125,
+        "w": 111.859375,
+        "h": 30,
+        "right": 251.8984375,
+        "bottom": 490.203125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Producer Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 213.796875,
+      "right": 390,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 390,
+      "h": 630.203125,
+      "right": 390,
+      "bottom": 844
+    },
+    "article": {
+      "x": 20,
+      "y": 503.59375,
+      "w": 350,
+      "h": 320.296875,
+      "right": 370,
+      "bottom": 823.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 102.7734375,
+        "y": 435.875,
+        "w": 64.734375,
+        "h": 30,
+        "right": 167.5078125,
+        "bottom": 465.875
+      },
+      {
+        "text": "Next steps",
+        "x": 211.1640625,
+        "y": 228.1875,
+        "w": 72.671875,
+        "h": 30,
+        "right": 283.8359375,
+        "bottom": 258.1875
+      },
+      {
+        "text": "↑ About Me",
+        "x": 129.5703125,
+        "y": 394.5625,
+        "w": 77.921875,
+        "h": 30,
+        "right": 207.4921875,
+        "bottom": 424.5625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 213.796875,
+      "right": 390,
+      "bottom": 213.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 213.796875,
+      "w": 390,
+      "h": 630.203125,
+      "right": 390,
+      "bottom": 844
+    },
+    "article": {
+      "x": 20,
+      "y": 503.59375,
+      "w": 350,
+      "h": 320.296875,
+      "right": 370,
+      "bottom": 823.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 110.1328125,
+        "y": 439.03125,
+        "w": 64.734375,
+        "h": 30,
+        "right": 174.8671875,
+        "bottom": 469.03125
+      },
+      {
+        "text": "Next steps",
+        "x": 218.5078125,
+        "y": 246.453125,
+        "w": 72.671875,
+        "h": 30,
+        "right": 291.1796875,
+        "bottom": 276.453125
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 136.1640625,
+        "y": 399.671875,
+        "w": 99.828125,
+        "h": 30,
+        "right": 235.9921875,
+        "bottom": 429.671875
+      },
+      {
+        "text": "→ Shellturr",
+        "x": 140.7109375,
+        "y": 459.109375,
+        "w": 76.984375,
+        "h": 30,
+        "right": 217.6953125,
+        "bottom": 489.109375
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 140.1875,
+        "y": 269.6875,
+        "w": 125,
+        "h": 40.5,
+        "right": 265.1875,
+        "bottom": 310.1875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Shellturr"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "overview",
+    "overlapPairs": 30
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 412,
+      "h": 167.796875,
+      "right": 412,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 412,
+      "h": 747.203125,
+      "right": 412,
+      "bottom": 915
+    },
+    "article": {
+      "x": 20,
+      "y": 511.40625,
+      "w": 372,
+      "h": 383.484375,
+      "right": 392,
+      "bottom": 894.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Game Developer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 115.2578125,
+        "y": 428.140625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 179.9921875,
+        "bottom": 458.140625
+      },
+      {
+        "text": "Next steps",
+        "x": 235.8046875,
+        "y": 211.375,
+        "w": 72.671875,
+        "h": 30,
+        "right": 308.4765625,
+        "bottom": 241.375
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 159.53125,
+        "y": 249.203125,
+        "w": 111.84375,
+        "h": 30,
+        "right": 271.375,
+        "bottom": 279.203125
+      },
+      {
+        "text": "→ Full Stack Developer Digest",
+        "x": 214.25,
+        "y": 198.203125,
+        "w": 125,
+        "h": 40.5,
+        "right": 339.25,
+        "bottom": 238.703125
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 135.96875,
+        "y": 380.046875,
+        "w": 125,
+        "h": 40.5,
+        "right": 260.96875,
+        "bottom": 420.546875
+      },
+      {
+        "text": "→ Producer Digest",
+        "x": 151.5859375,
+        "y": 431.53125,
+        "w": 111.859375,
+        "h": 30,
+        "right": 263.4453125,
+        "bottom": 461.53125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Producer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Full Stack Developer Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 412,
+      "h": 167.796875,
+      "right": 412,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 412,
+      "h": 747.203125,
+      "right": 412,
+      "bottom": 915
+    },
+    "article": {
+      "x": 20,
+      "y": 511.40625,
+      "w": 372,
+      "h": 383.484375,
+      "right": 392,
+      "bottom": 894.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 108.3984375,
+        "y": 424.484375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 173.1328125,
+        "bottom": 454.484375
+      },
+      {
+        "text": "Next steps",
+        "x": 226.8828125,
+        "y": 198.109375,
+        "w": 72.671875,
+        "h": 30,
+        "right": 299.5546875,
+        "bottom": 228.109375
+      },
+      {
+        "text": "↑ About Me",
+        "x": 138.1953125,
+        "y": 379.453125,
+        "w": 77.921875,
+        "h": 30,
+        "right": 216.1171875,
+        "bottom": 409.453125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 412,
+      "h": 167.796875,
+      "right": 412,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 412,
+      "h": 747.203125,
+      "right": 412,
+      "bottom": 915
+    },
+    "article": {
+      "x": 20,
+      "y": 511.40625,
+      "w": 372,
+      "h": 383.484375,
+      "right": 392,
+      "bottom": 894.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ The Maddening Mercy",
+      "→ WHITESPACE"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 116.3984375,
+        "y": 427.90625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 181.1328125,
+        "bottom": 457.90625
+      },
+      {
+        "text": "Next steps",
+        "x": 234.8828125,
+        "y": 218.015625,
+        "w": 72.671875,
+        "h": 30,
+        "right": 307.5546875,
+        "bottom": 248.015625
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 146.3515625,
+        "y": 385.015625,
+        "w": 99.828125,
+        "h": 30,
+        "right": 246.1796875,
+        "bottom": 415.015625
+      },
+      {
+        "text": "→ Shellturr",
+        "x": 153.1796875,
+        "y": 430.5625,
+        "w": 76.984375,
+        "h": 30,
+        "right": 230.1640625,
+        "bottom": 460.5625
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 151.875,
+        "y": 243.8125,
+        "w": 125,
+        "h": 40.5,
+        "right": 276.875,
+        "bottom": 284.3125
+      },
+      {
+        "text": "↑ Home",
+        "x": 181.0625,
+        "y": 202.90625,
+        "w": 60.0625,
+        "h": 30,
+        "right": 241.125,
+        "bottom": 232.90625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Shellturr"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ],
+      [
+        "Next steps",
+        "↑ Home"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 430,
+      "h": 167.796875,
+      "right": 430,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 430,
+      "h": 764.203125,
+      "right": 430,
+      "bottom": 932
+    },
+    "article": {
+      "x": 20,
+      "y": 519.234375,
+      "w": 390,
+      "h": 392.65625,
+      "right": 410,
+      "bottom": 911.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Game Developer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 121.7109375,
+        "y": 436.734375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 186.4453125,
+        "bottom": 466.734375
+      },
+      {
+        "text": "Next steps",
+        "x": 247.6953125,
+        "y": 210.5,
+        "w": 72.671875,
+        "h": 30,
+        "right": 320.3671875,
+        "bottom": 240.5
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 168.9375,
+        "y": 249.96875,
+        "w": 111.84375,
+        "h": 30,
+        "right": 280.78125,
+        "bottom": 279.96875
+      },
+      {
+        "text": "→ Full Stack Developer Digest",
+        "x": 226.34375,
+        "y": 196.984375,
+        "w": 125,
+        "h": 40.5,
+        "right": 351.34375,
+        "bottom": 237.484375
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 144.640625,
+        "y": 386.765625,
+        "w": 125,
+        "h": 40.5,
+        "right": 269.640625,
+        "bottom": 427.265625
+      },
+      {
+        "text": "→ Producer Digest",
+        "x": 160.6484375,
+        "y": 440.28125,
+        "w": 111.859375,
+        "h": 30,
+        "right": 272.5078125,
+        "bottom": 470.28125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Producer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Full Stack Developer Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 430,
+      "h": 167.796875,
+      "right": 430,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 430,
+      "h": 764.203125,
+      "right": 430,
+      "bottom": 932
+    },
+    "article": {
+      "x": 20,
+      "y": 519.234375,
+      "w": 390,
+      "h": 392.65625,
+      "right": 410,
+      "bottom": 911.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 114.5390625,
+        "y": 432.90625,
+        "w": 64.734375,
+        "h": 30,
+        "right": 179.2734375,
+        "bottom": 462.90625
+      },
+      {
+        "text": "Next steps",
+        "x": 238.3828125,
+        "y": 196.640625,
+        "w": 72.671875,
+        "h": 30,
+        "right": 311.0546875,
+        "bottom": 226.640625
+      },
+      {
+        "text": "↑ About Me",
+        "x": 145.9296875,
+        "y": 385.90625,
+        "w": 77.921875,
+        "h": 30,
+        "right": 223.8515625,
+        "bottom": 415.90625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 430,
+      "h": 167.796875,
+      "right": 430,
+      "bottom": 167.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 167.796875,
+      "w": 430,
+      "h": 764.203125,
+      "right": 430,
+      "bottom": 932
+    },
+    "article": {
+      "x": 20,
+      "y": 519.234375,
+      "w": 390,
+      "h": 392.65625,
+      "right": 410,
+      "bottom": 911.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ The Maddening Mercy",
+      "→ WHITESPACE"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 122.8984375,
+        "y": 436.484375,
+        "w": 64.734375,
+        "h": 30,
+        "right": 187.6328125,
+        "bottom": 466.484375
+      },
+      {
+        "text": "Next steps",
+        "x": 246.7421875,
+        "y": 217.4375,
+        "w": 72.671875,
+        "h": 30,
+        "right": 319.4140625,
+        "bottom": 247.4375
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 154.9296875,
+        "y": 391.734375,
+        "w": 99.828125,
+        "h": 30,
+        "right": 254.7578125,
+        "bottom": 421.734375
+      },
+      {
+        "text": "→ Shellturr",
+        "x": 161.5546875,
+        "y": 439.265625,
+        "w": 76.984375,
+        "h": 30,
+        "right": 238.5390625,
+        "bottom": 469.265625
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 161.25,
+        "y": 244.578125,
+        "w": 125,
+        "h": 40.5,
+        "right": 286.25,
+        "bottom": 285.078125
+      },
+      {
+        "text": "↑ Home",
+        "x": 190.28125,
+        "y": 201.65625,
+        "w": 60.0625,
+        "h": 30,
+        "right": 250.34375,
+        "bottom": 231.65625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Shellturr"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ],
+      [
+        "Next steps",
+        "↑ Home"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 568,
+      "h": 137.796875,
+      "right": 568,
+      "bottom": 137.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 137.796875,
+      "w": 568,
+      "h": 182.203125,
+      "right": 568,
+      "bottom": 320
+    },
+    "article": {
+      "x": 20,
+      "y": 221.515625,
+      "w": 528,
+      "h": 78.375,
+      "right": 548,
+      "bottom": 299.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Example",
+      "Next steps",
+      "→ Educator Digest",
+      "→ Full Stack Developer Digest",
+      "→ Game Designer Digest",
+      "→ Game Developer Digest",
+      "→ Producer Digest",
+      "↑ Home"
+    ],
+    "visible": [],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 568,
+      "h": 170,
+      "right": 568,
+      "bottom": 170
+    },
+    "world": {
+      "x": 0,
+      "y": 170,
+      "w": 568,
+      "h": 150,
+      "right": 568,
+      "bottom": 320
+    },
+    "article": {
+      "x": 20,
+      "y": 239,
+      "w": 528,
+      "h": 61,
+      "right": 548,
+      "bottom": 300
+    },
+    "identity": {
+      "x": 12,
+      "y": 25.09375,
+      "w": 331.234375,
+      "h": 30.796875,
+      "right": 343.234375,
+      "bottom": 55.890625
+    },
+    "hiddenMarkers": [
+      "Example",
+      "Next steps"
+    ],
+    "visible": [
+      {
+        "text": "↑ About Me",
+        "x": 238.7265625,
+        "y": 201.609375,
+        "w": 77.921875,
+        "h": 30,
+        "right": 316.6484375,
+        "bottom": 231.609375
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 568,
+      "h": 137.796875,
+      "right": 568,
+      "bottom": 137.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 137.796875,
+      "w": 568,
+      "h": 182.203125,
+      "right": 568,
+      "bottom": 320
+    },
+    "article": {
+      "x": 20,
+      "y": 221.515625,
+      "w": 528,
+      "h": 78.375,
+      "right": 548,
+      "bottom": 299.890625
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "Example",
+      "Next steps",
+      "→ Shellturr",
+      "→ Strike Arena: Wasteland",
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "→ PCGDungeon",
+        "x": 231.5078125,
+        "y": 180.828125,
+        "w": 99.828125,
+        "h": 30,
+        "right": 331.3359375,
+        "bottom": 210.828125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 667,
+      "h": 91.796875,
+      "right": 667,
+      "bottom": 91.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 91.796875,
+      "w": 667,
+      "h": 283.203125,
+      "right": 667,
+      "bottom": 375
+    },
+    "article": {
+      "x": 20,
+      "y": 126.796875,
+      "w": 333.5,
+      "h": 213.203125,
+      "right": 353.5,
+      "bottom": 340
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 239.40625,
+      "h": 30.796875,
+      "right": 251.40625,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ Game Developer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 443.5,
+        "y": 292.3125,
+        "w": 72.5,
+        "h": 36,
+        "right": 516,
+        "bottom": 328.3125
+      },
+      {
+        "text": "Next steps",
+        "x": 525.1953125,
+        "y": 141.921875,
+        "w": 81.890625,
+        "h": 36,
+        "right": 607.0859375,
+        "bottom": 177.921875
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 462.5390625,
+        "y": 168.15625,
+        "w": 128.546875,
+        "h": 36,
+        "right": 591.0859375,
+        "bottom": 204.15625
+      },
+      {
+        "text": "→ Full Stack Developer Digest",
+        "x": 542.40625,
+        "y": 92.703125,
+        "w": 83.0625,
+        "h": 78,
+        "right": 625.46875,
+        "bottom": 170.703125
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 439.046875,
+        "y": 257.84375,
+        "w": 151.96875,
+        "h": 45.5,
+        "right": 591.015625,
+        "bottom": 303.34375
+      },
+      {
+        "text": "→ Producer Digest",
+        "x": 456.7109375,
+        "y": 308.15625,
+        "w": 128.546875,
+        "h": 36,
+        "right": 585.2578125,
+        "bottom": 344.15625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Game Designer Digest"
+      ],
+      [
+        "Example",
+        "→ Producer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Educator Digest"
+      ],
+      [
+        "Next steps",
+        "→ Full Stack Developer Digest"
+      ],
+      [
+        "→ Educator Digest",
+        "→ Full Stack Developer Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 667,
+      "h": 124,
+      "right": 667,
+      "bottom": 124
+    },
+    "world": {
+      "x": 0,
+      "y": 124,
+      "w": 667,
+      "h": 251,
+      "right": 667,
+      "bottom": 375
+    },
+    "article": {
+      "x": 313.484375,
+      "y": 159,
+      "w": 333.5,
+      "h": 181,
+      "right": 646.984375,
+      "bottom": 340
+    },
+    "identity": {
+      "x": 12,
+      "y": 25.09375,
+      "w": 380.5625,
+      "h": 30.796875,
+      "right": 392.5625,
+      "bottom": 55.890625
+    },
+    "hiddenMarkers": [],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 65.21875,
+        "y": 305.96875,
+        "w": 72.5,
+        "h": 36,
+        "right": 137.71875,
+        "bottom": 341.96875
+      },
+      {
+        "text": "Next steps",
+        "x": 145.4921875,
+        "y": 148.90625,
+        "w": 81.890625,
+        "h": 36,
+        "right": 227.3828125,
+        "bottom": 184.90625
+      },
+      {
+        "text": "↑ About Me",
+        "x": 82.671875,
+        "y": 274.734375,
+        "w": 88.09375,
+        "h": 36,
+        "right": 170.765625,
+        "bottom": 310.734375
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "↑ About Me"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 667,
+      "h": 91.796875,
+      "right": 667,
+      "bottom": 91.796875
+    },
+    "world": {
+      "x": 0,
+      "y": 91.796875,
+      "w": 667,
+      "h": 283.203125,
+      "right": 667,
+      "bottom": 375
+    },
+    "article": {
+      "x": 20,
+      "y": 126.796875,
+      "w": 333.5,
+      "h": 213.203125,
+      "right": 353.5,
+      "bottom": 340
+    },
+    "identity": {
+      "x": 12,
+      "y": 9,
+      "w": 266.046875,
+      "h": 30.796875,
+      "right": 278.046875,
+      "bottom": 39.796875
+    },
+    "hiddenMarkers": [
+      "→ The Maddening Mercy",
+      "→ WHITESPACE"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 444.296875,
+        "y": 292.15625,
+        "w": 72.5,
+        "h": 36,
+        "right": 516.796875,
+        "bottom": 328.15625
+      },
+      {
+        "text": "Next steps",
+        "x": 524.5703125,
+        "y": 146.53125,
+        "w": 81.890625,
+        "h": 36,
+        "right": 606.4609375,
+        "bottom": 182.53125
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 456.3359375,
+        "y": 262.390625,
+        "w": 114.328125,
+        "h": 36,
+        "right": 570.6640625,
+        "bottom": 298.390625
+      },
+      {
+        "text": "→ Shellturr",
+        "x": 464.640625,
+        "y": 307.34375,
+        "w": 87.34375,
+        "h": 36,
+        "right": 551.984375,
+        "bottom": 343.34375
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 455.59375,
+        "y": 163.3125,
+        "w": 140.9375,
+        "h": 45.5,
+        "right": 596.53125,
+        "bottom": 208.8125
+      },
+      {
+        "text": "↑ Home",
+        "x": 492.1796875,
+        "y": 122.671875,
+        "w": 66.984375,
+        "h": 36,
+        "right": 559.1640625,
+        "bottom": 158.671875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ PCGDungeon"
+      ],
+      [
+        "Example",
+        "→ Shellturr"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ],
+      [
+        "Next steps",
+        "↑ Home"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "view": "overview",
+    "overlapPairs": 84
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "page": "About Me",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 844,
+      "h": 106.1875,
+      "right": 844,
+      "bottom": 106.1875
+    },
+    "world": {
+      "x": 0,
+      "y": 106.1875,
+      "w": 844,
+      "h": 283.8125,
+      "right": 844,
+      "bottom": 390
+    },
+    "article": {
+      "x": 25.3125,
+      "y": 141.1875,
+      "w": 422,
+      "h": 213.8125,
+      "right": 447.3125,
+      "bottom": 355
+    },
+    "identity": {
+      "x": 20,
+      "y": 12,
+      "w": 272.890625,
+      "h": 35.1875,
+      "right": 292.890625,
+      "bottom": 47.1875
+    },
+    "hiddenMarkers": [
+      "→ Full Stack Developer Digest",
+      "→ Game Developer Digest",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 570.8125,
+        "y": 327.640625,
+        "w": 72.5,
+        "h": 36,
+        "right": 643.3125,
+        "bottom": 363.640625
+      },
+      {
+        "text": "Next steps",
+        "x": 675.4453125,
+        "y": 137.34375,
+        "w": 81.890625,
+        "h": 36,
+        "right": 757.3359375,
+        "bottom": 173.34375
+      },
+      {
+        "text": "→ Educator Digest",
+        "x": 602.3359375,
+        "y": 170.546875,
+        "w": 128.546875,
+        "h": 36,
+        "right": 730.8828125,
+        "bottom": 206.546875
+      },
+      {
+        "text": "→ Game Designer Digest",
+        "x": 569.6796875,
+        "y": 290.03125,
+        "w": 164.046875,
+        "h": 36,
+        "right": 733.7265625,
+        "bottom": 326.03125
+      },
+      {
+        "text": "→ Producer Digest",
+        "x": 594.9765625,
+        "y": 347.703125,
+        "w": 128.546875,
+        "h": 36,
+        "right": 723.5234375,
+        "bottom": 383.703125
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Producer Digest"
+      ],
+      [
+        "Next steps",
+        "→ Educator Digest"
+      ]
+    ],
+    "documentOverflow": false
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "page": "About Me/Full Stack Developer Digest",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 844,
+      "h": 106.1875,
+      "right": 844,
+      "bottom": 106.1875
+    },
+    "world": {
+      "x": 0,
+      "y": 106.1875,
+      "w": 844,
+      "h": 283.8125,
+      "right": 844,
+      "bottom": 390
+    },
+    "article": {
+      "x": 396.671875,
+      "y": 141.1875,
+      "w": 422,
+      "h": 213.8125,
+      "right": 818.671875,
+      "bottom": 355
+    },
+    "identity": {
+      "x": 20,
+      "y": 12,
+      "w": 437.5625,
+      "h": 35.1875,
+      "right": 457.5625,
+      "bottom": 47.1875
+    },
+    "hiddenMarkers": [],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 92.15625,
+        "y": 324.421875,
+        "w": 72.5,
+        "h": 36,
+        "right": 164.65625,
+        "bottom": 360.421875
+      },
+      {
+        "text": "Next steps",
+        "x": 194.9609375,
+        "y": 125.6875,
+        "w": 81.890625,
+        "h": 36,
+        "right": 276.8515625,
+        "bottom": 161.6875
+      },
+      {
+        "text": "↑ About Me",
+        "x": 116.3125,
+        "y": 284.890625,
+        "w": 88.09375,
+        "h": 36,
+        "right": 204.40625,
+        "bottom": 320.890625
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [],
+    "documentOverflow": false
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "page": "Video Games",
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 844,
+      "h": 106.1875,
+      "right": 844,
+      "bottom": 106.1875
+    },
+    "world": {
+      "x": 0,
+      "y": 106.1875,
+      "w": 844,
+      "h": 283.8125,
+      "right": 844,
+      "bottom": 390
+    },
+    "article": {
+      "x": 25.3125,
+      "y": 141.1875,
+      "w": 422,
+      "h": 213.8125,
+      "right": 447.3125,
+      "bottom": 355
+    },
+    "identity": {
+      "x": 20,
+      "y": 12,
+      "w": 303.96875,
+      "h": 35.1875,
+      "right": 323.96875,
+      "bottom": 47.1875
+    },
+    "hiddenMarkers": [
+      "→ The Maddening Mercy",
+      "→ WHITESPACE",
+      "↑ Home"
+    ],
+    "visible": [
+      {
+        "text": "Example",
+        "x": 571.828125,
+        "y": 327.4375,
+        "w": 72.5,
+        "h": 36,
+        "right": 644.328125,
+        "bottom": 363.4375
+      },
+      {
+        "text": "Next steps",
+        "x": 674.6328125,
+        "y": 143.171875,
+        "w": 81.890625,
+        "h": 36,
+        "right": 756.5234375,
+        "bottom": 179.171875
+      },
+      {
+        "text": "→ PCGDungeon",
+        "x": 592.6171875,
+        "y": 289.78125,
+        "w": 114.328125,
+        "h": 36,
+        "right": 706.9453125,
+        "bottom": 325.78125
+      },
+      {
+        "text": "→ Shellturr",
+        "x": 599.53125,
+        "y": 346.65625,
+        "w": 87.34375,
+        "h": 36,
+        "right": 686.875,
+        "bottom": 382.65625
+      },
+      {
+        "text": "→ Strike Arena: Wasteland",
+        "x": 577.546875,
+        "y": 170.421875,
+        "w": 176.25,
+        "h": 36,
+        "right": 753.796875,
+        "bottom": 206.421875
+      }
+    ],
+    "clipped": [],
+    "readingOverlaps": [],
+    "labelCollisions": [
+      [
+        "Example",
+        "→ Shellturr"
+      ],
+      [
+        "Next steps",
+        "→ Strike Arena: Wasteland"
+      ]
+    ],
+    "documentOverflow": false
+  }
+]

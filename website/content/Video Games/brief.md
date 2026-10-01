@@ -1,1 +1,1 @@
-Aliquam erat volutpat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+Template summary for **Video Games**. Replace this with one or two sentences describing what a reader will find on this page.
