@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "stylesheet": "http://127.0.0.1:4186/wordpress-plugin/winding-atlas-content/assets/atlas.css?ver=8dbda3f6c677",
+  "symbols": [
+    {
+      "text": "Email me",
+      "background": "rgb(242, 229, 206)",
+      "width": "16px",
+      "opacity": "1"
+    },
+    {
+      "text": "LinkedIn",
+      "background": "rgb(242, 229, 206)",
+      "width": "16px",
+      "opacity": "1"
+    },
+    {
+      "text": "Discord",
+      "background": "rgb(242, 229, 206)",
+      "width": "16px",
+      "opacity": "1"
+    }
+  ]
+}

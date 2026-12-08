@@ -1,42 +1,33 @@
-# Artistic Direction
+# Current design constraints
 
-Status: agreed high-level constraints and palette direction. This is not a finished style guide. Earlier style guides and designs are superseded by this discussion.
+Winding Atlas is the selected direction, implemented with the procedural Canvas baseline. This document preserves design requirements; implementation and passing functional checks do not establish user acceptance. See [manual review and pending checks](homepage-manual-validation.md).
 
-## Intended experience
+## Access, composition and reading
 
-- A personal portfolio serving both hiring and exploration: recruiters can assess relevant work quickly, while curious visitors can explore deeply.
-- The experience must be distinctive, immersive, and gamified. Visitors should feel they are moving forward, entering places, or exploring an environment.
-- A basic scrolling-content website is insufficient. Novelty must come from navigation and spatial experience as well as appearance.
-- Keep interaction simple, elegant, smooth, calm, and unintrusive. Orientation and controls stay understandable even when the presentation is surprising.
-- Do not require tutorials, precise movement controls, hidden navigation, or mandatory exploration to find a résumé or relevant work.
+Recruiters must reach relevant work and résumés promptly. Preserve Fast Travel, ancestor navigation, section deep links, full geographic overview and immediate Skip. Exploration is optional; do not require steering, tutorials or precise movement. Keyboard focus and reduced motion must retain orientation and direct access.
 
-## Palette direction
+Keep organic, asymmetric landmasses, varied scale and purposeful open water, with calm aligned reading and controls. Generic recursive pages and H2 stops retain distinct geography. Random connected mainland/islets and independently varying coastlines supersede repeated named silhouettes, rings/chains and diagram-like arrangements. The world persists during navigation/history and refreshes on document load. No page-name framing exceptions; use measured local extents and the typical-page zoom cap rather than the rejected largest-group global scale.
 
-| Color family | Intended role |
-| --- | --- |
-| Deep umber / walnut | Outer frame, spatial background, navigation |
-| Muted tobacco brown | Primary warm surfaces |
-| Warm ivory | Readable text |
-| Terracotta / clay | Selected accents and interaction |
-| Soft brass | Sparse markers and fine details |
+The desktop reading bank has an opaque water-blue core with a feathered boundary, following the article's world position/scale/fade. Geography must not bleed through readable text, and the backing must not intercept destination clicks. Marker placement uses rendered label dimensions, stable widths, geographic leaders and a quiet-water gutter (currently 64px) around reading space. Keep full control labels and a single desktop header row using compact spacing/typography or responsive layout. A permanent second row and clipped/equal-width labels were rejected.
 
-The overall theme is **darker warm colors**. Avoid the dark-mode-plus-neon aesthetic. Exact hex values, contrast pairings, and state colors have not been selected. Artwork may introduce its own colors while the surrounding interface remains coherent and restrained.
+Mobile places the map above normal document reading, with usable targets, a compact Menu and horizontally scrollable header path. Preserve orientation and comfortable reading at any nesting depth. [Responsive behavior](mobile-responsive-implementation.md) records physical-device limits.
 
-## Composition and material
+## Palette and visual vocabulary
 
-- Emphasize asymmetry: dominant areas, smaller off-center elements, varied scale, and deliberate empty space.
-- Balance organic overall arrangements with symmetry or orderly alignment where it improves clarity, especially within reading areas and controls.
-- Consider golden-ratio proportions and restrained fractal geometry. These are compositional tools, not mandatory formulas or visible decoration everywhere.
-- Use an expressive serif for prominent titles and a legible sans serif for body text; exact typefaces remain open.
-- A faint paper-like texture is an acceptable possibility, provided it does not interfere with reading. Literal paper effects are not required across all concepts.
+Warm walnut/umber framing, tobacco surfaces, ivory text, restrained terracotta and sparse brass remain the palette roles. The implemented Canvas direction adds dark blue water and narrow shoreline strokes. Typography uses the existing serif page path and legible body styles; contrast must remain readable across actual states and images. Golden-ratio/fractal ideas and faint textures are optional composition tools, not mandatory formulas.
 
-## Motion and accessibility
+Retain the implemented rectangular control layout and existing boat, semaphore and reading-depth details. Static seeded cottages/sailboats support the geography without a continuous ambient render loop. Art-zoo options are historical studies: the earlier Tidepool/island-button treatment was subsequently superseded by restored rectangular controls. Lead-line markings indicate reading progress, not measured sea depth. Extending Chartmaker, Sailcloth, Treasure trail or other exploratory vocabulary is not an automatic backlog task. 
 
-- Motion should communicate movement, hierarchy, and continuity. Keep transitions brief and interactions responsive.
-- Preserve clear link labels, keyboard focus, direct navigation, and browser history.
-- Honor reduced-motion preferences with immediate or restrained transitions that retain orientation.
-- Adapt the spatial relationships for mobile with clear ancestor navigation and comfortable touch targets.
+## Motion and links
 
-## Design status
+Keep camera travel coherent with visible routes and reading panels. Preserve adjacent-route geometry, bounded distant tracking, interruption, exact final framing, speed changes and Skip. Hover, dropdown, Menu, Settings and Skip run on short independent clocks; only registered navigation-text animations synchronize to travel. Avoid unsolicited entry focus while retaining meaningful focus for explicit navigation and headings. Numerical smoothness is separate from subjective comfort.
 
-The three concepts in [Folded World](folded-world.md), [Cabinet of Worlds](cabinet-of-worlds.md), and [Winding Atlas](winding-atlas.md) were positively received. No final concept or hybrid has been selected. The earlier fieldbook styling informs the approved warmth and typography, but its ordinary scrolling experience is superseded by the spatial direction above.
+Portfolio cross-page hyperlinks use the existing vector boat at rest and hover/focus. External, mail, telephone and attachment links request isolated new tabs with the box-arrow symbol. The later same-page-heading decision supersedes the original all-other-links rule: headings navigate the current view. Browser/OS mail or PDF handlers can control the eventual result. Camera Controls/Got it was removed; do not add another unsolicited help overlay. Settings keeps outside click, Escape and the two-second mouse-departure timer, with re-entry cancellation and keyboard/touch handling.
+
+## Authored copy and rejected alternatives
+
+Use educator and AI-Forward accurately; do not invent a formal teaching role. Keep economical concrete prose, no visitor-facing em dashes, and newly authored nautical phrasing limited to the greeting. Explain actual features, with truthful AI coding-agent and code-rendered procedural-art attribution. Keep the article initially Draft. [Authoring rules](markdown-authoring.md) carry these requirements and screenshot/image semantics.
+
+Folded World and Cabinet of Worlds are unselected. Original Winding Atlas preserves access and motion principles; its old implementation proposal is superseded. The opaque full-content/grid/bounce iteration, high-detail asset/WebGL/sunlight/settlement simulation and animated traversal studies were rejected as product baselines. Manual map panning, Cancel, moving-player Skip, older Parent controls and popup guidance are historical. 
+
+Accessibility/browser follow-ups from the art studies remain unverified for their own scopes, including actual scrollbar browser behavior, high-contrast/touch/fallback review where applicable. They do not imply that abandoned styling should be implemented. See the validation table before claiming visual approval.

@@ -1,0 +1,392 @@
+{
+  "version": "3.1.3",
+  "architecture": "live uploaded Markdown; protected sources; server-side section visibility and contact mail",
+  "archiveBytes": 894638,
+  "archiveSha256": "a58662f5dc76328b54c96bb80017c047903289097ca1a1b37fc79336114b6b9a",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "MARKED-LICENSE.md",
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "path": "assets/admin-editor.js",
+      "sha256": "ef828ad0c319adede3283225d434f15aa137cd5a528ae577150e48560fed7d76"
+    },
+    {
+      "path": "assets/admin.css",
+      "sha256": "09f105a92b15df7b2457003cea9791ebe06a36a10db3904be4dcbf524a0d2c9c"
+    },
+    {
+      "path": "assets/admin.js",
+      "sha256": "63e8e8c62128b959a005fefafa566fa62ea4d4f0c4056f526d96ffda46dd6e77"
+    },
+    {
+      "path": "assets/atlas.css",
+      "sha256": "c0b05ebf7502d4c8d2ed24343d70f8f40883f0d16e9d33f12325e273dec1ec9c"
+    },
+    {
+      "path": "assets/content-compiler.js",
+      "sha256": "9615b657c204d0f225cd81bdb03c3bbd399265d13ce58fd525d8f00294d416a4"
+    },
+    {
+      "path": "assets/live-atlas.js",
+      "sha256": "788d5594eec2eacd21cfefafcd0e9979344514f591781e2584a7bb3cfd497ac6"
+    },
+    {
+      "path": "assets/marked.js",
+      "sha256": "0b4487359ce6b85108708e7a532e1242a27f4718241e7b2de109ac6cd307d2dc"
+    },
+    {
+      "path": "editor.php",
+      "sha256": "c1576497eb181ed75718f7559f22e5db81b7e414bd1ed9914e59767d0128476c"
+    },
+    {
+      "path": "experience.php",
+      "sha256": "5494e96807a8dc6081a52c7293327109ff659ea5653a5b8bac567b0278bb2e54"
+    },
+    {
+      "path": "initial-content/About Me/Assets/1Page_AndyMalik_Educator_Summer2026.pdf",
+      "sha256": "f0dff8de32ae2fbaf354f9ab13bb8bad98f25bf53300fef59b5e1850e150e4ed"
+    },
+    {
+      "path": "initial-content/About Me/Assets/1Page_AndyMalik_FullStack_Summer2026.pdf",
+      "sha256": "e734b72688f1a1039bf3832d61c8214ffd108b6067feaed43cd340f594b19821"
+    },
+    {
+      "path": "initial-content/About Me/Assets/1Page_AndyMalik_GameDesign_Summer2026.pdf",
+      "sha256": "077f588577b539c75ff0808cfecd89bf202e8129f7a217e7b1ab15fbe0340a1d"
+    },
+    {
+      "path": "initial-content/About Me/Assets/1Page_AndyMalik_GameplaySystems_Summer2026.pdf",
+      "sha256": "4d9203d7751ffc9c4e78c34096cd029d4c0e3e754e70a810b54564c13c9e8e07"
+    },
+    {
+      "path": "initial-content/About Me/Assets/1Page_AndyMalik_Producer_Summer2026.pdf",
+      "sha256": "4abad5193adebbfaac2d2dce04d919d3abf583d2c0e9e5620b278f3ad1fef518"
+    },
+    {
+      "path": "initial-content/About Me/Assets/portrait.svg",
+      "sha256": "e39c91d01998c7123ca19cce039785c3905a1069e709c7dc2a70bf0fa935e175"
+    },
+    {
+      "path": "initial-content/About Me/Educator Digest/brief.md.php",
+      "sha256": "13899b9384894a1065ae86db69933cc48d473cbdf3f9679a7f8fb448f62a1fc6"
+    },
+    {
+      "path": "initial-content/About Me/Educator Digest/content.md.php",
+      "sha256": "f34d66bbc2a591272e4eb9b723ff02092055a55a778bd1439b3ae843289d4974"
+    },
+    {
+      "path": "initial-content/About Me/Full Stack Developer Digest/brief.md.php",
+      "sha256": "7e8f8a633fd428655f0ff6671c996539ca86cf4ed03cd982f3eeea212f6b2f06"
+    },
+    {
+      "path": "initial-content/About Me/Full Stack Developer Digest/content.md.php",
+      "sha256": "129b61a710eb39953d43e757f3a0dbf6196961feb6d5008153ed7c2eaceca63e"
+    },
+    {
+      "path": "initial-content/About Me/Game Designer Digest/brief.md.php",
+      "sha256": "b62f527cd1876a25809cb1d947ebc383d53c37642281a856249541558774e8cb"
+    },
+    {
+      "path": "initial-content/About Me/Game Designer Digest/content.md.php",
+      "sha256": "be82a60324401e1d6786e9febbb07590b37d3c4684e4e91ffa41f85ac5389b6e"
+    },
+    {
+      "path": "initial-content/About Me/Game Developer Digest/brief.md.php",
+      "sha256": "c79f1ba2ca7a91a87460b537ef5a7626c160e54148a2d825deb470b7479d6ed4"
+    },
+    {
+      "path": "initial-content/About Me/Game Developer Digest/content.md.php",
+      "sha256": "21f8bd0c98f2348f9781cabe05cf0ac224776a4bdcab50bbbde47fc66eff5595"
+    },
+    {
+      "path": "initial-content/About Me/Producer Digest/brief.md.php",
+      "sha256": "74a297d1084fd29b0e03b9401d40eafd5e92f3b1c65fbe013527b5c538076154"
+    },
+    {
+      "path": "initial-content/About Me/Producer Digest/content.md.php",
+      "sha256": "132f5258d594f8ab4413cc736c8961e56ac6dda524964c8979b3361e8553b051"
+    },
+    {
+      "path": "initial-content/About Me/brief.md.php",
+      "sha256": "e4f807c723330314751cbcda9fa25b3fe556dba4159b6a946b46e3f4f106332b"
+    },
+    {
+      "path": "initial-content/About Me/content.md.php",
+      "sha256": "037edcd814b4a7fad5949961f4a971b9ec7f6f31e3aef59c02118062d807ded6"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-atlas.png",
+      "sha256": "d1f84d2a2b47b5ed0bf4c26a8e77f4c41540cc70425f7091018c33b3a6587a1e"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-destinations.png",
+      "sha256": "c13be27924f130e36fc69a00c10cbce065ad1afb1d0b336405e43ebeaf9a5bf7"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-motion.png",
+      "sha256": "bfba85bd1a246f0c5edc7ed5d39739b259c73662b3606fdb5efb15a66684d4fb"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-navigation.png",
+      "sha256": "1e46db359c21ed62f2d95ed6b9bd72873eb0153543d6dd5f469d7a275e0db09c"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-reading.png",
+      "sha256": "ced39bfac1207acb82897f5977a2f75782da673d8a65c28221e561244cebab3d"
+    },
+    {
+      "path": "initial-content/Assets/guide-desktop-symbols.png",
+      "sha256": "f1f2e4f83b43515e55fa805079faaf65a82dad9fcb9b67a14693da2db0dddea4"
+    },
+    {
+      "path": "initial-content/Assets/guide-mobile-atlas.png",
+      "sha256": "267f473467a923ebf13a864a80b7961fcfd0f501c98fe67a30da0f5529d70aad"
+    },
+    {
+      "path": "initial-content/Assets/guide-mobile-destinations.png",
+      "sha256": "13f5961e756e7aedcaf3ac86e07a3b9f8bee938cd9b5f9e798e5a8a2593cc880"
+    },
+    {
+      "path": "initial-content/Assets/guide-mobile-motion.png",
+      "sha256": "17a065d4286c8c6ec0099d0cbe87eb099abdee4b17035f703ac7fa7e09b4ed35"
+    },
+    {
+      "path": "initial-content/Assets/guide-mobile-navigation.png",
+      "sha256": "f93a385939aa8d71e961f28c6650d72e7ade73fcfb7b0672be626ec6d0178e96"
+    },
+    {
+      "path": "initial-content/Assets/guide-mobile-symbols.png",
+      "sha256": "2083e45ffe397f425c9b2731c10892d731c1ae75aaaf5cbbb3c652f420e230e6"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-desktop-links.png",
+      "sha256": "df73be34488c7ab4c4ba241140c700a5bda6b226e845fa4cb1330f4be08a0ac3"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-desktop-skip.png",
+      "sha256": "6f5c22d2bf5c2917d4ca577948f5527c0ec646bc1897c1a6a3a11002f7da2741"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-desktop.png",
+      "sha256": "8a1233a84c3ddebc16ae391f7262fd0787ee1d94d7926942d145ad14328d1524"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-mobile-links.png",
+      "sha256": "83596d071dd78cda323421bdd34a4e08540052558223a4ae7f386076069f39b4"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-mobile-skip.png",
+      "sha256": "17f4d61885908c22cfbb5f74eec82c0aaa3166ceca7225e9c2ceae0a0fa19d28"
+    },
+    {
+      "path": "initial-content/Assets/map-guide-mobile.png",
+      "sha256": "a456b762c82ef8a5289786cebaa01c7b84567495ab45b39cc5b1cd44824c5d65"
+    },
+    {
+      "path": "initial-content/Board Games/Demon Daybreak/Assets/board.svg",
+      "sha256": "035fe818562288472b02e48f658994a4c16016d1371faab4a66d2ca79e69dc75"
+    },
+    {
+      "path": "initial-content/Board Games/Demon Daybreak/brief.md.php",
+      "sha256": "5a1c38b2e5625839599d916c29af6cebeb984707f0b326d8bd838eeedb7044d5"
+    },
+    {
+      "path": "initial-content/Board Games/Demon Daybreak/content.md.php",
+      "sha256": "f820aa4fa96dded8e48f43af67347cf7864df2154165fb833a2f1b393a69a3ed"
+    },
+    {
+      "path": "initial-content/Board Games/Dracing/Assets/board.svg",
+      "sha256": "1f1dc3f402442e883efa64ee2ad7f9f8119f0c5916db3696e8890b604acdeadb"
+    },
+    {
+      "path": "initial-content/Board Games/Dracing/brief.md.php",
+      "sha256": "31d9aeb46d8f32ea7620107e30b77fd3439db81cdae1acaa8acfb87eb57f0051"
+    },
+    {
+      "path": "initial-content/Board Games/Dracing/content.md.php",
+      "sha256": "c83b7f26f184833c7e1ca139f5dd36b940858514cc2c65b2518b441bb425b502"
+    },
+    {
+      "path": "initial-content/Board Games/Helios/Assets/board.svg",
+      "sha256": "6b1e200c8c62952f0a51722817e5b14e6d48aad2a2ed9c52992fcfefbce6751f"
+    },
+    {
+      "path": "initial-content/Board Games/Helios/brief.md.php",
+      "sha256": "b2dc7e9ce502877984adcd36f719246f23aef2bd5de98b7831e6a123c8d0c2c3"
+    },
+    {
+      "path": "initial-content/Board Games/Helios/content.md.php",
+      "sha256": "1613ebfc05c106376d80db45f9c3c1f29d1793a95a756ffe231534a8dc263e6b"
+    },
+    {
+      "path": "initial-content/Board Games/Ondoka/Assets/board.svg",
+      "sha256": "145d5b5d2d9c309096b449f990f814bd90dc6678875d16e907d9df47e0a2d787"
+    },
+    {
+      "path": "initial-content/Board Games/Ondoka/brief.md.php",
+      "sha256": "e02fc03b27c639dd7c1b3faa2b5d9e16acd3973e7fab76ab1d58d137201fcb75"
+    },
+    {
+      "path": "initial-content/Board Games/Ondoka/content.md.php",
+      "sha256": "66aca7ccfe8242270e9fccab5a43472dc70f4ee32bd20bb04275802b97ac8dcf"
+    },
+    {
+      "path": "initial-content/Board Games/brief.md.php",
+      "sha256": "80892bc7fe2b46d4f3c331c0686ffd99f948f05eba194122ff85efa7a7584c38"
+    },
+    {
+      "path": "initial-content/Board Games/content.md.php",
+      "sha256": "f7ec9b262edb1cb32f5e46f861a15f5678f6db4deedbb70674c0047775f0b775"
+    },
+    {
+      "path": "initial-content/Contact Me/brief.md.php",
+      "sha256": "ce49b6b516f6b74e468148f7e013ae1d95d7212875ea0cdf9532769b1a553602"
+    },
+    {
+      "path": "initial-content/Contact Me/content.md.php",
+      "sha256": "12bc443a1c2e8c1c722ba13c8f4397817ea77f5f48f508767444079765e9b400"
+    },
+    {
+      "path": "initial-content/Other Projects/OKAY-i/Assets/cover.svg",
+      "sha256": "b2b08458f5b9b29a5a8f67ca244b4d16cafdb2b496a99634b0d43bc37c0ee799"
+    },
+    {
+      "path": "initial-content/Other Projects/OKAY-i/brief.md.php",
+      "sha256": "aa3a2ace1807f8ec3c18ad03f96bd72fae0c6857da46a290f028778d58bd8c3c"
+    },
+    {
+      "path": "initial-content/Other Projects/OKAY-i/content.md.php",
+      "sha256": "0a527e6521632235645bf0f185969b1dfc17fb27aa3857e2ef459148ba91ca5d"
+    },
+    {
+      "path": "initial-content/Other Projects/Skill Exchange/Assets/cover.svg",
+      "sha256": "b2b08458f5b9b29a5a8f67ca244b4d16cafdb2b496a99634b0d43bc37c0ee799"
+    },
+    {
+      "path": "initial-content/Other Projects/Skill Exchange/brief.md.php",
+      "sha256": "ad7adfe3b657b2929e2dab34be75ab4c7cd5d9140e2476f40a70f39fb8bc0845"
+    },
+    {
+      "path": "initial-content/Other Projects/Skill Exchange/content.md.php",
+      "sha256": "6a7f41782066c32bfbdaaa9b0b9ef0a9cced15b2ff41100eec9126ef297f687b"
+    },
+    {
+      "path": "initial-content/Other Projects/Wednesday Games/Assets/cover.svg",
+      "sha256": "b2b08458f5b9b29a5a8f67ca244b4d16cafdb2b496a99634b0d43bc37c0ee799"
+    },
+    {
+      "path": "initial-content/Other Projects/Wednesday Games/brief.md.php",
+      "sha256": "840f929ec76061efbbe082b71501f4d83c2d522741d5f0c3ad366511501c3981"
+    },
+    {
+      "path": "initial-content/Other Projects/Wednesday Games/content.md.php",
+      "sha256": "a1736c115be8a281555820c6414ae2b2855da84e9a7ec85afa8286bc2e855168"
+    },
+    {
+      "path": "initial-content/Other Projects/brief.md.php",
+      "sha256": "26587eb3b409b5bd5444b8cbcc989cfdb2d9570299a57a426cec6fef40667f0b"
+    },
+    {
+      "path": "initial-content/Other Projects/content.md.php",
+      "sha256": "8ef4d409e5b7784c1fde5929340fce14e898334b70f9bd81f7018b5d17cc26b6"
+    },
+    {
+      "path": "initial-content/Video Games/PCGDungeon/Assets/cover.svg",
+      "sha256": "b2b08458f5b9b29a5a8f67ca244b4d16cafdb2b496a99634b0d43bc37c0ee799"
+    },
+    {
+      "path": "initial-content/Video Games/PCGDungeon/brief.md.php",
+      "sha256": "858646632ee8fd4a30ad3210b55e7389e7a02f5ab567cc19df70a7cd61c70703"
+    },
+    {
+      "path": "initial-content/Video Games/PCGDungeon/content.md.php",
+      "sha256": "9a4ecdd4947f356f4a4d45be78197799a620b7079746b43385385df06991afff"
+    },
+    {
+      "path": "initial-content/Video Games/Shellturr/Assets/cover.svg",
+      "sha256": "9ff920f814a40727ee3b5b2a289621685f9787413cb28e7998e10b963836f316"
+    },
+    {
+      "path": "initial-content/Video Games/Shellturr/brief.md.php",
+      "sha256": "4049cf1f694de46ab55cf24316cace34ec4986bcb3bef9280552f11950561c2e"
+    },
+    {
+      "path": "initial-content/Video Games/Shellturr/content.md.php",
+      "sha256": "bd1a9fd3033f0752c10eb240080f232177c8d82f2ab3ab345a4fdba1fc808afb"
+    },
+    {
+      "path": "initial-content/Video Games/Strike Arena Wasteland/Assets/cover.svg",
+      "sha256": "c4e3ac730c7ee83cdada4ea39c8386332683914d23b352b52805439d727a183a"
+    },
+    {
+      "path": "initial-content/Video Games/Strike Arena Wasteland/brief.md.php",
+      "sha256": "f2b645f02403c5ff2ba67941c7ab61f464dcd14de788e82938612d68243482cb"
+    },
+    {
+      "path": "initial-content/Video Games/Strike Arena Wasteland/content.md.php",
+      "sha256": "b6355f367c54fcb3e2715f7e32d77b9a2a88b6e79021ed932bccfdf9c9975cff"
+    },
+    {
+      "path": "initial-content/Video Games/The Maddening Mercy/Assets/cover.svg",
+      "sha256": "f3641cdcc4ef68cbcd2e6320d235d4f3ccd641173082c45c7cfc3f4e064ef26f"
+    },
+    {
+      "path": "initial-content/Video Games/The Maddening Mercy/brief.md.php",
+      "sha256": "3bd7b3a1b0ba1a3f8a8b1de5f3a480a34e8055876bea852ef938aa7d6ba89b68"
+    },
+    {
+      "path": "initial-content/Video Games/The Maddening Mercy/content.md.php",
+      "sha256": "6cbeb2200a229b85f95fd53156365d7af01abf4d3b7740b138d9098ed6fc9ff1"
+    },
+    {
+      "path": "initial-content/Video Games/WHITESPACE/Assets/cover.svg",
+      "sha256": "a2955136fa02645ecc41a3ca6ccb61271fb96d14098224735b7bb447bb487d96"
+    },
+    {
+      "path": "initial-content/Video Games/WHITESPACE/brief.md.php",
+      "sha256": "3807877cdda25eefb02174b3d80db8ccb905809e69327aacfcef04796845cdcf"
+    },
+    {
+      "path": "initial-content/Video Games/WHITESPACE/content.md.php",
+      "sha256": "f4113a6636ee525b77e779915e6d52739ad5d99be318bc0ea99b699c174c7def"
+    },
+    {
+      "path": "initial-content/Video Games/brief.md.php",
+      "sha256": "48075908ceeacc8afb28f25f59776a05ecefe667267d5a34c9907af68570631a"
+    },
+    {
+      "path": "initial-content/Video Games/content.md.php",
+      "sha256": "28f1a7cd028232bf9ffb0217ce298cba7ddc2f0ea971ebf17b830e80de211f76"
+    },
+    {
+      "path": "initial-content/brief.md.php",
+      "sha256": "ed909204396c61dac8b0c99c195ecbe251e52b075a9d0672706ffc383729f216"
+    },
+    {
+      "path": "initial-content/content.md.php",
+      "sha256": "d23b5000b3b1d2be9ab866dceda2f8b57b2a5ff383ddcedeadd065be12a58610"
+    },
+    {
+      "path": "initial-content/site.md.php",
+      "sha256": "8dfeb3de31fd11d3538955f87a0d731cdbff21fdf455d4dfef79afa880e3c429"
+    },
+    {
+      "path": "portfolio.php",
+      "sha256": "bfa34aac4ef48754fb817ebc9533a55b04ff0d20589b646fbb6236a5d9813d29"
+    },
+    {
+      "path": "readme.txt",
+      "sha256": "14682943bc590fe7b00d7b6047c6fb15059471beb1497b867adb56d54393512c"
+    },
+    {
+      "path": "winding-atlas-content.php",
+      "sha256": "17c7ff052dd18276bf953163d9f6eddbfebc4f0581781cd303e291e9b6f75ea8"
+    }
+  ]
+}

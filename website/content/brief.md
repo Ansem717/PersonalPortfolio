@@ -1,1 +1,1 @@
-Template summary for **Home**. Replace this with one or two sentences describing what a reader will find on this page.
+Meet Andy Malik, read the guide, and explore his games and other projects.

@@ -1,0 +1,9 @@
+{
+  "version": "3.1.3",
+  "archiveBytes": 894638,
+  "archiveSha256": "a58662f5dc76328b54c96bb80017c047903289097ca1a1b37fc79336114b6b9a",
+  "allManifestHashesMatch": true,
+  "guardedBundledMarkdown": true,
+  "testToolingExcluded": true,
+  "publicGeneratedOutputExcludesDraftAndOldPunctuation": true
+}

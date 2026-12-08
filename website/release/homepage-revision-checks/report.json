@@ -1,0 +1,35 @@
+{
+  "harness": "Local real PHP with WordPress API stand-ins, not hosted WordPress",
+  "checks": [
+    "Normal content upload preserves existing settings; public draft filtering and source protection",
+    "Desktop/mobile guides, orientation/breakpoint changes, image loading/alternation/stability, compiler parity",
+    "Settings outside click, fresh two-second departure timer, re-entry cancellation, keyboard/Escape/inert",
+    "Real page/section/external link clicks with motion on/off; no departure or external panel snap; opener isolation",
+    "Portfolio and external hyperlinks have symbols; sections stay in the current view; attachment and mail links request isolated new tabs",
+    "Adjacent trajectory unchanged; bounded multi-edge camera velocity transitions; real distant travel, redirect, speed, Skip, final framing, history, reduced motion",
+    "Mobile Menu/branch controls and touch Settings remain usable"
+  ],
+  "motionCheck": {
+    "adjacentEdges": 1,
+    "distantEdges": 4,
+    "bounded": 20.227523744749117,
+    "jumps": [
+      {
+        "raw": 0.8085060019008287,
+        "smooth": 0.0018504135449613048
+      },
+      {
+        "raw": 1.3341216921921437,
+        "smooth": 0.0020991641087689966
+      },
+      {
+        "raw": 1.8230938647031396,
+        "smooth": 0.002848582475869011
+      }
+    ],
+    "adjacentExact": true,
+    "endExact": true
+  },
+  "errors": [],
+  "hostedValidation": "Not performed by Andy; pending"
+}

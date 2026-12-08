@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 export function atlasHref(id, anchor='') {
  return '#/'+(id==='home'?'':id.split('/').map(encodeURIComponent).join('/'))+(anchor?'?section='+encodeURIComponent(anchor):'');
 }
-export async function loadAtlasContent(source){
+export async function loadAtlasContent(source, options={}){
  source=path.resolve(source);
  const {Marked}=await import(pathToFileURL(process.env.MARKED_MODULE||'C:/Users/me/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/marked/lib/marked.esm.js'));
  const pages=[],assets={},warnings=[];
@@ -20,7 +20,7 @@ export async function loadAtlasContent(source){
    const raw=fs.readFileSync(path.join(dir,'content.md'),'utf8'),tokens=new Marked({gfm:true}, {extensions:[wiki]}).lexer(raw);
    const title=tokens.find(t=>t.type==='heading'&&t.depth===1)?.text||path.basename(dir);
    const id=idFor(dir);if(pages.some(p=>p.id===id))throw new Error('Reserved or duplicate page identity: '+id);
-   pages.push({id,folder:path.basename(dir),parent,title,dir,raw,tokens,children:[],sections:[],anchors:{},brief:'',attachments:[]});parent=id;
+   pages.push({id,folder:path.basename(dir),parent,title,dir,raw,tokens,headingAnchors:fs.headingAnchors?.(path.join(dir,'content.md')),children:[],sections:[],anchors:{},brief:'',attachments:[]});parent=id;
   }
   for(const entry of fs.readdirSync(dir,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name)))if(entry.isDirectory()&&entry.name!=='Assets')collect(path.join(dir,entry.name),parent);
  }
@@ -29,21 +29,35 @@ export async function loadAtlasContent(source){
  for(const p of pages)if(p.parent)byId[p.parent].children.push(p.id);
  // Discover all section and heading addresses before resolving any links.
  for(const p of pages){
-  let section={title:p.title,tokens:[],refs:[],anchor:''},removedTitle=false,offset=0;
+  let section={title:p.title,tokens:[],refs:[],anchor:''},removedTitle=false,offset=0,headingIndex=0,viewport=null;
   const used=new Set();
   for(const token of p.tokens){
    token.sourceLine=p.raw.slice(0,offset).split('\n').length;offset+=token.raw.length;
+   const condition=token.type==='html'&&/^<!--\s*atlas:(desktop|mobile|end)\s*-->$/.exec(token.text.trim());
+   if(condition){
+    if(condition[1]==='end'){if(!viewport)throw new Error('Responsive block end without a start in '+p.id);viewport=null;}
+    else{if(viewport)throw new Error('Nested responsive block in '+p.id);viewport=condition[1];p.responsive=true;}
+    continue;
+   }
+   if(viewport){if(token.type==='heading'&&token.depth<=2)throw new Error('Keep page/section headings outside responsive blocks in '+p.id);token.viewport=viewport;}
    if(token.type==='heading'&&token.depth===1&&!removedTitle){removedTitle=true;continue;}
    if(token.type==='heading'){
+    const status=token.depth===2&&/\s+\{(draft|published)\}\s*$/i.exec(token.text);
+    if(status)token.text=token.text.slice(0,status.index).trim();
     const base=token.text.toLowerCase().replace(/<[^>]*>/g,'').replace(/[^\p{L}\p{N}\s-]/gu,'').trim().replace(/\s+/g,'-')||'section';
-    let anchor=base,n=2;while(used.has(anchor))anchor=base+'-'+n++;used.add(anchor);token.atlasAnchor=anchor;
-    if(token.depth===2){p.sections.push(section);section={title:token.text,tokens:[],refs:[],anchor};}
+    let anchor=base,n=2;while(used.has(anchor))anchor=base+'-'+n++;used.add(anchor);anchor=p.headingAnchors?.[headingIndex++]||anchor;token.atlasAnchor=anchor;
+    if(token.depth===2){p.sections.push(section);section={title:token.text,tokens:[],refs:[],anchor,draft:status?.[1].toLowerCase()==='draft'};}
     p.anchors[anchor]=p.sections.length;
     if(token.depth===2)continue;
    }
    section.tokens.push(token);
   }
+  if(viewport)throw new Error('Unclosed responsive block in '+p.id);
   p.sections.push(section);
+  if(!options.includeDrafts){
+   p.sections=p.sections.filter(s=>!s.draft);
+   p.anchors={};p.sections.forEach((s,index)=>{if(s.anchor)p.anchors[s.anchor]=index;for(const t of s.tokens)if(t.atlasAnchor)p.anchors[t.atlasAnchor]=index;});
+  }
  }
  function localAsset(p,ref){
   let decoded;try{decoded=decodeURIComponent(ref);}catch{return null;}
@@ -53,25 +67,25 @@ export async function loadAtlasContent(source){
   if(!assets[key])assets[key]={mime,gzip:gzipSync(bytes).toString('base64'),name:path.basename(found)};
   return {key,mime,name:path.basename(found)};
  }
- function parserFor(p,refs,file,raw,lineOffset=0){
+ function parserFor(p,refs,file,raw,lineOffset=0,images={index:0,document:p.id}){
   const warn=(type,target,token)=>warnings.push({page:p.id,file:path.relative(source,file).replaceAll('\\','/'),line:lineOffset+raw.slice(0,Math.max(0,raw.indexOf(token.raw))).split('\n').length,type,target});
   const md=new Marked({gfm:true,breaks:false});
   md.use({renderer:{
    html(token){return escape(token.text);},
    heading(token){if(!token.atlasAnchor)return `<h${token.depth}>${this.parser.parseInline(token.tokens)}</h${token.depth}>`;return `<h${token.depth} id="${escape(p.id+':'+(token.atlasAnchor||''))}" data-heading="${escape(token.atlasAnchor||'')}" tabindex="-1">${this.parser.parseInline(token.tokens)}</h${token.depth}>`;},
-   image(token){const asset=localAsset(p,token.href);if(!asset||!asset.mime.startsWith('image/')){warn('missing-image',token.href,token);return `<span class="broken-link">${escape(token.text)} (image unavailable)</span>`;}return `<img data-asset="${asset.key}" alt="${escape(token.text)}">`;},
+   image(token){const asset=localAsset(p,token.href);if(!asset||!asset.mime.startsWith('image/')){warn('missing-image',token.href,token);return `<span class="broken-link">${escape(token.text)} (image unavailable)</span>`;}const alignment=token.title==='atlas:center'?'data-image-align="center"':`data-image-document="${escape(images.document)}" data-image-index="${images.index++}"`;return `<img data-asset="${asset.key}" alt="${escape(token.text)}" ${alignment}>`;},
    link(token){
     const href=token.href,label=this.parser.parseInline(token.tokens);
-    if(/^(https?:|mailto:|tel:)/i.test(href))return `<a href="${escape(href)}"${/^https?:/i.test(href)?' target="_blank" rel="noopener noreferrer"':''}>${label}</a>`;
+    if(/^(https?:|mailto:|tel:)/i.test(href))return `<a href="${escape(href)}" target="_blank" rel="noopener noreferrer" data-new-tab>${label}</a>`;
     if(/^[a-z][a-z\d+.-]*:/i.test(href)||href.startsWith('//')){warn('unsupported-link',href,token);return label;}
-    const asset=localAsset(p,href);if(asset)return `<a data-download="${asset.key}" download="${escape(asset.name)}">${label}</a>`;
+    const asset=localAsset(p,href);if(asset)return `<a data-download="${asset.key}" target="_blank" rel="noopener noreferrer" data-new-tab>${label}</a>`;
     let ref,anchor;try{const hash=href.indexOf('#');ref=decodeURIComponent(hash<0?href:href.slice(0,hash));anchor=hash<0?'':decodeURIComponent(href.slice(hash+1));}catch{warn('invalid-link',href,token);return label;}
     let dest=ref?(ref.startsWith('/')?path.resolve(source,'.'+ref):path.resolve(p.dir,ref)):p.dir;
     if(path.basename(dest)==='content.md')dest=path.dirname(dest);
     const target=inside(dest)&&byId[idFor(dest)];
     if(!target){warn('missing-page-or-asset',href,token);return `<span class="broken-link">${label}</span>`;}
     if(anchor&&!Object.hasOwn(target.anchors,anchor)){warn('missing-heading',href,token);return `<span class="broken-link">${label}</span>`;}
-    return `<a href="${escape(atlasHref(target.id,anchor))}" data-atlas-link>${label}</a>`;
+    return `<a href="${escape(atlasHref(target.id,anchor))}" data-atlas-link ${target.id===p.id?'data-section-link':'data-page-travel'}>${label}</a>`;
    }
   },extensions:[{name:'wikilink',level:'inline',start(src){return src.indexOf('[[');},tokenizer(src){const match=/^\[\[([^\]\n]+)\]\]/.exec(src);if(match)return {type:'wikilink',raw:match[0],target:match[1]};},renderer(token){
    const child=pages.find(c=>path.dirname(c.dir)===p.dir&&c.folder===token.target);
@@ -82,14 +96,14 @@ export async function loadAtlasContent(source){
  for(const p of pages){
   const briefPath=path.join(p.dir,'brief.md');
   const briefRaw=fs.existsSync(briefPath)?fs.readFileSync(briefPath,'utf8'):p.tokens.find(t=>t.type==='paragraph'&&!t.raw.includes('[['))?.raw||'';
-  p.brief=parserFor(p,[],briefPath,briefRaw).parse(briefRaw);
+  p.brief=parserFor(p,[],briefPath,briefRaw,0,{index:0,document:p.id+':brief'}).parse(briefRaw);
+  const images={index:0,document:p.id},variantImages=Object.fromEntries(['desktop','mobile'].map(v=>[v,{index:0,document:p.id+':'+v}]));
   p.sections=p.sections.map((s,index)=>{
-   const raw=s.tokens.map(t=>t.raw).join(''),md=parserFor(p,s.refs,path.join(p.dir,'content.md'),raw,(s.tokens[0]?.sourceLine||1)-1);
-   // Keep heading metadata and reference definitions from the page-wide lexer.
-   s.tokens.links=p.tokens.links;
-   const html=md.parser(s.tokens);
-   return {title:s.title,anchor:s.anchor,html,refs:[...new Set(s.refs)],index};
+   const compile=(tokens,counter)=>{const raw=tokens.map(t=>t.raw).join(''),md=parserFor(p,s.refs,path.join(p.dir,'content.md'),raw,(tokens[0]?.sourceLine||1)-1,counter);tokens.links=p.tokens.links;return md.parser(tokens);};
+   const variants=p.responsive?Object.fromEntries(['desktop','mobile'].map(v=>[v,compile(s.tokens.filter(t=>!t.viewport||t.viewport===v),variantImages[v])])):null;
+   const html=variants?variants.desktop:compile(s.tokens,images);
+   return {title:s.title,anchor:s.anchor,draft:!!s.draft,html,...(variants?{variants}:{}),refs:[...new Set(s.refs)],index};
   });
  }
- return {data:{pages:pages.map(({dir,raw,tokens,...p})=>p),assets},warnings};
+ return {data:{pages:pages.map(({dir,raw,tokens,headingAnchors,...p})=>p),assets},warnings};
 }

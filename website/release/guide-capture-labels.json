@@ -1,0 +1,86 @@
+[
+  {
+    "variant": "desktop",
+    "filename": "website/content/Assets/map-guide-desktop.png",
+    "labels": [
+      {
+        "number": 1,
+        "selector": "header .breadcrumbs"
+      },
+      {
+        "number": 2,
+        "selector": "#back"
+      },
+      {
+        "number": 3,
+        "selector": "#about"
+      },
+      {
+        "number": 4,
+        "selector": "#contact"
+      },
+      {
+        "number": 5,
+        "selector": "#overview"
+      },
+      {
+        "number": 6,
+        "selector": "#jump-toggle"
+      },
+      {
+        "number": 7,
+        "selector": "#settings-toggle"
+      },
+      {
+        "number": 8,
+        "selector": ".marker[data-stop=\"Video Games#0\"]"
+      }
+    ]
+  },
+  {
+    "variant": "mobile",
+    "filename": "website/content/Assets/map-guide-mobile.png",
+    "labels": [
+      {
+        "number": 1,
+        "selector": "header .breadcrumbs"
+      },
+      {
+        "number": 2,
+        "selector": "#mobile-menu"
+      },
+      {
+        "number": 3,
+        "selector": "#back"
+      },
+      {
+        "number": 4,
+        "selector": "#about"
+      },
+      {
+        "number": 5,
+        "selector": "#contact"
+      },
+      {
+        "number": 6,
+        "selector": "#overview"
+      },
+      {
+        "number": 7,
+        "selector": "#jump-toggle"
+      },
+      {
+        "number": 8,
+        "selector": "#settings-toggle"
+      },
+      {
+        "number": 9,
+        "selector": ".marker[data-stop=\"Video Games#0\"]"
+      },
+      {
+        "number": 10,
+        "selector": "#read-more"
+      }
+    ]
+  }
+]

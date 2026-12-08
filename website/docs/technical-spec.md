@@ -1,44 +1,43 @@
-# Recursive Markdown Pages
+# Current architecture contract
 
-Status: approved high-level direction; implementation details remain open.
+Reconciled with source on October 10, 2026; source inspection does not establish fresh behavioral or hosted validation. [manual review and pending checks](homepage-manual-validation.md) records the limits.
 
-## Purpose
+## Source map
 
-Build a personal portfolio whose pages can be added and nested through Markdown and folders. Everything is a **page**: categories, individual works, biographies, and deeper supporting material all use the same model. Do not introduce a special project type or a fixed nesting depth.
+| Canonical source | Responsibility |
+| --- | --- |
+| [content](../content/) | Recursive Markdown pages, briefs, local assets and metadata |
+| [atlas-content-loader.mjs](../prototypes/atlas-content-loader.mjs) | Standalone discovery, Markdown compilation, diagnostics and referenced-asset packing |
+| [atlas-procedural.template.html](../prototypes/atlas-procedural.template.html) | Shared shell and controls |
+| [atlas-procedural.css](../prototypes/atlas-procedural.css) | Reading/map layout, responsive behavior and visual states |
+| [atlas-procedural.js](../prototypes/atlas-procedural.js) | Canvas geography, travel, reading, history, links and controls |
+| [atlas-procedural-layout.mjs](../prototypes/atlas-procedural-layout.mjs) | Generic seeded page/stop layout and connected routes |
+| [build-atlas-procedural.mjs](../prototypes/build-atlas-procedural.mjs) | Derived standalone HTML and build report |
+| [build-plugin.mjs](../publishing/build-plugin.mjs) | Derives plugin frontend assets, guarded initial content, ZIP and manifest |
+| [plugin source](../wordpress-plugin/winding-atlas-content/) | PHP endpoints, imports, Markdown editor, source guarding, visibility and contact backend |
 
-## Content model
+The plugin builder extracts/transforms frontend sources; editing generated plugin frontend files alone will be lost on rebuild. PHP/editor backend files are maintained in the plugin directory. Static/theme release alternatives are derived historical outputs, not the current content-update workflow.
 
-- `website/content/` is the root page and homepage.
-- Each page folder contains `content.md` for its full Markdown content and `brief.md` for its preview.
-- An optional `Assets/` folder contains local images, videos, PDFs, and other attachments.
-- Child page folders repeat the same structure recursively. Asset and other non-page folders must not become pages.
-- The folder name identifies a page within its parent. An explicit title in Markdown supplies its display title, allowing names such as **Strike Arena: Wasteland**. The exact title syntax is deferred.
+## Generic content and addresses
 
-Existing Markdown and asset examples are placeholders. Folder names and hierarchy inform the system; old copy, links, style guidance, and navigation instructions do not define requirements.
+Every folder with content.md is an ordinary page, with arbitrary nesting and no project/digest subtype or page-name layout exceptions. Asset folders are excluded; other containers are traversed and descendants attach to the nearest page ancestor. Folder paths identify pages; the first H1 supplies a display title, with the folder name as fallback. A missing brief uses the first ordinary non-child-reference paragraph, or an empty brief if none exists; it does not force a title-only fallback or necessarily issue a missing-brief warning.
 
-## References and rendering
+Immediate-child references expand in their authored order and location. Complete atlas/page-chooser discovery remains independent of those body references. H2 sections form stops within a page; lower headings stay in the containing stop. Nested pages retain usable reading space. Detailed syntax, anchors, diagnostics, responsive blocks, image sequencing and Markdown draft status belong in [authoring](markdown-authoring.md).
 
-- Ordinary Markdown supplies headings, prose, lists, images, and conventional links.
-- `[[FOLDER NAME]]` references an immediate child of the current page. Resolve by folder name, not display title.
-- A reference expands into the child's visible brief and a link labeled with its display title. Opening the link accesses the full child page.
-- References appear in their authored order and position. Prefer references on their own lines because they expand into blocks.
-- Code examples containing reference syntax remain literal.
-- Ordinary Markdown links handle external destinations, downloads, and links elsewhere in the site; assets use relative paths.
+Fragment URLs identify pages/headings without server directory rewrites. Preserve deep links, refresh, browser Back/Forward and reading-position restoration. Geography remains fixed during navigation/history within one loaded document and changes on reload; address identity survives geography changes. Section stops expose outgoing page destinations without an intermediate arrival click. Fast Travel, ancestor breadcrumbs, overview, About Me, Contact Me and Skip provide direct access. Parent toolbar controls and the same-page stop dropdown were removed; the current-page breadcrumb returns from a section to arrival.
 
-## Publishing and navigation
+## Runtime and publishing modes
 
-- A build discovers the recursive page tree and produces a static website. Adding a page requires no hand-written route or component.
-- Every page has a direct address derived from its full folder path. The same folder name may occur beneath different parents.
-- Adding a child reference makes that page part of its parent's authored presentation.
-- Provide ancestor navigation, Home, About Me, and easy résumé access through About Me. A compact page index supports direct access without mandatory exploration.
-- Browser history and direct links work normally. Returning restores the visitor's place, including scroll position where applicable.
-- Nested pages retain a comfortable reading area rather than becoming progressively narrower.
-- Flag unresolved references, address conflicts, and missing briefs during authoring/build checks. A missing brief falls back to a title-only link.
+The standalone build compiles Markdown and packs referenced supported assets into the generated HTML. It requires a rebuild for source changes outside the live content watcher. A browser creates its displayed world from a fresh random seed; deterministic build layout is validation/fallback data, not fixed visitor geography.
 
-## Relationship to the experience
+The live-content WordPress plugin obtains a server-filtered saved snapshot through REST and compiles it for the shared frontend. Editor saves and complete folder imports update that snapshot without rebuilding plugin code. The local PHP router additionally offers repository-source preview on refresh; that source mode and administrator/mail simulation routes are development tooling, absent from the shipped plugin. Local saves do not update hosted content. See [preview/build commands](../publishing/README.md) and [installation/recovery](../release/PLUGIN-INSTALL.md).
 
-The content model is shared by all three design candidates. The presentation must support a spatial, gamified experience rather than defaulting to a basic scrolling article. Exact Markdown-to-spatial-layout behavior is deferred until a concept is selected; no custom layout markup is required by this high-level specification.
+## Interaction, visibility and contact requirements
 
-## Deferred decisions
+Desktop reading panels and their feathered backing remain continuous in world space at departure/arrival. Adjacent travel retains its generated path; distant camera tracking is bounded around the same route, with exact arrival framing. Skip, speed changes, redirection, history, keyboard focus and reduced motion remain supported. UI animation clocks are independent of travel. Motion comfort requires user review beyond numerical checks.
 
-Framework, explicit-title syntax, address normalization, deployment, and detailed validation rules will be specified later. Verify recursive nesting, punctuation in titles, local references, missing briefs, direct links, and return navigation during implementation.
+Keep the AI article initially Draft. Markdown H2 status supersedes separate Published/Draft controls; migration must carry prior choices once. Public responses, navigation and generated public output exclude draft prose, while authenticated preview includes it. Hidden-section URLs fall back to the containing page with an unavailable notice. Guard direct source access and prevent public caching of administrator previews. These are continuing requirements with hosted checks pending, even where locally implemented.
+
+Contact remains accessible in the header/mobile navigation. Preserve metadata contact links, optional name/email, email when a reply is requested, required bounded message, spam protection, duplicate-submit prevention, accessible success/errors and retained input on failure. The backend uses wp_mail with a configured recipient. Local mail capture proves a harness response, not actual inbox delivery. Keep development failure controls outside production.
+
+Implementation handoffs must preserve canonical sources, reproducible artifacts, focused checks, a review checklist and precise installation instructions, while reporting unavailable checks honestly. Package identity, local functional results, manual acceptance and hosted compatibility are separate claims.

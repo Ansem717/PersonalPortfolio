@@ -1,0 +1,86 @@
+<div id="portfolio-concepts">
+  <div class="viz-carousel" aria-label="Portfolio layout concepts">
+    <section data-variant="Harbor Gallery" aria-label="Harbor Gallery" class="pc-stage"><div class="pc-app gallery"></div></section>
+    <section data-variant="Captain’s Log" aria-label="Captain's Log" class="pc-stage" hidden><div class="pc-app log"></div></section>
+    <section data-variant="The Horizon" aria-label="The Horizon" class="pc-stage" hidden><div class="pc-app horizon"></div></section>
+  </div>
+</div>
+<style>
+  #portfolio-concepts .pc-stage{min-height:610px}
+  #portfolio-concepts .pc-app{--sea:#142f38;--ivory:#f6e7c8;--gold:#c8a36a;--wood:#35271f;--sand:#d8bc8e;box-sizing:border-box;min-height:590px;background:var(--sea);color:var(--ivory);font-family:Georgia,serif;overflow:hidden;position:relative}
+  #portfolio-concepts .pc-app *{box-sizing:border-box}
+  #portfolio-concepts button{font:inherit;cursor:pointer}
+  #portfolio-concepts .pc-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 20px;background:var(--wood);border-bottom:1px solid var(--gold)}
+  #portfolio-concepts .pc-name{background:none;color:var(--ivory);border:0;padding:0;white-space:nowrap;font-size:23px;font-weight:600}
+  #portfolio-concepts .pc-roles{display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+  #portfolio-concepts .pc-role{color:var(--ivory);background:transparent;border:0;border-bottom:2px solid transparent;padding:9px 8px;font-size:13px}
+  #portfolio-concepts .pc-role[aria-current=true]{border-bottom-color:var(--gold);color:#fff}
+  #portfolio-concepts .pc-content{padding:25px 28px 28px}
+  #portfolio-concepts .pc-kicker{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+  #portfolio-concepts .pc-heading{font-size:30px;margin:8px 0 5px}
+  #portfolio-concepts .pc-sub{font:14px Arial,sans-serif;color:#e3d2b6;margin:0}
+  #portfolio-concepts .pc-route{position:relative;height:53px;margin:8px 5% 0;border-bottom:1px dashed var(--gold)}
+  #portfolio-concepts .pc-route:after{content:'⛵';position:absolute;bottom:-13px;left:var(--boat, 5%);font-size:21px;transition:left 700ms ease}
+  #portfolio-concepts .pc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:20px}
+  #portfolio-concepts .pc-project{display:block;text-align:left;padding:0;color:#2e211b;background:var(--sand);border:1px solid var(--gold);min-width:0;transition:transform .25s ease,opacity .25s ease}
+  #portfolio-concepts .pc-project:hover{transform:translateY(-4px)}
+  #portfolio-concepts .pc-image{height:143px;background:linear-gradient(145deg,#284b51,#53706c);border-bottom:1px solid #9e805c;display:flex;align-items:center;justify-content:center;color:#e8ddc5;font:13px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+  #portfolio-concepts .pc-project:nth-child(2) .pc-image{background:linear-gradient(145deg,#566a67,#294d59)}
+  #portfolio-concepts .pc-project:nth-child(3) .pc-image{background:linear-gradient(145deg,#635348,#3f5b61)}
+  #portfolio-concepts .pc-copy{padding:13px 14px 15px;min-height:103px}
+  #portfolio-concepts .pc-tag{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#664a33}
+  #portfolio-concepts .pc-title{display:block;font-size:19px;font-weight:600;margin:6px 0}
+  #portfolio-concepts .pc-caption{font:13px/1.35 Arial,sans-serif}
+  #portfolio-concepts .pc-action{display:block;margin-top:10px;font:12px Arial,sans-serif;text-decoration:underline}
+  #portfolio-concepts .pc-sailing .pc-project.is-changing{animation:pc-sail .7s ease both}
+  @keyframes pc-sail{0%{opacity:.25;transform:translateX(25px)}100%{opacity:1;transform:translateX(0)}}
+  #portfolio-concepts .log{display:grid;grid-template-columns:210px 1fr}
+  #portfolio-concepts .log .pc-header{align-items:stretch;justify-content:flex-start;flex-direction:column;border-bottom:0;border-right:1px solid var(--gold);padding:25px 17px}
+  #portfolio-concepts .log .pc-name{text-align:left;font-size:28px;white-space:normal}
+  #portfolio-concepts .log .pc-roles{display:flex;flex-direction:column;align-items:stretch;margin-top:22px}
+  #portfolio-concepts .log .pc-role{text-align:left;border-bottom:1px solid #705942;padding:13px 5px}
+  #portfolio-concepts .log .pc-role[aria-current=true]{color:#fff;background:#5a4030}
+  #portfolio-concepts .log .pc-cards{grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr}
+  #portfolio-concepts .log .pc-project:first-child{grid-row:span 2}
+  #portfolio-concepts .log .pc-project:first-child .pc-image{height:210px}
+  #portfolio-concepts .log .pc-project:not(:first-child){display:grid;grid-template-columns:40% 60%}
+  #portfolio-concepts .log .pc-project:not(:first-child) .pc-image{height:100%;min-height:115px}
+  #portfolio-concepts .log .pc-route{height:25px}
+  #portfolio-concepts .horizon{background:linear-gradient(180deg,#243f4d 0%,#386072 43%,#17343e 44%,#102b34 100%)}
+  #portfolio-concepts .horizon .pc-header{background:transparent}
+  #portfolio-concepts .horizon .pc-content{padding-top:40px}
+  #portfolio-concepts .horizon .pc-route{height:100px;margin-top:10px}
+  #portfolio-concepts .horizon .pc-cards{margin-top:28px}
+  #portfolio-concepts .pc-detail{margin-top:30px;display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:center}
+  #portfolio-concepts .pc-detail .pc-image{height:260px;border:1px solid var(--gold)}
+  #portfolio-concepts .pc-back{background:transparent;color:var(--ivory);border:1px solid var(--gold);padding:9px 13px;margin-top:20px}
+  #portfolio-concepts .pc-note{font:13px/1.5 Arial,sans-serif;color:#eadcc5}
+  @media(max-width:700px){#portfolio-concepts .pc-stage{min-height:900px}#portfolio-concepts .pc-header{align-items:flex-start;flex-direction:column}#portfolio-concepts .pc-cards{grid-template-columns:1fr}#portfolio-concepts .pc-image{height:110px}#portfolio-concepts .pc-copy{min-height:0}#portfolio-concepts .log{display:block}#portfolio-concepts .log .pc-header{border-right:0}#portfolio-concepts .log .pc-roles{flex-direction:row;flex-wrap:wrap;margin-top:8px}#portfolio-concepts .log .pc-cards{display:grid;grid-template-columns:1fr}#portfolio-concepts .log .pc-project:first-child{grid-row:auto}#portfolio-concepts .log .pc-project:first-child .pc-image{height:110px}#portfolio-concepts .pc-detail{grid-template-columns:1fr}#portfolio-concepts .pc-detail .pc-image{height:150px}#portfolio-concepts .horizon .pc-route{height:45px}}
+  @media(prefers-reduced-motion:reduce){#portfolio-concepts *{animation:none!important;transition:none!important}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('portfolio-concepts');
+  const roles = ['Producer','Gameplay Programmer','UI/UX Designer','Full Stack Developer','Educator'];
+  const featured = roles.slice(0,3).map((role,i)=>({role,title:`${role} · Featured project`,caption:'Your contribution in one concise caption.',id:`featured-${i}`}));
+  const projectsFor = role => {
+    const index=roles.indexOf(role);
+    const lead=index<3?featured[index]:{role,title:`${role} · Project 1`,caption:'Your contribution in one concise caption.',id:`${index}-1`};
+    return [lead,...[2,3].map(n=>({role,title:`${role} · Project ${n}`,caption:'An image-led glimpse of your work.',id:`${index}-${n}`}))];
+  };
+  root.querySelectorAll('.pc-app').forEach(app=>{
+    let role=null, selected=null, oldIds=[];
+    function render(){
+      const items=role?projectsFor(role):featured;
+      const concept=app.classList.contains('gallery')?'Harbor Gallery':app.classList.contains('log')?'Captain’s Log':'The Horizon';
+      app.innerHTML=`<header class="pc-header"><button class="pc-name" type="button" aria-label="Andy Malik, home">Andy Malik</button><nav class="pc-roles" aria-label="Roles">${roles.map(r=>`<button class="pc-role" type="button" data-role="${r}" aria-current="${r===role}">${r}</button>`).join('')}</nav></header><main class="pc-content" aria-live="polite"><div class="pc-kicker">${role?'Selected role':'Selected work'} · ${concept}</div><h2 class="pc-heading">${selected?selected.title:role||'Andy Malik'}</h2><p class="pc-sub">${selected?'Project overview':role?'Three projects for this role':'Featured work across three roles'}</p>${selected?`<div class="pc-detail"><div class="pc-image">Project image or video</div><div><p class="pc-note">Your role, the challenge, and the outcome, told through concise headings, images, and captions.</p><p class="pc-note">Project content is a placeholder.</p><button class="pc-back" type="button">← Back to ${role||'featured work'}</button></div></div>`:`<div class="pc-route" aria-hidden="true" style="--boat:${role?Math.min(85,15+roles.indexOf(role)*17):5}%"></div><div class="pc-cards">${items.map((p,i)=>`<button type="button" class="pc-project ${oldIds.length&&!oldIds.includes(p.id)?'is-changing':''}" data-project="${i}"><span class="pc-image">Project image</span><span class="pc-copy"><span class="pc-tag">${p.role}</span><span class="pc-title">${p.title}</span><span class="pc-caption">${p.caption}</span><span class="pc-action">Explore project →</span></span></button>`).join('')}</div>`}</main>`;
+      app.classList.add('pc-sailing');
+      app.querySelector('.pc-name').onclick=()=>{oldIds=items.map(p=>p.id);role=null;selected=null;render()};
+      app.querySelectorAll('[data-role]').forEach(b=>b.onclick=()=>{oldIds=items.map(p=>p.id);role=b.dataset.role;selected=null;render()});
+      app.querySelectorAll('[data-project]').forEach(b=>b.onclick=()=>{selected=items[Number(b.dataset.project)];render()});
+      const back=app.querySelector('.pc-back'); if(back)back.onclick=()=>{selected=null;oldIds=[];render()};
+    }
+    render();
+  });
+})();
+</script>

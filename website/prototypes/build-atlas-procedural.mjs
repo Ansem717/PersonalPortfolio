@@ -4,8 +4,8 @@ import {fileURLToPath} from 'node:url';
 import {loadAtlasContent} from './atlas-content-loader.mjs';
 import {layoutAtlas} from './atlas-procedural-layout.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
-export async function buildProcedural({contentRoot=path.resolve(here,'../content'),output=path.join(here,'atlas-procedural.html')}={}){
- const {data,warnings}=await loadAtlasContent(contentRoot);const layout=layoutAtlas(data.pages);
+export async function buildProcedural({contentRoot=path.resolve(here,'../content'),output=path.join(here,'atlas-procedural.html'),includeDrafts=false}={}){
+ const {data,warnings}=await loadAtlasContent(contentRoot,{includeDrafts});const layout=layoutAtlas(data.pages);
  const markup=fs.readFileSync(path.join(here,'atlas-procedural.template.html'),'utf8');
  const js=fs.readFileSync(path.join(here,'atlas-procedural-layout.mjs'),'utf8').replaceAll('export function','function')+'\n'+fs.readFileSync(path.join(here,'atlas-procedural.js'),'utf8');
  const css=fs.readFileSync(path.join(here,'atlas-procedural.css'),'utf8');

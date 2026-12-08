@@ -1,0 +1,8 @@
+{
+  "name": "winding-atlas-release",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build-release.mjs" },
+  "dependencies": { "marked": "17.0.5", "jszip": "3.10.1" },
+  "engines": { "node": ">=20" }
+}

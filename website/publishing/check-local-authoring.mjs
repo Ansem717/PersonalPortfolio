@@ -1,0 +1,41 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {loadAtlasContent} from '../prototypes/atlas-content-loader.mjs';
+const modules=process.env.ATLAS_NODE_MODULES,origin=process.env.ATLAS_TEST_ORIGIN||'http://127.0.0.1:4186';
+const {chromium}=await import(pathToFileURL(path.join(modules,'playwright/index.mjs')));
+const source=path.resolve('website/content/content.md'),original=fs.readFileSync(source,'utf8'),sentinel='LOCAL AUTHORING CHECK: ',edited=original.replace('Labeled islands open pages and sections.',sentinel+'Labeled islands open pages and sections.');
+assert.notEqual(edited,original);
+const fixture=fs.mkdtempSync(path.join(os.tmpdir(),'atlas-responsive-'));
+fs.mkdirSync(path.join(fixture,'Ordinary Page'));
+fs.writeFileSync(path.join(fixture,'content.md'),'# Root\n\n[[Ordinary Page]]');
+fs.writeFileSync(path.join(fixture,'Ordinary Page/content.md'),'# A renamed manual\n\n[Read](#instructions)\n\n## Instructions\n\nCommon introduction.\n\n<!-- atlas:desktop -->\n\n### Wide controls\n\nDesktop fixture content.\n\n<!-- atlas:end -->\n\n<!-- atlas:mobile -->\n\n### Small controls\n\nMobile fixture content.\n\n<!-- atlas:end -->\n\nShared ending.');
+const generic=await loadAtlasContent(fixture),manual=generic.data.pages.find(p=>p.id==='Ordinary Page');
+assert.deepEqual(generic.warnings,[]);assert.match(manual.sections[1].variants.desktop,/Desktop fixture/);assert.doesNotMatch(manual.sections[1].variants.desktop,/Mobile fixture/);assert.match(manual.sections[1].variants.mobile,/Mobile fixture/);assert.doesNotMatch(manual.sections[1].variants.mobile,/Desktop fixture/);assert.match(manual.sections[0].html,/data-section-link/);assert.doesNotMatch(manual.sections[0].html,/target="_blank"/);
+const browser=await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE||'C:/Program Files (x86)/Microsoft/Edge/Application/122.0.2365.80/msedge.exe',headless:true});
+const errors=[];
+try{
+ const context=await browser.newContext({viewport:{width:1440,height:900},reducedMotion:'reduce'}),page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(origin+'/');await page.waitForSelector('article.active');
+ assert.match(await page.locator('#wac-config').textContent(),/source-content/);
+ assert.match(await page.locator('article.active').textContent(),/educator/);
+ const guide=page.locator('article.active a[data-section-link]').first();assert.equal(await guide.getAttribute('target'),null);await guide.click();
+ assert.equal(context.pages().length,1);assert.match(page.url(),/section=explore-the-atlas/);assert.equal(await page.locator('article.active img').count(),6);assert.match(await page.locator('article.active').textContent(),/Reading position/);
+ fs.writeFileSync(source,edited);
+ await page.reload();await page.waitForSelector('article.active');assert.match(await page.locator('article.active').textContent(),/LOCAL AUTHORING CHECK/);
+ const uploaded=await (await fetch(origin+'/wp-json/winding-atlas/v1/content')).json();assert.ok(!uploaded.files.find(f=>f.path==='content.md').text.includes(sentinel));
+ await page.setViewportSize({width:390,height:844});await page.waitForTimeout(100);assert.equal(await page.locator('article.active img').count(),5);assert.match(await page.locator('article.active').textContent(),/Menu opens/);assert.doesNotMatch(await page.locator('article.active').textContent(),/LOCAL AUTHORING CHECK|Reading position/);assert.match(page.url(),/section=explore-the-atlas/);
+ await page.setViewportSize({width:1440,height:900});await page.waitForTimeout(100);assert.match(await page.locator('article.active').textContent(),/LOCAL AUTHORING CHECK/);
+ const publicModel=await page.evaluate(()=>JSON.parse(document.querySelector('#atlas-data').textContent));assert.ok(!publicModel.pages.find(p=>p.id==='home').sections.some(s=>s.anchor==='how-i-built-this-website'));
+ const admin=await browser.newContext({reducedMotion:'reduce'});await admin.addCookies([{name:'test-admin',value:'yes',url:origin}]);const preview=await admin.newPage();preview.on('pageerror',e=>errors.push(e.message));await preview.goto(origin+'/?atlas_preview=1#/?section=how-i-built-this-website');await preview.waitForSelector('article.active');assert.match(await preview.locator('article.active').textContent(),/I built this website by directing AI coding agents/);assert.ok(await preview.locator('.author-preview').isVisible());
+ assert.equal((await fetch(origin+'/content/content.md')).status,403);assert.equal((await fetch(origin+'/source-assets/content.md')).status,403);
+ await page.waitForFunction(()=>[...document.querySelectorAll('article.active img')].every(i=>i.complete&&i.naturalWidth));
+ assert.deepEqual(errors,[]);
+ console.log('PASS: generic responsive Markdown on a renamed non-Home page; same-view guide link; real content.md edits visible on localhost refresh; matching responsive content; uploads kept separate; public Draft filtering and authenticated article preview; source protection.');
+}finally{
+ if(fs.readFileSync(source,'utf8')===edited)fs.writeFileSync(source,original);
+ else if(fs.readFileSync(source,'utf8')!==original)console.warn('Source changed during verification; left the newer edits untouched.');
+ await browser.close();fs.rmSync(fixture,{recursive:true,force:true});
+}

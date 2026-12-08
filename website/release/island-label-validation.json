@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Persistent existing boat after page names",
+    "No arrow prefixes",
+    "Parent-page travel and overview symbols",
+    "Same-page section labels unchanged",
+    "Desktop and mobile fit",
+    "Click navigation",
+    "Reduced motion"
+  ],
+  "errors": []
+}

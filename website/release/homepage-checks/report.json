@@ -1,0 +1,3630 @@
+{
+  "harness": "Real PHP with WordPress API stand-ins; no real inbox delivery",
+  "sectionViews": 402,
+  "publicDraftFiltering": true,
+  "authenticatedDraftPreview": true,
+  "sourceProtection": true,
+  "contactValidationCaptureDuplicateAndFailureRecovery": true,
+  "keyboardHistoryReducedMotion": true,
+  "errors": [],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 901,
+        "height": 700
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "home",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "home",
+      "section": "explore-the-atlas",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Educator Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Educator Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Educator Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Full Stack Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Designer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Game Developer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Producer Digest",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Producer Digest",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "About Me/Producer Digest",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games",
+      "section": "",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games",
+      "section": "example",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games",
+      "section": "next-steps",
+      "outgoing": 5
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Demon Daybreak",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Dracing",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Dracing",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Dracing",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Helios",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Helios",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Helios",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Ondoka",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Ondoka",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Board Games/Ondoka",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Contact Me",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects",
+      "section": "",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects",
+      "section": "example",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects",
+      "section": "next-steps",
+      "outgoing": 4
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/OKAY-i",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Skill Exchange",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Other Projects/Wednesday Games",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games",
+      "section": "",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games",
+      "section": "example",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games",
+      "section": "next-steps",
+      "outgoing": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/PCGDungeon",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Shellturr",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Shellturr",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Shellturr",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/Strike Arena Wasteland",
+      "section": "next-steps",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "building-a-shared-plan",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "making-work-visible",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/The Maddening Mercy",
+      "section": "delivering-chapter-two",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "example",
+      "outgoing": 1
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "page": "Video Games/WHITESPACE",
+      "section": "next-steps",
+      "outgoing": 1
+    }
+  ]
+}

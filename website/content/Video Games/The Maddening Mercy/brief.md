@@ -1,1 +1,1 @@
-Template summary for **The Maddening Mercy**. Replace this with one or two sentences describing what a reader will find on this page.
+Producer on a Wild West visual novel and bullet hell murder mystery. I introduced sprint planning and Excel task tracking to help the team complete chapter two in seven weeks, protect time for polish and narrative revision, and release on Steam during the school year.

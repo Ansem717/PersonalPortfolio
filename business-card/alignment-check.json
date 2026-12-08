@@ -1,0 +1,14 @@
+{
+  "render_pixels_per_point": 4,
+  "left_margins_pixels": {
+    "name": 76,
+    "Producer": 76,
+    "email": 76
+  },
+  "right_margins_pixels": {
+    "Educator": 77,
+    "phone": 77
+  },
+  "design_margin_points": 19,
+  "name_lowered_points": 7
+}

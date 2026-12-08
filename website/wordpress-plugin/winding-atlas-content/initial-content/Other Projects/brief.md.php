@@ -1,0 +1,2 @@
+<?php exit; ?>
+VGVtcGxhdGUgc3VtbWFyeSBmb3IgKipPdGhlciBQcm9qZWN0cyoqLiBSZXBsYWNlIHRoaXMgd2l0aCBvbmUgb3IgdHdvIHNlbnRlbmNlcyBkZXNjcmliaW5nIHdoYXQgYSByZWFkZXIgd2lsbCBmaW5kIG9uIHRoaXMgcGFnZS4NCg==

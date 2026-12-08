@@ -1,16 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Winding Atlas — procedural prototype</title><style>@@CSS@@</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Winding Atlas | procedural prototype</title><style>@@CSS@@</style></head><body>
 <main id="atlas">
  <header>
-  <div class="identity"><strong>Andy Malik</strong><h1>Home</h1></div>
-  <button id="mobile-parent" class="mobile-only" aria-label="Parent page">↑</button><button id="mobile-menu" class="mobile-only" aria-expanded="false" aria-controls="mobile-navigation-shell">Menu</button>
-  <div id="mobile-navigation-shell"><nav class="breadcrumbs" aria-label="Breadcrumbs"></nav>
-  <div class="actions" id="mobile-navigation"><button id="back" disabled>&lt; Back</button><button id="parent" disabled>↑ Home</button><button data-page="About Me" id="about">Resumes</button><button id="overview">View Whole Atlas</button><div class="jump"><span>Go to</span><button id="jump-toggle" aria-expanded="false" aria-controls="jump-panel" aria-label="Go to page"></button><nav id="jump-panel" aria-label="Go to page" inert aria-hidden="true"></nav></div>
+  <div class="identity"><strong>Andy Malik</strong><h1 class="breadcrumbs" aria-label="Page path"></h1></div>
+  <button id="mobile-menu" class="mobile-only" aria-expanded="false" aria-controls="mobile-navigation-shell">Menu</button>
+  <div id="mobile-navigation-shell">
+  <div class="actions" id="mobile-navigation"><button id="back" disabled>◀ Back</button><button data-page="About Me" id="about">About Me</button><button data-page="Contact Me" id="contact">Contact Me</button><button id="overview">View Whole Atlas</button><div class="jump"><button id="jump-toggle" aria-expanded="false" aria-controls="jump-panel" aria-label="Fast Travel"></button><nav id="jump-panel" aria-label="Fast Travel" inert aria-hidden="true"></nav></div>
    <div class="settings"><button id="settings-toggle" aria-expanded="false" aria-controls="settings-panel">Settings</button><div id="settings-panel" inert aria-hidden="true"><label><input type="checkbox" id="motion" checked> Camera Motion</label><label for="speed">Travel speed <output>1×</output></label><input id="speed" type="range" min="0.5" max="2" step="0.1" value="1"><small>Slower ← → Faster</small></div></div>
   </div>
   </div>
  </header>
- <p id="route-error" role="alert" hidden>This destination is unavailable. Showing Home; choose a page using navigation.</p>
- <section class="world" aria-label="Interactive atlas"><canvas aria-label="Geographic page islands and labeled routes"></canvas><div class="markers"></div><div class="readings"></div><aside id="travel-help" hidden aria-label="Camera controls"><div id="travel-tip" hidden role="status"><strong>Camera controls</strong><p>Use Settings to change travel speed or turn Camera Motion off. Skip arrives immediately. Header navigation can redirect your journey.</p><button id="dismiss-travel-tip" type="button">Got it</button></div><button id="skip" hidden title="Skip travel — arrive now" aria-label="Skip travel — arrive now"><span aria-hidden="true">&gt;&gt;|</span> Skip</button></aside></section>
+ <p id="route-error" role="alert" hidden>This destination is unavailable. Showing the containing page; choose another destination.</p>
+ <section class="world" aria-label="Interactive atlas"><canvas aria-label="Geographic page islands and labeled routes"></canvas><div class="markers"></div><div class="readings"></div><button id="skip" hidden title="Skip travel: arrive now" aria-label="Skip travel: arrive now"><span aria-hidden="true">&gt;&gt;|</span> Skip</button></section>
  <div id="mobile-reading" class="mobile-only"><button id="read-more">Scroll to read ↓</button></div>
  <button id="back-to-map" class="mobile-only" hidden>↑ Back to map</button>
  <p class="status" aria-live="polite"></p>

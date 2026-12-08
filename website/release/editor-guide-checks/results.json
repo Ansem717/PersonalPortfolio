@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Administrator/nonce checks, page selection, child creation, Markdown save/reload, inline draft visibility, stale revision protection, invalid and duplicate child rejection, editor responsive fit",
+    "Inline bold Map Guide link, numbered desktop/mobile screenshots, static Skip and symbol images, centered no-wrap flag, unchanged alternating side images, 320/390/901/1440 fit, current-page breadcrumb and uploaded-plugin rendering"
+  ],
+  "errors": [],
+  "physicalPhoneReview": "pending",
+  "hostedWordPress": "not installed"
+}

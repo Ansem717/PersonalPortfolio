@@ -1,0 +1,10 @@
+{
+  "migrationOfExistingAndRollbackSnapshots": true,
+  "guardedSourceDirectAccessEmpty": true,
+  "publicDraftProseExcluded": true,
+  "authenticatedPreview": true,
+  "duplicateAndLowerHeadingAnchorsPreserved": true,
+  "fencedHeadingsIgnored": true,
+  "newSectionsPublished": true,
+  "unmatchedEntriesFlagged": true
+}

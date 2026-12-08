@@ -1,0 +1,21 @@
+{
+  "php": "8.5.11",
+  "harness": "PHP built-in HTTP server with WP API stand-ins; not a real WordPress installation",
+  "noRebuildContentUpdates": true,
+  "completeFolderReplacementAndDeletedPage": true,
+  "rollback": true,
+  "adminFolderPickerAndUpload": true,
+  "allPagesAndImages": true,
+  "pdfDownloads": [
+    "1Page_AndyMalik_Producer_Summer2026.pdf",
+    "1Page_AndyMalik_GameplaySystems_Summer2026.pdf",
+    "1Page_AndyMalik_FullStack_Summer2026.pdf",
+    "1Page_AndyMalik_GameDesign_Summer2026.pdf",
+    "1Page_AndyMalik_Educator_Summer2026.pdf"
+  ],
+  "deepLinksHistory": true,
+  "authorizationNonceAndTraversalRejection": true,
+  "activeSvgRejected": true,
+  "homepageEnableDisable": true,
+  "errors": []
+}
